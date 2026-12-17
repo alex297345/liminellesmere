@@ -4,6 +4,8 @@ Read this first, then `README.md` for the pipeline. The goal: finish the user's 
 
 ## RIGHT NOW (2026-12-14, 17:00)
 
+**2026-12-18: PUBLISH ONLY WHEN THE USER SAYS SO** (their rule). After a build do not offer it every time, do not push to GitHub, do not touch the server. "Publish" = commit, then `tools/publish_release.py "what is new"` (`--dry` first): GitHub push and release, then both TF2 maps to the user's TF2 server, in place of the old versions in its rotation, and the same files into their own TF2 folder. CS2 does not go to a server (Workshop only). Server facts: `C:\Users\alex2\gameserver` (`docs/tf2.md`); keep its address and passwords out of this public repository. The server part has only been tried with `--dry`.
+
 **2026-12-18, midday: site notes 3 and 4, pickups, game switch on the site.** TF2 **koth_school_a38** and **cp_school_a3** (both modes).
 - **Orange blocks** (site notes 3, 4): CS2 objects without a TF2 model became orange test blocks, 40 of them. `vmap2vmf.standin()` now gives each a simple real shape (railings, gates, crates, table, chair) or leaves it out (record sleeves, hostage); an unknown object stops the build instead.
 - **Pickups:** new `tools/tf2_pickups.py` (runs after add_koth/add_cp) adds health+ammo pairs wherever the nearest is too long a walk: KOTH 4 -> 20 pairs, 3 points 8 -> 27. Tune with `GAP` and the two limits in the `ok&=` line.

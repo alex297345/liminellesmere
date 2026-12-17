@@ -47,7 +47,7 @@ git commit -m "What changed"
 git push
 ```
 
-**Built maps of both games** are on GitHub under Releases. After a build and a commit, in `tools`: `..\.hammer-mcp\sidecar-venv\Scripts\python.exe publish_release.py "What is new"` (`--dry` shows it without uploading).
+**Built maps of both games** are on GitHub under Releases. Only when the owner says "publish": commit, then in `tools` (this also puts the TF2 maps on the owner's TF2 server): `..\.hammer-mcp\sidecar-venv\Scripts\python.exe publish_release.py "What is new"` (`--dry` shows it without uploading).
 
 **`source/the.vmap` is a copy** of the hand-made original. The builds read the real one in CS2's `content/csgo_addons/the/maps`, so copy it into `source/` again before committing if it was edited in Hammer.
 
