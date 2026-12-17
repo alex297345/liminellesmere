@@ -25,7 +25,7 @@ def run(m):
     p=subprocess.Popen([f"{TF}/tf_win64.exe","-steam","-game","tf","-insecure","-novid","-nojoy","-windowed","-noborder","-w","1280","-h","720","-condebug","-console","+map",m],cwd=TF); R={}
     try:
         ready=until(r"connected|Redownloading all lightmaps",1,240); time.sleep(20)
-        for c in("engine_no_focus_sleep 0","sv_cheats 1","mat_vsync 0","fps_max 0","mp_waitingforplayers_cancel 1","jointeam red","joinclass scout"): say(c); time.sleep(2)
+        for c in("engine_no_focus_sleep 0","sv_cheats 1","mat_vsync 0","fps_max 0","mp_waitingforplayers_cancel 1","closedwelcomemenu","jointeam red","joinclass scout","closedwelcomemenu","jointeam red","joinclass scout"): say(c); time.sleep(2)
         time.sleep(5)
         for c in("noclip","god","r_drawviewmodel 0","cl_drawhud 0"): say(c); time.sleep(.5)
         if os.environ.get("CPUS"): k32=ctypes.WinDLL("kernel32"); h_=k32.OpenProcess(0x600,False,p.pid); k32.SetProcessAffinityMask(ctypes.c_void_p(h_),ctypes.c_size_t(int(os.environ["CPUS"],16)))       # fewer, slower cores: stands in for an older PC
