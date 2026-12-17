@@ -3,6 +3,8 @@
 notes_site/private/
 .dev.vars
 .env*
+# Uncropped video frames: they show the other people in the call
+reference/walk/originals/
 # The user's own CS2 settings (contains a saved password)
 backup_cs2_settings/
 
