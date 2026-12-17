@@ -17,7 +17,7 @@ def call(m,p,b=None):
         with urllib.request.urlopen(r,timeout=40,context=TLS if U.startswith("https") else None) as f: return json.loads(f.read() or b"{}")
     except urllib.error.HTTPError as e: sys.exit(f"{m} {p}: {e.code} {e.read().decode(errors='replace')[:300]}")
 def show(n,full):
-    at=" to ".join(f"{x},{y}" for x,y in (n["pts"] if n["t"]!="draw" else n["pts"][:1]+n["pts"][-1:])); print(f"{n['num']}. [{n['status']}{', done' if n['done'] else ''}] {'VISITOR '+json.dumps(n['name']) if n['visitor'] else 'owner'} | {n['kind']} | {n['t']} at {at}"+(f" | picture {n['photo']} at {n['uv']}" if n.get("photo") is not None else "")); print("    "+json.dumps(n["text"],ensure_ascii=False)+(f"   photos: {n['pics']}" if n["pics"] else "")) if full else None
+    at=" to ".join(f"{x},{y}" for x,y in (n["pts"] if n["t"]!="draw" else n["pts"][:1]+n["pts"][-1:])); print(f"{n['num']}. [{n['status']}{', done' if n['done'] else ''}] {'VISITOR '+json.dumps(n['name']) if n['visitor'] else 'owner'} | {n['kind']}{' | only '+n['game'] if n.get('game') else ''} | {n['t']} at {at}"+(f" | picture {n['photo']} at {n['uv']}" if n.get("photo") is not None else "")); print("    "+json.dumps(n["text"],ensure_ascii=False)+(f"   photos: {n['pics']}" if n["pics"] else "")) if full else None
 if __name__=="__main__":
     if not A: sys.exit(__doc__)
     if A[0]=="import":

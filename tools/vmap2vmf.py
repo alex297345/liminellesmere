@@ -188,6 +188,26 @@ for n in props:
         if turn: a_=n["angles"]; n["angles"]=(a_[0],a_[1]+turn,a_[2])
         if p_["model"].endswith("door_leaf_hidden.vmdl"): rep["teal door leaves (the teal door model stands for them)"]+=1; continue
         rep["doors fixed "+("open" if turn else "shut")]+=1
+def standin(m,a,b):
+    """simple TF2 shape of a CS2 object TF2 has no model for: [(our texture, corner points)], in the object's own axes between a and b. [] = leave it out, None = not known"""
+    box=lambda p,q:[(x,y,z) for x in(p[0],q[0]) for y in(p[1],q[1]) for z in(p[2],q[2])]; k=m.split("/")[-1][:-5]; w=b-a; c=(a+b)/2
+    def bar(p,q,t=1.):                                                      # a rail from p to q, t = half its thickness (slopes allowed)
+        p,q=np.array(p,float),np.array(q,float); return [tuple(e+np.array((x,y,z))) for e in(p,q) for x in(-t,t) for y in(-t,t) for z in(-t,t)]
+    if re.search(r"music_kit|aztec_skybox|^hostage$",k): return []           # record sleeves on shelves, a toy-sized building, the CS2 hostage
+    if k=="metal_railing_001_256": return []                                 # the ramp's own steel rails stand in the same place
+    if k=="metal_railing_001_stairs_24": return [("galvanised",bar((x,0,x*2/3),(x,0,x*2/3+42))) for x in(0,24)]+[("galvanised",bar((0,0,z),(24,0,z+16))) for z in(22,42)]      # like our rail_stair_36, which it meets
+    if k=="italy_railing_64_slp_a": return [("dark_metal",bar((0,0,z),(0,64,z-16))) for z in(41,9)]+[("dark_metal",bar((0,y,8-y/4),(0,y,41-y/4),.5)) for y in range(8,64,8)]+[("dark_metal",bar((0,0,0),(0,0,42)))]
+    if k=="italy_railing_pole": return [("dark_metal",box(a,b))]
+    if k.startswith("italy_gate"):
+        u=max(1,round(w[1]/7)); return [("dark_metal",bar((0,a[1]+1,z),(0,b[1]-1,z))) for z in(8,b[2]-10)]+[("dark_metal",bar((0,a[1]+1+(w[1]-2)*i/u,1),(0,a[1]+1+(w[1]-2)*i/u,b[2]-1),1 if i in(0,u) else .6)) for i in range(u+1)]
+    if "drop_crate" in k: return [("planks",box(a,b-[0,0,3])),("dark_metal",box(a+[-.5,-.5,w[2]-3],b+[.5,.5,0]))]
+    if k=="it_mkt_table2": return [("planks",box((a[0],a[1],b[2]-3),b))]+[("timber_brown",box((x-2,y-2,0),(x+2,y+2,b[2]-3))) for x in(a[0]+4,b[0]-4) for y in(a[1]+4,b[1]-4)]
+    if k.startswith("metal_crate"): return [("corrugated_grey",box(a,b))]
+    if k.startswith("nuke_file_cabinet"): return [("laminate_white",box((a[0],max(a[1],-18),0),(b[0]-4,min(b[1],18),min(b[2],80))))]
+    if k=="nuke_office_chair": return [("upholstery_green",box((-11,-11,17),(11,11,21))),("upholstery_green",box((-12,-9,23),(-9,9,44))),("plastic_dark",box((-1.5,-1.5,4),(1.5,1.5,17))),("plastic_dark",box((-11,-1.5,1),(11,1.5,4))),("plastic_dark",box((-1.5,-11,1),(1.5,11,4))),("plastic_dark",box((-12.5,-1.5,19),(-11,1.5,30)))]
+    if k=="fire_extinguisher_case": return [("painted_red",box(a,b))]
+    if k.startswith("baggage_luggage"): return [("plastic_dark",box(a,b))]
+    return None
 for n in props:
     m=n["entity_properties"]["model"]; o=np.array(n["origin"])
     if m.endswith("door_leaf_hidden.vmdl"): continue
@@ -217,8 +237,16 @@ for n in props:
     if e[2]<20 or sorted(e)[1]<16 and sorted(e)[2]<40: rep["props listed only"]+=1; continue
     pad=np.maximum(0,2-e)/2; a,b=a-pad,b+pad
     q=np.array([[x,y,z] for x in(a[0],b[0]) for y in(a[1],b[1]) for z in(a[2],b[2])])@rot(n["angles"]).T+o
-    h=hull(q)
-    if h: h["mat"]="NATURE/GRASS_01" if "hedge" in m else "WOOD/WOOD_BEAM01" if tree else "DEV/DEV_MEASUREGENERIC01"; S.append(h); rep["prop stand-ins"]+=1
+    if "hedge" in m or tree:
+        h=hull(q)
+        if h: h["mat"]="NATURE/GRASS_01" if "hedge" in m else "WOOD/WOOD_BEAM01"; S.append(h); rep["prop stand-ins"]+=1
+        continue
+    k=standin(m,a,b)
+    if k is None: raise SystemExit(f"no TF2 shape for {m}: add it to standin() (it used to become an orange test block, site notes 3 and 4)")
+    if not k: rep["props left out of TF2 on purpose"]+=1
+    for mat,pts in k:
+        h=hull(np.array(pts,float)@rot(n["angles"]).T+o)
+        if h: h["mat"]="shared/"+mat; S.append(h); rep["stand-in pieces"]+=1
 # ---------- shell ----------
 mn=np.array([*SKY[0][:2],-8.]); mx=np.array([*SKY[1][:2],1536.]); print("sky shell",mn,mx); T=16; shell=[]
 for ax in range(3):

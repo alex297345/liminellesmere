@@ -51,9 +51,11 @@ if a.what in("map","all"):
     v=f"{CS_CONTENT}/maps/{a.map}.vmap"; t=f"{BUILD}/tf2_{a.map}.vmf"; d=f"{ROOT}/maps/tf2_{a.map}.vmf"
     py("bounds.py",v) if os.path.exists(f"{CS}/game/csgo/pak01_dir.vpk") else print("! CS2 is half way through a Steam update: using the sizes of its models from last time"); py("vmap2vmf.py",v,t); py("check_uv.py",v,t)
     if os.path.exists(t[:-4]+"_props.json"): shutil.move(t[:-4]+"_props.json",d[:-4]+"_props.json")
-    install(t,d); k=f"{BUILD}/{a.koth}.vmf"; py("add_cp.py" if a.koth.startswith("cp_") else "add_koth.py",d,k); py("check_spawns.py",k); py("tf2_glass_sides.py",k[:-4]) if a.koth.startswith(("koth_school","cp_school")) else None; py("tf2_fast.py",k[:-4]) if a.koth.startswith(("koth_school","cp_school")) else None; kd=f"{ROOT}/maps/{a.koth}.vmf"; install(k,kd); os.path.exists(kd[:-4]+".bsp") and os.remove(kd[:-4]+".bsp"); py("walk_tf2.py",kd[:-4],f"{BUILD}/walk_{a.koth}") if a.koth.startswith(("koth_school","cp_school")) else None; compile_tf2(d) if a.final else None; compile_tf2(kd)
+    install(t,d); k=f"{BUILD}/{a.koth}.vmf"; py("add_cp.py" if a.koth.startswith("cp_") else "add_koth.py",d,k); py("check_spawns.py",k); py("tf2_pickups.py",k) if a.koth.startswith(("koth_school","cp_school")) else None; py("tf2_glass_sides.py",k[:-4]) if a.koth.startswith(("koth_school","cp_school")) else None; py("tf2_fast.py",k[:-4]) if a.koth.startswith(("koth_school","cp_school")) else None; kd=f"{ROOT}/maps/{a.koth}.vmf"; install(k,kd); os.path.exists(kd[:-4]+".bsp") and os.remove(kd[:-4]+".bsp"); py("walk_tf2.py",kd[:-4],f"{BUILD}/walk_{a.koth}") if a.koth.startswith(("koth_school","cp_school")) else None; compile_tf2(d) if a.final else None; compile_tf2(kd)
     g=f"{TF}/tf/maps/{a.koth}.bsp"; shutil.move(kd[:-4]+".bsp",g); print("  moved into TF2 maps:",os.path.basename(g))
     import glob
     for f in glob.glob(f"{TF_CUSTOM}/models/shared/c_{a.koth}_*"): os.remove(f)          # the merged models belong to this one map and are packed inside it
     for f in glob.glob(f"{BUILD}/c_{a.koth}_*"): shutil.rmtree(f,ignore_errors=True)
+    if a.koth.startswith(("koth_school","cp_school")):                                  # the notes site shows the spawns and pickups of the newest maps
+        r=subprocess.run([sys.executable,"publish_notes.py"]); print("! the map is fine, but the notes site was not updated") if r.returncode else None
 print("done in %ds"%(time.time()-T0))

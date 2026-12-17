@@ -21,7 +21,8 @@ if "--pictures" in sys.argv:
         m=re.match(r"(\d+)_",os.path.basename(f))
         if m and int(m[1])<len(V): Image.open(f).convert("RGB").save(f"{P}/shots/{int(m[1]):02d}.jpg",quality=85); HIDE.pop(int(m[1]),None) if int(m[1]) else None
     json.dump([[n[0].upper()+n[1:],e[0],e[1],l[0],l[1]] for n,e,l in V],open(f"{P}/shots.json","w"))
-shots=json.load(open(f"{P}/shots.json")); plan=json.load(open(f"{P}/plan.json"))
+subprocess.run([PY,"export_modes.py"],check=True)                                       # spawns, points and pickups of CS2 and of the newest finished TF2 maps
+modes=json.load(open(f"{P}/modes.json",encoding="utf8")); shots=json.load(open(f"{P}/shots.json")); plan=json.load(open(f"{P}/plan.json"))
 shutil.copytree(f"{S}/page",O,dirs_exist_ok=True); [os.makedirs(f"{O}/{q}",exist_ok=True) for q in("img","shots")]   # in place: a running test server loses files when the folder is replaced
 for n in("roofs","inside"): shutil.copy2(f"{P}/img/{n}.jpg",f"{O}/img")
 for i,s in enumerate(shots):
@@ -31,7 +32,7 @@ for i,s in enumerate(shots):
         if os.path.exists(f"{O}/shots/{i:02d}.jpg"): os.remove(f"{O}/shots/{i:02d}.jpg")
     else: shutil.copy2(f,f"{O}/shots")
 d=datetime.datetime.fromtimestamp(max(os.path.getmtime(f"{P}/img/{n}.jpg") for n in("roofs","inside")))
-open(f"{O}/mapdata.js","w",encoding="utf8").write("window.MAPDATA="+json.dumps(dict(shots=shots,plan=plan,updated=f"Map of {d.day} {d:%B %Y}"),separators=(",",":"))+";\n")
+open(f"{O}/mapdata.js","w",encoding="utf8").write("window.MAPDATA="+json.dumps(dict(shots=shots,plan=plan,modes=modes,updated=f"Map of {d.day} {d:%B %Y}"),separators=(",",":"))+";\n")
 print("site made:",sum(s is not None for s in shots),"pictures,",len(plan["doors"]),"doors,",f"{sum(os.path.getsize(f) for f in glob.glob(O+'/**/*',recursive=True) if os.path.isfile(f))/1e6:.0f} MB")
 if "--no-upload" in sys.argv or not os.path.exists(f"{S}/private/online.json"): print("not uploaded"+("" if "--no-upload" in sys.argv else ": the site is not online yet (see notes_site/README.md)")); sys.exit()
 r=subprocess.run("npx wrangler deploy",shell=True,cwd=S,capture_output=True,text=True,encoding="utf8",errors="replace"); print(r.stdout[-600:] if not r.returncode else "UPLOAD FAILED\n"+(r.stdout+r.stderr)[-1500:]); sys.exit(r.returncode)

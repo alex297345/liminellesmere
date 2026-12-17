@@ -17,7 +17,7 @@ ok("visitor can't set status, done, reply, photos",(o["status"],o["done"],o["rep
 for n,m2,p,b in[("approve","PATCH","/api/notes/"+i,{"status":"approved"}),("edit","PUT","/api/notes/"+i,N()),("delete","DELETE","/api/notes/"+i,None),("photo upload","POST","/api/pics",{})]:
     s=call(m2,p,b)[0]; ok(f"visitor can't {n}",s==403,s); s=call(m2,p,b,h={"authorization":"Bearer wrong"})[0]; ok(f"wrong key can't {n}",s==403,s); s=call(m2,p,b,h={"cookie":"__Host-owner=9999999999999."+"0"*64})[0]; ok(f"made-up cookie can't {n}",s==403,s)
 ok("other site refused",call("POST","/api/suggest",{"note":N()},origin="https://evil.example")[0]==403); ok("no origin refused",call("POST","/api/suggest",{"note":N()},origin=None)[0]==403)
-for n,q in[("off the map",N(pts=[[99999,0]])),("no spot",N(pts=[])),("too many points",N(t="draw",pts=[[0,0]]*401)),("empty text",N(text="  ")),("odd type",N(t="x")),("text as number spot",N(pts=[["1","2"]])),("bad picture spot",N(t="photo",photo=3,uv=[2,0]))]:
+for n,q in[("off the map",N(pts=[[99999,0]])),("no spot",N(pts=[])),("too many points",N(t="draw",pts=[[0,0]]*401)),("empty text",N(text="  ")),("odd type",N(t="x")),("odd game",N(game="doom")),("text as number spot",N(pts=[["1","2"]])),("bad picture spot",N(t="photo",photo=3,uv=[2,0]))]:
     s=call("POST","/api/suggest",{"note":q})[0]; ok("refused: "+n,s==400,s)
 ok("too big refused",call("POST","/api/suggest",raw="x"*70000)[0]==413); ok("not json refused",call("POST","/api/suggest",raw="[1")[0]==400)
 b4=len(ids(T)); ok("bot field swallowed",call("POST","/api/suggest",{"note":N(),"website":"x"})[0]==200 and len(ids(T))==b4)
@@ -27,7 +27,7 @@ s,c,_=call("POST","/api/suggest",{"note":N()}); ok("take back while waiting",cal
 J=b"\xff\xd8"+b"0"*700000; s,p,_=call("POST","/api/pics",raw=J,h=T); pid=p.get("id","") if s==200 else ""; ok("owner photo",s==200,p); ok("photo private until shown",call("GET","/pic/"+pid)[0]==404)
 call("PUT","/api/notes/ntestowner1",N(pics=[pid],status="hidden",getpos="setpos 1 2 3"),T); ok("hidden note and photo stay private","ntestowner1" not in ids() and call("GET","/pic/"+pid)[0]==404)
 call("PUT","/api/notes/ntestowner1",N(pics=[pid]),T); ok("keeps hidden on edit","ntestowner1" not in ids()); call("PATCH","/api/notes/ntestowner1",{"status":"approved"},T); n=ids().get("ntestowner1"); g=call("GET","/pic/"+pid); ok("shown: note and photo public",n and g[0]==200 and g[1]==J)
-ok("not a photo refused",call("POST","/api/pics",raw=b"<html>",h=T)[0]==415)
+G=[(call("PUT","/api/notes/ntestgame",N(game=k),T),ids(T)["ntestgame"])[1] for k in("koth","")]; ok("game kept, both games left out",G[0].get("game")=="koth" and "game" not in G[1],G); call("DELETE","/api/notes/ntestgame",h=T); ok("not a photo refused",call("POST","/api/pics",raw=b"<html>",h=T)[0]==415)
 s,_,_=call("POST","/api/login",{"password":"wrong"}); ok("wrong password",s==403); s,_,h=call("POST","/api/login",{"password":V["OWNER_PASSWORD"]}); ck=h.get("set-cookie",""); ok("sign in",s==200 and all(x in ck for x in("HttpOnly","Secure","SameSite=Strict")),ck)
 C={"cookie":ck.split(";")[0]}; ok("cookie works",call("GET","/api/notes",h=C)[1]["owner"]); ok("cookie from another site refused",call("PATCH","/api/notes/"+i,{"status":"approved"},C,origin="https://evil.example")[0]==403)
 for k in range(12): s=call("POST","/api/login",{"password":"x"})[0]
