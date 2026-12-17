@@ -1,0 +1,46 @@
+[
+ {
+  "name": "a",
+  "photo": "drive_2023",
+  "at": [
+   2370,
+   -7555,
+   128
+  ],
+  "heading": 180,
+  "fov": 75
+ },
+ {
+  "name": "b",
+  "photo": "classrooms_2023_zoom",
+  "at": [
+   4040,
+   -7650,
+   128
+  ],
+  "heading": 175,
+  "fov": 37.5
+ },
+ {
+  "name": "c",
+  "photo": "lawn_2023_zoom",
+  "at": [
+   400,
+   -7560,
+   128
+  ],
+  "heading": 165,
+  "fov": 37.5
+ },
+ {
+  "name": "d",
+  "photo": "entrance_2023",
+  "at": [
+   -2080,
+   -7560,
+   128
+  ],
+  "heading": 180,
+  "fov": 75
+ }
+]

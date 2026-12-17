@@ -1,0 +1,36 @@
+# ---- Private: never commit ----
+# Sign-in values and the sync key of the public notes site
+notes_site/private/
+.dev.vars
+.env*
+# The user's own CS2 settings (contains a saved password)
+backup_cs2_settings/
+
+# ---- Built files: made again by the .bat files and tools ----
+build/
+release/
+maps/*
+!maps/backup/
+*.bsp
+*.bz2
+notes_site/public/
+notes_site/.wrangler/
+
+# ---- Pictures of the map taken by the tools ----
+reference/cs2_*/
+reference/area*.png
+
+# ---- Downloaded programs (see "What git does not keep" in README.md) ----
+node_modules/
+external/
+hammer-mcp/
+.hammer-mcp/
+
+# ---- Leftovers ----
+__pycache__/
+*.pyc
+*.blend[0-9]
+*.log
+*.bak
+*.tmp
+tools/dist.npz

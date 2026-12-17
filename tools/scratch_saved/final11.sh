@@ -1,0 +1,2 @@
+$PY build.py assets > $S/as.log 2>&1; echo assets $?; grep -iE "mismatch|WRONG|FAILED|[1-9][0-9]* failed|MISSING" $S/as.log | head -8 | cut -c1-300; tail -1 $S/as.log
+$PY build.py map --map the_school --koth koth_school_a14 > $S/map.log 2>&1; echo map $?; grep -E "MISSING|point:|FINAL|bad spawns|problems|limits|packed|done in|prop map|lights" $S/map.log | cut -c1-260; ls -la ../maps/koth_school_a14.bsp

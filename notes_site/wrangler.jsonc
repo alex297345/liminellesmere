@@ -1,0 +1,12 @@
+{
+  // Public notes site for the school map. `npx wrangler dev` runs it on this computer; tools/publish_notes.py puts it online.
+  "name": "liminellesmere",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*", "/pic/*"] },
+  // database_id is filled in by setup_online.py
+  "d1_databases": [{ "binding": "DB", "database_name": "school-notes", "database_id": "55f286ed-b353-4bbf-94ee-d5df44c48485", "migrations_dir": "migrations" }],
+  "vars": { "TURNSTILE_SITE_KEY": "0x4AAAAAAGz5rtrr0-jMk1d_" }
+}

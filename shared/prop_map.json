@@ -1,0 +1,1127 @@
+{
+ "models/anubis/market/market_bag02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/anubis/structures/statue01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/ar_baggage/baggage_luggage/baggage_luggage_01b.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/ar_baggage/baggage_luggage/csgo_drop_crate.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/chicken/chicken.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/chicken/chicken_roasted.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/interior/kitchen/italy_wine_bottle_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/interior/kitchen/italy_wine_bottle_2.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/interior/living/couch_chair_cushion_1.vmdl": {
+  "tf2": "models/shared/cushion_floor.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_bar_table/italy_bar_table.vmdl": {
+  "tf2": "models/shared/table_bar.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_bananas/italy_food_bananas.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_box/italy_food_box_full_01.vmdl": {
+  "tf2": "models/shared/box_food.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_box/italy_food_box_full_03.vmdl": {
+  "tf2": "models/shared/box_food.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_cabbage/italy_food_cabbage.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_eggplant/italy_food_eggplant.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_fish/italy_food_fish_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_food_fish/italy_food_fish_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_gate/italy_gate_large_03.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_gate/italy_gate_large_04.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_railing/italy_railing_64_slp_a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/italy_railing/italy_railing_pole.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/books/italy_books_1.vmdl": {
+  "tf2": "models/shared/books_c.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/cs_italy/props/books/italy_books_2.vmdl": {
+  "tf2": "models/shared/books_c.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/cs_italy/props/books/italy_books_3.vmdl": {
+  "tf2": "models/shared/books_d.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/cs_italy/props/books/italy_books_4.vmdl": {
+  "tf2": "models/shared/books_e.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/cs_italy/props/books/italy_books_5.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/books/italy_books_single_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/books/italy_books_single_2.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/books/italy_books_single_3.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/books/italy_books_single_4.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/box/boxes_stack_1.vmdl": {
+  "tf2": "models/shared/box_stack.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/box/cardboard_box_1.vmdl": {
+  "tf2": "models/shared/box_card.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/cs_italy/props/box/wood_fruit_container_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/generic/inferno_bench_backdrop_01.vmdl": {
+  "tf2": "models/shared/court_bench.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/grass/inferno_weed_cluster_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/imported/imported_viburnum_davidii_bush_01.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_inferno/imported/imported_viburnum_davidii_bush_02.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_inferno/imported/imported_viburnum_davidii_bush_03.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_inferno/inferno_shop_front_01/inferno_shop_front_128_160_glass_01_piece01_breakable.vmdl": {
+  "tf2": "models/shared/pane_128.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/inferno_shop_front_01/inferno_shop_front_152_160_glass_01_piece01_breakable.vmdl": {
+  "tf2": "models/shared/pane_152_a.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/inferno_shop_front_01/inferno_shop_front_152_160_glass_01_piece02_breakable.vmdl": {
+  "tf2": "models/shared/pane_152_b.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/inferno_shop_front_01/inferno_shop_front_32_160_glass_01_piece_01_breakable.vmdl": {
+  "tf2": "models/shared/pane_32.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_inferno/inferno_winebar_interior_01/inferno_winebar_barstool_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/appliances/computer01_keyboard/computer01_keyboard.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/chair/school_chair_1.vmdl": {
+  "tf2": "models/shared/chair_library.mdl",
+  "yaw": 270,
+  "solid": 6
+ },
+ "models/de_overpass/decorations/food/drink_container_cup_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/decorations/food/food_container_box_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/decorations/food/food_cooler_box_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/foliage/eg_huckleberry/eg_huckleberry_bush_01.vmdl": {
+  "tf2": "models/props_foliage/shrub_03c.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_overpass/foliage/hedge/hedge_128a.vmdl": {
+  "tf2": "models/shared/hedge_156.mdl",
+  "yaw": 90,
+  "solid": 6
+ },
+ "models/de_overpass/foliage/viburnum_davidii/viburnum_davidii_bush_02.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_overpass/furniture/patio/patio_table_03.vmdl": {
+  "tf2": "models/shared/table_patio.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/furniture/patio/patio_umbrella_open.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/industrial/wireset/wireset_attachment_junctionbox_a_nowires.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/junk/cardboard_box/cardboard_box_4.vmdl": {
+  "tf2": "models/shared/box_card.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/lights/flourescent/flourescent_light_1.vmdl": {
+  "tf2": "models/shared/light_ceiling.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_overpass/lights/flourescent/flourescent_light_1_bulbs.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/misc/fire_extinguisher_case/fire_extinguisher_case.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/overpass_cardboard_box/overpass_cardboard_box_01.vmdl": {
+  "tf2": "models/shared/box_big.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/overpass_cardboard_box/overpass_cardboard_box_small_01.vmdl": {
+  "tf2": "models/shared/box_small.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/overpass_cardboard_box/overpass_cardboard_box_stack_01.vmdl": {
+  "tf2": "models/shared/box_stack.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/overpass_exit_sign/overpass_exit_sign.vmdl": {
+  "tf2": "models/shared/exit_sign_hung.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/de_overpass/park/park_bench/park_bench_1.vmdl": {
+  "tf2": "models/shared/picnic_table_long.mdl",
+  "yaw": 90,
+  "solid": 6
+ },
+ "models/de_overpass/park/park_bench/park_bench_3.vmdl": {
+  "tf2": "models/shared/park_bench.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/de_overpass/simple_railing/simple_railing_1_128.vmdl": {
+  "tf2": "models/shared/rail_128.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/dev/gordon_at_desk.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/foliage/trees/maple/maple_01/maple_tree_01.vmdl": {
+  "tf2": "models/props_foliage/tree_deciduous_01a.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/foliage/trees/sumac_poison_tree/sumac_poison_tree_01.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/foliage/trees/urban/urban_tree_small_1.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/bread/bread04a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/bread/food_hotdog_1.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/dishes/interior_cup_mug_001.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/vegetables/onion02a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/vegetables/pepper02a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/vegetables/potato01a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/food/vegetables/zucchini01a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_end_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_end_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_large_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_large_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_medium_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_open_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_rotated_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/book_kit_01/book_rotated_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/chair_folding_01/chair_folding_01_a.vmdl": {
+  "tf2": "models/shared/chair_folding.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/chair_folding_01/chair_folding_01_a_low.vmdl": {
+  "tf2": "models/shared/chair_folding.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/chair_folding_01/chair_folding_01_b.vmdl": {
+  "tf2": "models/shared/chair_folded.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/generic/chair_folding_01/chair_folding_01_b_low.vmdl": {
+  "tf2": "models/shared/chair_folded.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/generic/concrete_bag_kit_01/concrete_bag_01_a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/fire_extinguisher_01/fire_extinguisher_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/furniture/couch_02/couch_02.vmdl": {
+  "tf2": "models/shared/couch_small.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/plants/spindle_bush_kit/spindle_01_b.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/plants/spindle_bush_kit/spindle_07_a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/toolkit_01/toolbox_01_closed.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/generic/tv_crt_vhs_combo_01/tv_crt_vhs_combo_01.vmdl": {
+  "tf2": "models/shared/tv_crt.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/hostage/hostage.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_3kliksphilip_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_amontobin_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_austinwintory_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_beartooth_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_danielsadowski_05.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_freakydna_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_hades_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_halo_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_ianhultquist_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_isoxo_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_jesseharlin_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/inventory_items/music_kits/music_kit_valve_cs2_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/coop_cementplant/grenade_box/fraggrenade_box.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/coop_cementplant/grenade_box/grenade_box_closed.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/coop_cementplant/grenade_box/incendiarygrenade_box.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/coop_cementplant/grenade_box/smokegrenade_box.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_armsdeal2.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_bloodhound.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_community_32.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_community_33.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_huntsman.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_hydra.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_nightmare.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/crates/csgo_drop_crate_wildfire.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_italy/it_mkt_table2.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_militia/boxes_garage_lower.vmdl": {
+  "tf2": "models/shared/box_stack.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/bookshelf1.vmdl": {
+  "tf2": "models/shared/bookcase_full_1.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/bookshelf2.vmdl": {
+  "tf2": "models/shared/bookcase_full_2.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/bookshelf3.vmdl": {
+  "tf2": "models/shared/bookcase_full_3.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/box_office_indoor_32.vmdl": {
+  "tf2": "models/shared/box_office.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/cabinet_overhead01.vmdl": {
+  "tf2": "models/shared/cabinet_wall.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/cardboard_box01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/chair_office.vmdl": {
+  "tf2": "models/shared/chair_office_swivel.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/computer.vmdl": {
+  "tf2": "models/shared/computer_crt.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/computer_caseb.vmdl": {
+  "tf2": "models/shared/pc_tower.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/computer_monitor.vmdl": {
+  "tf2": "models/shared/monitor_flat.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/computer_mouse.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/file_box.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/light_shop.vmdl": {
+  "tf2": "models/shared/light_pendant.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/cs_office/phone.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/projector.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/projector_remote.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/railing_stairs2.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/snowman_face.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/vending_machine.vmdl": {
+  "tf2": "models/shared/vending_machine.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/cs_office/vending_machine_dark.vmdl": {
+  "tf2": "models/shared/vending_machine.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_archaeology/aztec_archaeology_tools_notebook_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_archaeology/aztec_archaeology_tools_plastic_tub_01_empty.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_foliage/aztec_yucca_large_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_pottery/aztec_pottery_vase_03.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_skybox/aztec_skybox_bldg_c_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_stairs/aztec_river_rock_01.vmdl": {
+  "tf2": "models/shared/boulder.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_stairs/aztec_river_rock_02.vmdl": {
+  "tf2": "models/shared/boulder.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_stairs/aztec_river_rock_03.vmdl": {
+  "tf2": "models/shared/boulder.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_stairs/aztec_river_rock_04.vmdl": {
+  "tf2": "models/shared/boulder.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_walls/aztec_ground_rock_01_rock_cluster_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_walls/aztec_ground_rock_01_rock_cluster_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_aztec/hr_aztec/aztec_walls/aztec_ground_rock_01_rock_cluster_03.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/dust_railings/dust_railing_e_end.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/dust_soccerball/dust_soccer_ball001.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/dust_windows/dust_window_frame_wood_24x24_01_complete.vmdl": {
+  "tf2": "models/shared/window_wood_24.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_dust/hr_dust/dust_windows/dust_window_frame_wood_64x64_01_complete.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/foliage/olive_tree_01.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/foliage/olive_tree_01b.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/foliage/olive_tree_02.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/foliage/olive_tree_03.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_dust/hr_dust/foliage/weed_grass_03.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_inferno/claypot02_static.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_inferno/hr_i/table_a/table_a.vmdl": {
+  "tf2": "models/shared/table_long_a.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_inferno/largebush04.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_inferno/tree_large.vmdl": {
+  "tf2": "models/props_foliage/tree_deciduous_01a.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_barberry_01.vmdl": {
+  "tf2": "models/props_foliage/shrub_03a.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_barberry_02.vmdl": {
+  "tf2": "models/props_foliage/shrub_03c.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_viburnum_01a.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_viburnum_02.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_viburnum_02a.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/bushes_viburnum_03.vmdl": {
+  "tf2": "models/shared/shrub_viburnum.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/foliage/cedar_tree_small_04.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/tree_small_beech_01.vmdl": {
+  "tf2": "models/shared/tree_light.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/tree_small_beech_02.vmdl": {
+  "tf2": "models/shared/tree_young.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/tree_small_beech_03.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/tree_small_beech_04.vmdl": {
+  "tf2": "models/props_foliage/tree02.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/weed_cluster_03b.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/weeds_clover_01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/weeds_clover_01a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/weeds_clover_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/foliage/weeds_clover_02a.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_crate_001/metal_crate_001_96_d.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_door_001/metal_door_003_low.vmdl": {
+  "tf2": "models/shared/door_hinged.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_door_001/metal_door_003_window.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_door_001/metal_door_005.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_door_001/metal_door_005_window.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_128.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_24.vmdl": {
+  "tf2": "models/shared/rail_24.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_256.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_40_capped.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_stairs_24.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001_stairs_36.vmdl": {
+  "tf2": "models/shared/rail_stair_36.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props/de_nuke/hr_nuke/nuke_computer/nuke_supercomputer_02.vmdl": {
+  "tf2": "models/shared/server_rack.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_file_cabinet/nuke_file_cabinet_opened.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_file_cabinet/nuke_file_cabinet_opened_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_office_chair/nuke_office_chair.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_clipboard.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_conference_table.vmdl": {
+  "tf2": "models/shared/table_conference.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_office_desk.vmdl": {
+  "tf2": "models/shared/desk_counter.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_office_desk_monitor.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_vending_machine/nuke_snacks02.vmdl": {
+  "tf2": "models/shared/vending_machine.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/hr_nuke/nuke_vending_machine/nuke_snacks03.vmdl": {
+  "tf2": "models/shared/vending_machine.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_nuke/windows/nuke_window_84x68.vmdl": {
+  "tf2": "models/shared/pane_84.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_overpass/overpass_metal_door01.vmdl": {
+  "tf2": "models/shared/door_single.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_train/hr_t/trash_b/hr_food_pile_02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props/de_venice/loggetta_statue_3/loggetta_statue_3_large.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_c17/chair_stool01a.vmdl": {
+  "tf2": "models/shared/stool_round.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_foliage/mall_tree_large01.vmdl": {
+  "tf2": "models/props_foliage/tree_deciduous_01a.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_foliage/urban_bush02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_interiors/books01.vmdl": {
+  "tf2": "models/shared/books_a.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props_interiors/books02.vmdl": {
+  "tf2": "models/shared/books_b.mdl",
+  "yaw": 0,
+  "solid": 0
+ },
+ "models/props_interiors/chairlobby01.vmdl": {
+  "tf2": "models/shared/armchair_lobby.mdl",
+  "yaw": 90,
+  "solid": 6
+ },
+ "models/props_interiors/coffee_table_rectangular.vmdl": {
+  "tf2": "models/shared/table_reading.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_interiors/soap_dispenser.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_interiors/table_cafeteria.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_junk/food_pile01.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_junk/food_pile02.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_junk/garbage_pizzabox01a_fullsheet.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/props_office/computer_monitor_01.vmdl": {
+  "tf2": "models/shared/computer_crt.mdl",
+  "yaw": 90,
+  "solid": 6
+ },
+ "models/props_office/windows/office_window_56x104.vmdl": {
+  "tf2": "models/shared/pane_office.mdl",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/ui/ace_card.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "models/weapons/w_eq_tablet_dropped.vmdl": {
+  "tf2": "",
+  "yaw": 0,
+  "solid": 6
+ },
+ "workshop/content_examples/breakable_glass/breakable_glass_01.vmdl": {
+  "tf2": "models/shared/pane_break.mdl",
+  "yaw": 0,
+  "solid": 6
+ }
+}

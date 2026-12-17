@@ -1,0 +1,7 @@
+# The user's notes (web page, 2026-12-14). Units: game x, y. All are "this is what the room was", whatever the kind says.
+1 REMOVE the cover: covered link and three-cornered roof behind the office, x 2850..4460, y -4318..-3708
+Yard building: 2 normal classrooms (2) x -552..-12 y -676..1204, with 5 offices y -16..237 between them | 3 science rooms (2) x 869..1386 y -670..1192, with 6 offices y 30..343 between | 4 normal classrooms (2) x -541..1374 y 1351..1680
+Front block: 9 science rooms (2) x 882..1384 y -5207..-3344, 10 office y -4495..-4308 between | 14 normal classrooms (2) x -540..-33 y -5209..-3324, 15 office y -4520..-4307 between | 7 digital technologies rooms (2) x -176..1371 y -3195..-2679 | 8 office x -533..-181 same y | 12 staff rooms x 796..1366 y -5736..-5358 | 11 staff bathroom x 322..790 | 13 x -545..300 cannot remember: block off, no access
+Red-roofed building: 16 home economics x 2970..3935 y -3708..-3321 | 17 classroom x 2024..2890 y -3721..-3326 | 18 art room x 2021..2530 y -3197..-2524 | 19 metalwork x 3430..3943 y -3188..-1624 | 20 woodwork x 2096..3943 y -1515..-1121
+21 backstage x -2892..-2468 y -1172..362 | West blocks: 22 single classroom x -2907..-2456 y -3241..-2639 | 23 two offices y -3399..-3248 | 24 single classroom y -2563..-2112
+Message: next steps are to finish the areas the video did not cover and the user left unfinished, such as areas without roofs and the outer bounds of the map.

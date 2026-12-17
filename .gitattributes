@@ -1,0 +1,2 @@
+# Store every file exactly as it is on disk (the .bat files need their Windows line endings).
+* -text

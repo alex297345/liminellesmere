@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "hammer-mcp": {
+      "command": "node",
+      "args": [
+        "C:\\Users\\alex2\\tf2-mapping\\hammer-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "HAMMER_MCP_REPO": "C:/Users/alex2/tf2-mapping",
+        "STEAM_ROOT": "C:/Program Files (x86)/Steam"
+      }
+    }
+  }
+}
