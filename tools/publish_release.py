@@ -1,7 +1,9 @@
 """ONLY WHEN THE USER SAYS "PUBLISH" (their rule, 2026-12-18). Never after a build, never by itself, no other script may call this.
-python publish_release.py ["what is new"] [--dry] [--server-only]   puts the newest built maps of both games on GitHub, under Releases: the CS2 map as one file (release_cs2.py) and the newest koth_ and cp_ TF2 maps, compressed (release_tf2.py).
-Commit first: the release points at the last commit, which is uploaded with it. Nothing is built here.
-Then the two TF2 maps go to the user's own TF2 server and take the old versions' places in its rotation (gameserver/scripts/tf2-push-map.sh). If nobody is playing, the server changes to the new map at once; otherwise at its next map change.
+python publish_release.py ["what is new"] [--dry] [--server-only]
+First it BUILDS whatever is out of date, so that all maps show the same school: the CS2 map (about 7 minutes, CS2 must be closed) and every TF2 mode in paths.TF2_MODES (about 8 minutes each, each gets the next version number). That is why it runs only on request.
+Then the maps go on GitHub under Releases: the CS2 map as one file (release_cs2.py) and the newest TF2 map of every mode, compressed (release_tf2.py).
+Commit your own changes first; what the builds change is committed here. Props and textures are not checked: run build_assets_only.bat yourself if those changed.
+Then the TF2 maps go to the user's own TF2 server and take the old versions' places in its rotation (gameserver/scripts/tf2-push-map.sh). If nobody is playing, the server changes to the new map at once; otherwise at its next map change.
 The CS2 map does not go to a server: CS2 servers take custom maps from the Steam Workshop only. --server-only: just the server part, after a failed try. --dry: shows everything, changes nothing."""
 import datetime, glob, os, re, subprocess, sys; from paths import *
 DRY="--dry" in sys.argv; GS="C:/Users/alex2/gameserver"; BASH="C:/Program Files/Git/bin/bash.exe"
@@ -29,7 +31,24 @@ def to_server(names):
     print(f"server: rotation {cyc}, playing {m}, {p} players"+("" if m in names else " (people are on it: it goes to the new maps at the next map change)"))
 say=[a for a in sys.argv[1:] if not a.startswith("--")]; git=lambda *a:subprocess.run(["git","-C",ROOT,*a],capture_output=True,text=True,check=True).stdout.strip(); gh=lambda *a:subprocess.run(["gh",*a],cwd=ROOT,capture_output=True,text=True,encoding="utf8")
 if git("status","--porcelain") and not DRY: sys.exit("There are uncommitted changes: commit them first")
-new=lambda p:max(glob.glob(f"{TF}/tf/maps/{p}_school_a*.bsp"),key=lambda f:int(re.search(r"_a(\d+)\.bsp$",f)[1])); tf=[os.path.basename(new(p))[:-4] for p in("koth","cp")]
+# ---- what is out of date ----
+mt=lambda f:os.path.getmtime(f) if os.path.exists(f) else 0; T=lambda *n:max(mt(f"{ROOT}/tools/{x}") for x in n)
+num=lambda f:int(re.search(r"_a(\d+)\.bsp$",f)[1]); have=lambda p:sorted(glob.glob(f"{TF}/tf/maps/{p}_school_a*.bsp"),key=num)
+orig,school,vpk=f"{CS_CONTENT}/maps/the.vmap",f"{CS_CONTENT}/maps/the_school.vmap",f"{CS_GAME}/maps/the_school.vpk"
+todo=[]; regen=mt(orig)>mt(school) or T("school_build.py",*[os.path.basename(f) for f in glob.glob(f"{ROOT}/tools/school_[0-9]*.py")])>mt(school)
+if regen: todo.append(("the school from the original map and the area scripts","school_build.py",[]))
+if regen or mt(school)>mt(vpk): todo.append(("CS2 map, about 7 minutes","build_cs2.py",[f"{BUILD}/cs2_publish.log"]))
+for p in TF2_MODES:
+    L=have(p); src=max(mt(school),T("vmap2vmf.py",f"add_{p}.py","tf2_pickups.py","tf2_fast.py","tf2_glass_sides.py","tf2_light.py"))
+    if regen or not L or mt(L[-1])<src: n=f"{p}_school_a{num(L[-1])+1 if L else 1}"; todo.append((f"TF2 {TF2_MODES[p]} as {n}, about 8 minutes","build.py",["map","--map","the_school","--koth",n]))
+print("to build first:",[t[0] for t in todo] or "nothing, every map is up to date")
+if todo and not DRY and "--server-only" not in sys.argv:
+    if any(t[1]=="build_cs2.py" for t in todo) and "cs2.exe" in subprocess.run(["tasklist"],capture_output=True,text=True).stdout: sys.exit("CS2 is open: close it first, the CS2 map has to be built")
+    for what,script,args in todo:
+        print("building:",what,flush=True)
+        if subprocess.run([sys.executable,script,*args],cwd=f"{ROOT}/tools").returncode: sys.exit(f"BUILD FAILED ({what}): nothing was published")
+    if git("status","--porcelain"): git("add","-A"); git("commit","-q","-m","Maps built for release\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>")
+new=lambda p:max(glob.glob(f"{TF}/tf/maps/{p}_school_a*.bsp"),key=lambda f:int(re.search(r"_a(\d+)\.bsp$",f)[1])); tf=[os.path.basename(new(p))[:-4] for p in TF2_MODES if have(p)]
 fresh=lambda o,s:os.path.exists(o) and os.path.getmtime(o)>=os.path.getmtime(s); cs=f"{ROOT}/release/cs2/the_school.vpk"; run=lambda *a:subprocess.run([sys.executable,*a],check=True)
 now=server(); print(f"server now: rotation {now[2]}, playing {now[0]}, {now[1]} players. It gets: {tf}")
 old=[n for n in tf if not fresh(f"{ROOT}/release/tf2/{n}.bsp",f"{TF}/tf/maps/{n}.bsp")]
@@ -49,9 +68,9 @@ text=f"""{say[0] if say else "The newest maps for both games."}
 
 This is for looking round on your own PC. Playing together needs the Steam Workshop. Bots cannot walk on this map.
 
-## TF2: `{tf[0]}.bsp` (King of the Hill) and `{tf[1]}.bsp` (3 control points)
+## TF2: {", ".join(f"`{n}.bsp` ({TF2_MODES[n.split(chr(95))[0]]})" for n in tf)}
 1. Put them in `Team Fortress 2\\tf\\maps`.
-2. Start TF2, open the console and type `map {tf[0]}` or `map {tf[1]}`.
+2. Start TF2, open the console and type `map` and the name, for example `map {tf[0]}`.
 
 To join a friend's game, have the same version as the one hosting.
 """

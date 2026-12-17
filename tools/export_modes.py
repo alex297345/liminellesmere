@@ -14,7 +14,7 @@ for t,q in sp.items(): q=np.array(q,float); a,b=q.min(0)-40,q.max(0)+40; rooms.a
 O["cs2"]=dict(name="Counter-Strike 2",map="the_school",points=sorted(pts,key=lambda p:p["mark"]),rooms=rooms,pickups=[],shut=[])
 f3=lambda s:np.array([float(x) for x in s.split()])
 def bb(e): v=np.array([[c.x,c.y,c.z] for s in e.solids for c in s.get_bbox()]); return v.min(0),v.max(0)
-for key,pre,name in(("koth","koth_school_a","King of the Hill"),("cp","cp_school_a","3 control points")):
+for key,pre,name in((k,k+"_school_a",n) for k,n in TF2_MODES.items()):
     L=sorted((f for f in glob.glob(f"{ROOT}/maps/{pre}*.vmf") if os.path.exists(f"{BUILD}/walk_{os.path.basename(f)[:-4]}.npz") and os.path.exists(f"{TF}/tf/maps/{os.path.basename(f)[:-4]}.bsp")),key=lambda f:int(re.search(r"_a(\d+)\.vmf",f)[1]))
     if not L: print("no finished map for",name); continue
     n=os.path.basename(L[-1])[:-4]
