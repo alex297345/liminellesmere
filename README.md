@@ -39,16 +39,19 @@ Release build: `build_everything.bat --final` (slow, full lighting). New version
 `tools/school_17_glass_doors.py` runs last in `school_build.py`: shatter glass and swinging doors in CS2; `vmap2vmf.py` and `tools/tf2_glass_sides.py` make TF2 breakable/plain glass and fixed doors. Checks: `tools/checks/*.py` (plain scripts, print OK). Walking test for TF2: `tools/walk_tf2.py` (runs in build.py).
 
 ## Git
-This folder is a git repository (since 2026-12-18), on this PC only: nothing is uploaded anywhere. Save a step:
+This folder is a git repository (since 2026-12-18) with a **private** copy on GitHub: https://github.com/alex297345/liminellesmere. Save a step:
 
 ```
 git add -A
 git commit -m "What changed"
+git push
 ```
+
+**Built maps of both games** are on GitHub under Releases. After a build and a commit, in `tools`: `..\.hammer-mcp\sidecar-venv\Scripts\python.exe publish_release.py "What is new"` (`--dry` shows it without uploading).
 
 **`source/the.vmap` is a copy** of the hand-made original. The builds read the real one in CS2's `content/csgo_addons/the/maps`, so copy it into `source/` again before committing if it was edited in Hammer.
 
-**What git does not keep** (`.gitignore`), so these exist only on this PC:
+**What git does not keep** (`.gitignore`), so these exist only on this PC (the newest finished maps are also in the GitHub releases):
 - Made again by the tools: `build/`, `release/`, finished maps and their `.vmf` in `maps/` (but `maps/backup` is kept), `the_school.vmap`, pictures in `reference/cs2_*` and `reference/area*.png`.
 - Private: `notes_site/private/` and `notes_site/.dev.vars` (keys of the notes site), `backup_cs2_settings/` (holds a saved password).
 - Downloaded: `hammer-mcp/` (https://github.com/Sycatle/hammer-mcp at commit 9120c7b), `external/tools_plusplus` (ficool2's VRAD++), the Python in `.hammer-mcp/sidecar-venv` (3.13; packages in `tools/requirements.txt`), `notes_site/node_modules` (`npm install`).
