@@ -39,7 +39,7 @@ Release build: `build_everything.bat --final` (slow, full lighting). New version
 `tools/school_17_glass_doors.py` runs last in `school_build.py`: shatter glass and swinging doors in CS2; `vmap2vmf.py` and `tools/tf2_glass_sides.py` make TF2 breakable/plain glass and fixed doors. Checks: `tools/checks/*.py` (plain scripts, print OK). Walking test for TF2: `tools/walk_tf2.py` (runs in build.py).
 
 ## Git
-This folder is a git repository (since 2026-12-18) with a **private** copy on GitHub: https://github.com/alex297345/liminellesmere. Save a step:
+This folder is a git repository (since 2026-12-18) with a **public** copy on GitHub (everything committed and pushed can be read by anyone): https://github.com/alex297345/liminellesmere. Save a step:
 
 ```
 git add -A
@@ -56,4 +56,4 @@ git push
 - Private: `notes_site/private/` and `notes_site/.dev.vars` (keys of the notes site), `backup_cs2_settings/` (holds a saved password).
 - Downloaded: `hammer-mcp/` (https://github.com/Sycatle/hammer-mcp at commit 9120c7b), `external/tools_plusplus` (ficool2's VRAD++), the Python in `.hammer-mcp/sidecar-venv` (3.13; packages in `tools/requirements.txt`), `notes_site/node_modules` (`npm install`).
 
-Before making a copy public: `reference/` holds Street View and aerial pictures and photos of the real school, and the notes name it.
+Worth knowing, since it is public: `reference/` holds Street View and aerial pictures and photos of the real school, and the notes name it.
