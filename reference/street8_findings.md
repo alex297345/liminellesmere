@@ -52,7 +52,7 @@ Whole street
 Looked at: May 2012 (12 pictures), November 2009 and January 2008 (4 each, looking south), same four spots. The pictures stay on this PC only (`reference/streetview_old`, ignored: some show pupils); `years.jpg` there puts 2008, 2009, 2012, 2023 and the map side by side.
 Panoramas (A, B, C, D): 2012 `uQhu5zq0uY-EFVRfXgVmNg`, `K-r_TGQMtDZniiwEpJnpog`, `I8VAmKmQtWFHfR_i2FH-pw`, `XzbyG6j1jusAdoEhQ09Vbg`; 2009 `yNGj2I_EdvjIuAOgz4f9Qg`, `HCno4ZmIJrjUYYAOFr8LVw`, `ofl5fKyWYFZEb1klfSWNkQ`, `cUdJw1Mi4_dHrmZcmcuRdg`; 2008 `H_91syEKcckuebm-xTI2Fg`, `1yz5L9bmzpIM5Nmh1pC38Q`, `2OShT-n_knREDF3wpH18Tw`, `Fhdom-xKyCh-Wq1Mr5OJgw`.
 
-Where the map is wrong for 2023 too (not built, waiting for the user):
+Where the map was wrong for 2023 too (all four built on 2026-12-19, see `street8_pairs/south_now.jpg`):
 1. Trees west of the big lawn clump (map x 350..1600) and along the west car park (x 2700..3610) are too big since the 2026-12-18 scaling: in every year they are slim, about twice the buildings. Only the eastern clump (x -1700..-100) is really huge.
 2. The redwood: by 2023 its lower trunk is bare and the crown thin; the two big trees beside it hide it in the map.
 3. In front of the buildings at spot C: a dark evergreen and a pale rounded shrub stand out in every year; the map hides them behind large crowns.

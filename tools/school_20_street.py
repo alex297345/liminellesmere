@@ -72,7 +72,7 @@ def build(M):
     # ---- the neighbour east of the entrance: low dark corrugated-iron fence, tall hedge behind, white gate post, red letterbox ----
     FN=-6955; M.box((-6200,FN-3,-2),(-3492,FN+3,60),"corrugated_dark",64); M.box((-3300,FN-3,-2),(-3270,FN+3,60),"corrugated_dark",64); M.box((-3492,FN-6,-2),(-3480,FN+6,66),w,64)
     for x in range(-6200,-3500,300): M.box((x-3,FN+3,-2),(x+3,FN+7,58),"timber_grey",64)
-    M.box((-3296,FN-14,40),(-3274,FN-3,58),"painted_red",64); M.box((-3287,FN-16,0),(-3283,FN-12,40),"dark_metal",64)
+    M.box((-3480,FN-2,3),(-3300,FN+2,60),"timber_brown",64); M.box((-3296,FN-14,40),(-3274,FN-3,58),"painted_red",64)       # timber gate across the drive, red letterbox; M.box((-3287,FN-16,0),(-3283,FN-12,40),"dark_metal",64)
     for k in range(4): P("hedge_long",-3790-k*430,-6862,0,90)
     for n,x,y,k in(("tree_cabbage",-3640,-6790,1.2),("shrub_yellow",-3900,-6905,1.6),("shrub_yellow",-4330,-6900,1.8),("tree_conifer",-4080,-6800,.9),("shrub_yellow",-4760,-6905,1.5),("plant_flax_big",-3560,-6900,1.)): P(n,x,y,0,r.uniform(0,360),k)
     # ---- parked cars in the east car park, nearest the street as in Street View ----

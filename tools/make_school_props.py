@@ -805,3 +805,10 @@ box("armb",(7,0,405),(6,96,6),"timber_grey",along=1)
 for y in(-42,-20,20,42): beam("ins",(0,y,408),(0,y,418),4,"white_paint",6)
 for y in(-30,30): beam("ins2",(0,y,362),(0,y,371),3.4,"white_paint",6)
 P_=[(0,6,300),(0,40,330),(0,86,338)]; [beam("lightarm",a_,b_,3,"galvanised",6) for a_,b_ in zip(P_,P_[1:])]; box("lamp",(0,98,337),(10,26,5),"galvanised"); box("col",(0,0,100),(12,12,200)); done("power_pole")
+
+start(); random.seed(103)                                                                                     # the redwood as it stood in 2023: bare for the lowest quarter, a narrow thin crown
+beam("trunk",(0,0,0),(0,0,70),44,"timber_brown",10); beam("trunk2",(0,0,60),(0,0,620),26,"timber_brown",9); bl=[]
+for i in range(25):
+    a=i*2.39; z=160+i*18.5; r_=112*(1-(i/26))**.8+12; q=(math.cos(a)*r_,math.sin(a)*r_,z-r_*.1); beam("limb",(0,0,z),q,4.5,"timber_brown",5); bl.append(((q[0]*.74,q[1]*.74,q[2]-5),(r_*.36+9,r_*.36+9,13)))
+for i in range(3): a=i*1.9; z=96+i*22; beam("stub",(0,0,z),(math.cos(a)*34,math.sin(a)*34,z+5),4,"timber_brown",5)
+leafcloud("leaves",bl+[((0,0,640),(18,18,46))],3300,17,6.5,"leaf_dark"); box("col_trunk",(0,0,64),(34,34,128)); done("tree_redwood_old")

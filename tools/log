@@ -1,13 +1,13 @@
 Creating render device for graphics adapter 0 'NVIDIA GeForce RTX 4060' [VendorId 0x10DE / DeviceId 0x2882]: 32.0.16.1088
 Failed loading resource "scripts/detail_prop_types.vdata_c" (ERROR_FILEOPEN: File not found)
-Unzip the_school.vpk (544 files):
-Done (0.1 sec: 60.9ms read, 11.0ms write 111.3mb).
+Unzip the_school.vpk (546 files):
+Done (0.1 sec: 57.5ms read, 24.5ms write 111.3mb).
 - csgo_addons\the\maps\the_school.vmap
 Initialized Embree v4.04.00.
 Failed loading resource "models/weapons/w_eq_tablet_dropped.vmdl_c" (ERROR_FILEOPEN: File not found)
 Settling physics objects...
 no objects to settle
-Preprocessing Lights [0....1....2....3....4....5....6....7....8....9....] Done (9.11 seconds)
+Preprocessing Lights [0....1....2....3....4....5....6....7....8....9....] Done (8.92 seconds)
 Assigned 1 Light Shadow Slots, 0 failed (max slot 0).
 Building map "maps\the_school"...
 
@@ -19,7 +19,7 @@ Loading Map...
   +- csgo_addons\the\maps\the_school\entities\unnamed_1806.vmdl
   +- csgo_addons\the\maps\the_school\entities\unnamed_1810.vmdl
 Failed to load models/weapons/w_eq_tablet_dropped.vmdl!
-Done (2.40 seconds)                    
+Done (2.35 seconds)                    
 Failed to load model for prop models/weapons/w_eq_tablet_dropped.vmdl!
 Building ray trace environment...
 Failed loading resource "models/weapons/w_eq_tablet_dropped.vmdl_c" (ERROR_FILEOPEN: File not found)
@@ -32,7 +32,7 @@ Building map visibility
 Loading kd-trees
 Successfully read C:\Users\alex2\AppData\Local\Temp\csgo_addons\the\maps\the_school.rte
 Successfully unserialized ray tracing environment.
-Convert RTE with 66918 triangles in 0.06s
+Convert RTE with 66978 triangles in 0.06s
 Loaded 0 LOS hints from e:\steamlibrary\steamapps\common\counter-strike global offensive\game\csgo_addons\the\maps\the_school.los! (0.0 seconds)
 Loaded 0 LOS hints from E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\content\csgo_addons\the\maps\the_school.los! (0.0 seconds)
 VIS3: Build partitioned PVS!
@@ -40,26 +40,26 @@ VIS3: Build partitioned PVS!
 1) 64x64x64 voxel hint
 Hint 64.00 (256.00 regions)
 Hint 64.00 (256.00 regions)
-Voxelize (8 units) took 15.85 seconds (3,052,121 nodes)
-Outside detection took 2.21 seconds
-Generated clusters for 236637 regions in 3.73 seconds
-253319 clusters generated
-Distance merged regions (227279 merged to 3888)
-Pre-merged nodes 1.18 seconds
-pre-merged to 29928 clusters
+Voxelize (8 units) took 14.20 seconds (3,052,121 nodes)
+Outside detection took 2.15 seconds
+Generated clusters for 236641 regions in 3.68 seconds
+253150 clusters generated
+Distance merged regions (227288 merged to 3886)
+Pre-merged nodes 1.20 seconds
+pre-merged to 29748 clusters
 MergeClusterSet costs after first pass   min:20.0 max:20.0 avg:20.0
 MergeClusterSet costs after first pass   min:20.0 max:20.0 avg:20.0
-Merged to 22008 clusters in first pass
+Merged to 21960 clusters in first pass
 MergeClusterSet costs after first pass   min:20.0 max:20.0 avg:20.0
 MergeClusterSet costs after first pass   min:20.0 max:20.0 avg:20.0
-Merged to 21759 clusters in second pass
+Merged to 21711 clusters in second pass
 MergeClusterSet costs after first pass   min:20.0 max:20.0 avg:20.0
-Merged cluster lists in 0.71 seconds [20825 clusters]
-Compacted to 2698669 regions (20825 clusters) in 0.05 seconds [target 16382 clusters]
-Assigned 20825 clusters in 0.32 seconds
-67.60 MB bytes tree size
-Sample vis for 20825 clusters
-CNeighboringClustersList::Build() completed 266880 neighbors (1.1s)
+Merged cluster lists in 0.72 seconds [20760 clusters]
+Compacted to 2698567 regions (20760 clusters) in 0.04 seconds [target 16382 clusters]
+Assigned 20760 clusters in 0.33 seconds
+67.59 MB bytes tree size
+Sample vis for 20760 clusters
+CNeighboringClustersList::Build() completed 265764 neighbors (1.2s)
 Creating thread pool with 19 threads
 ClusterCenterRayGenerator pass 1: 0...1...2...3...4...5...6...7...8...9...10
 ClusterCenterRayGenerator pass 2: 0...1...2...3...4...5...6...7...8...9...10
@@ -73,80 +73,80 @@ ClusterCenterRayGenerator pass 9: 0...1...2...3...4...5...6...7...8...9...10
 ClusterCenterRayGenerator pass 10: 0...1...2...3...4...5...6...7...8...9...10
 ClusterCenterRayGenerator pass 11: 0...1...2...3...4...5...6...7...8...9...10
 ClusterCenterRayGenerator pass 12: 0...1...2...3...4...5...6...7...8...9...10
-ClusterCenterRayGenerator complete in 28.4s, 97,296,314 rays cast, 9,091,769 useful rays found
-LOS Scan tried 97,296,314, found 9,091,769 useful LOS rays (28s).
-Target 81728 clusters, clamped to 4094, grid size 8.0
-Built 20,825 clusters in 0.2s
-20825 clusters, 3 steps
+ClusterCenterRayGenerator complete in 28.0s, 96,890,814 rays cast, 9,100,756 useful rays found
+LOS Scan tried 96,890,814, found 9,100,756 useful LOS rays (28s).
+Target 81632 clusters, clamped to 4094, grid size 8.0
+Built 20,760 clusters in 0.2s
+20760 clusters, 3 steps
 Merge vis clusters:0...1...2...3...4...5...6...7...8...9...10
-Merged to 16,384 clusters in 55.5s (52.6s recompute, 67 passes)
+Merged to 16,384 clusters in 51.8s (48.9s recompute, 66 passes)
 Merge vis clusters:0...1...2...3...4...5...6...7...8...9...10
-Merged to 8,192 clusters in 55.2s (51.6s recompute, 89 passes)
+Merged to 8,192 clusters in 53.5s (49.9s recompute, 90 passes)
 Merge vis clusters:0...1...2...3...4...5...6...7...8...9...10
-Merged to 4,096 clusters in 53.5s (52.4s recompute, 2643 passes)
-164.5s total merge time
+Merged to 4,096 clusters in 54.9s (53.8s recompute, 2699 passes)
+160.4s total merge time
 Adaptive border clusters (0s)
 Computed 4078 clusters visible to sky
 Skipping solid voxels in sunlight visibility
-Raytraced sun visibility in 1553.692ms (3727 visible clusters)
+Raytraced sun visibility in 1547.468ms (3708 visible clusters)
 Collapsing resolution of 3052121 nodes
-Reduced node memory from 28,418,872 bytes to 789,688 bytes in 4 iterations
-Reduced node count from 3052121 to 21281, regions from 250119 to 38715
-Initial regions 2698669, collapsed to 38715
-3190 unique masks (of 38,715 regions)
+Reduced node memory from 28,417,208 bytes to 789,576 bytes in 4 iterations
+Reduced node count from 3052121 to 21345, regions from 250015 to 38676
+Initial regions 2698567, collapsed to 38676
+3168 unique masks (of 38,676 regions)
 Compute enclosed cluster lists
-9598 cluster lists, 70668 elements (0.0208s) (1 zeros)
+9521 cluster lists, 70375 elements (0.0204s) (1 zeros)
 Wrote vis resource 2.82 MB bytes
-Visibility complete in 234.79s.
+Visibility complete in 228.38s.
 Building path trace scene info...Failed loading resource "models/weapons/w_eq_tablet_dropped.vmdl_c" (ERROR_FILEOPEN: File not found)
 
 
 
-This map uses 3.97% of the available kv3 file for 'scene_meshes.kv3' before passing to vrad.
- [**------------------------------] 3.97% kv3 buffer
+This map uses 3.95% of the available kv3 file for 'scene_meshes.kv3' before passing to vrad.
+ [**------------------------------] 3.95% kv3 buffer
 
-Done (0.19 seconds)                    
+Done (0.22 seconds)                    
 Precomputing light vis membershipDone (0.00 seconds)                    
 Collecting Mesh Edges [0....1....2....3....4....5....6....7....8....9....] Done (0.28 seconds)
-Fixing T-junction Edge Cracks [0....1....2....3....4....5....6....7....8....9....] Done (1.01 seconds)
+Fixing T-junction Edge Cracks [0....1....2....3....4....5....6....7....8....9....] Done (1.02 seconds)
 Could not load models/weapons/w_eq_tablet_dropped.vmdl
 
 Bake Lighting
 Build: pc64 Dec 14 2026 16:46:29
 Charting 0 instances    	 [0....1....2....3....4....5....6....7....8....9....] Done (0.00 seconds)
-Charting 16111 unique meshes	 [0....1....2....3....4....5....6....7....8....9....] Done (0.62 seconds)
-Packing 508778 UV charts onto atlas...
-  Pass 1 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (0.16 seconds) - (0.149205)
-  Pass 2 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (0.72 seconds) + (0.074602)
-  Pass 3 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (1.36 seconds) - (0.111903)
-  Pass 4 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (1.26 seconds) + (0.093253)
-Mesh with HammerNodeId=12309, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
-Mesh with HammerNodeId=12378, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
-Mesh with HammerNodeId=16350, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2328x1
-Mesh with HammerNodeId=12310, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
-Mesh with HammerNodeId=12379, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
-Mesh with HammerNodeId=12377, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2724x1
-Mesh with HammerNodeId=16362, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
-Mesh with HammerNodeId=16340, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
-Mesh with HammerNodeId=14969, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2568x1
-Mesh with HammerNodeId=14532, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2492x1
-Mesh with HammerNodeId=13500, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=13213, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=15409, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=15195, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=12909, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=13554, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=13267, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=12644, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=15739, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.4%), 4052x17
-Mesh with HammerNodeId=12969, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=12703, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=16406, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
-Mesh with HammerNodeId=16496, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=16000, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
+Charting 16116 unique meshes	 [0....1....2....3....4....5....6....7....8....9....] Done (0.63 seconds)
+Packing 508817 UV charts onto atlas...
+  Pass 1 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (0.17 seconds) - (0.149244)
+  Pass 2 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (0.73 seconds) + (0.074622)
+  Pass 3 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (1.36 seconds) - (0.111933)
+  Pass 4 of 4 ->[0....1....2....3....4....5....6....7....8....9....] Done (1.27 seconds) + (0.093278)
+Mesh with HammerNodeId=12315, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2916x1
+Mesh with HammerNodeId=12384, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
+Mesh with HammerNodeId=16356, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2328x1
+Mesh with HammerNodeId=12316, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2916x1
+Mesh with HammerNodeId=12385, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2912x1
+Mesh with HammerNodeId=12383, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2724x1
+Mesh with HammerNodeId=16368, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
+Mesh with HammerNodeId=16346, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
+Mesh with HammerNodeId=14975, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2568x1
+Mesh with HammerNodeId=14538, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2492x1
+Mesh with HammerNodeId=13506, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=13219, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=15415, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=15201, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=12915, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=13560, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=13273, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=12650, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=15745, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.4%), 4052x17
+Mesh with HammerNodeId=12975, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=12709, material materials/shared/wood_orange.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=16412, material materials/shared/cream_panel.vmat is extremely large in lightmap (0.0%), 2376x1
+Mesh with HammerNodeId=16502, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=16006, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
 Mesh with HammerNodeId=4089, material materials/shared/woodchip.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=15728, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
-Mesh with HammerNodeId=16406, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=15734, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
+Mesh with HammerNodeId=16412, material materials/shared/ceiling_white.vmat is extremely large in lightmap (0.0%), 4052x1
 Mesh with HammerNodeId=2, material models/generic/pipe01/pipe_metal01a_paint_red.vmat is extremely large in lightmap (17.4%), 2628x1111
 LPV Atlas Size: 112x112x28 Size Increase: 207.01%
 ==== Baking 4096 x 4096 lightmap ====
@@ -163,56 +163,56 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   Creating render device for graphics adapter 0 'NVIDIA GeForce RTX 4060' [VendorId 0x10DE / DeviceId 0x2882]: 610.88.0.0
   Vulkan Physical Device: NVIDIA GeForce RTX 4060
   Num Threads: 19
-  Loading 342 resources... Done (6.91 seconds)
-  Creating VB/IB/BLAS for 7126 meshes... Done (1.27 seconds)
-  Creating ray trace scene world with 17440 instances... Done (0.01 seconds)
-  11.73 MB mesh positions (977.40 KB verts), 8.29 MB mesh indices (2.07 MB verts)
-  17440 mesh instances
-  Loading lightmap_packing_geometry.dat... Done (2.09 seconds)
-  Compute block 1/16 on GPU... Done (0.63 seconds)  [GPU memory usage (WDDM): 1.53 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 2/16 on GPU... Done (0.23 seconds)  [GPU memory usage (WDDM): 1.54 GB / 7.75 GB (rendersystem: 997.57 MB)]
-  Compute block 3/16 on GPU... Done (0.27 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 930.47 MB)]
-  Compute block 4/16 on GPU... Done (0.22 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 965.07 MB)]
-  Compute block 5/16 on GPU... Done (0.28 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 965.07 MB)]
-  Compute block 6/16 on GPU... Done (0.31 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 965.07 MB)]
-  Compute block 7/16 on GPU... Done (0.25 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 8/16 on GPU... Done (0.27 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 9/16 on GPU... Done (0.44 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 10/16 on GPU... Done (0.45 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 11/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 12/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 964.02 MB)]
-  Compute block 13/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.51 GB / 7.75 GB (rendersystem: 1.01 GB)]
-  Compute block 14/16 on GPU... Done (0.40 seconds)  [GPU memory usage (WDDM): 1.56 GB / 7.75 GB (rendersystem: 1.05 GB)]
+  Loading 342 resources... Done (4.88 seconds)
+  Creating VB/IB/BLAS for 7131 meshes... Done (1.39 seconds)
+  Creating ray trace scene world with 17447 instances... Done (0.01 seconds)
+  11.64 MB mesh positions (970.31 KB verts), 8.25 MB mesh indices (2.06 MB verts)
+  17447 mesh instances
+  Loading lightmap_packing_geometry.dat... Done (0.35 seconds)
+  Compute block 1/16 on GPU... Done (0.56 seconds)  [GPU memory usage (WDDM): 1.53 GB / 7.75 GB (rendersystem: 964.02 MB)]
+  Compute block 2/16 on GPU... Done (0.24 seconds)  [GPU memory usage (WDDM): 1.53 GB / 7.75 GB (rendersystem: 997.57 MB)]
+  Compute block 3/16 on GPU... Done (0.26 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 932.56 MB)]
+  Compute block 4/16 on GPU... Done (0.23 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 967.17 MB)]
+  Compute block 5/16 on GPU... Done (0.25 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 967.17 MB)]
+  Compute block 6/16 on GPU... Done (0.31 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 967.17 MB)]
+  Compute block 7/16 on GPU... Done (0.27 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 8/16 on GPU... Done (0.28 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 9/16 on GPU... Done (0.44 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 10/16 on GPU... Done (0.44 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 11/16 on GPU... Done (0.43 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 12/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.47 GB / 7.75 GB (rendersystem: 966.12 MB)]
+  Compute block 13/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.52 GB / 7.75 GB (rendersystem: 1.01 GB)]
+  Compute block 14/16 on GPU... Done (0.41 seconds)  [GPU memory usage (WDDM): 1.56 GB / 7.75 GB (rendersystem: 1.05 GB)]
   Compute block 15/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.60 GB / 7.75 GB (rendersystem: 1.09 GB)]
-  Compute block 16/16 on GPU... Done (0.42 seconds)  [GPU memory usage (WDDM): 1.61 GB / 7.75 GB (rendersystem: 1.10 GB)]
-  Lightmapping took 11.34 seconds
-  Removing fireflies... found 145805 fireflies in 0.4s
+  Compute block 16/16 on GPU... Done (0.44 seconds)  [GPU memory usage (WDDM): 1.61 GB / 7.75 GB (rendersystem: 1.10 GB)]
+  Lightmapping took 10.89 seconds
+  Removing fireflies... found 145082 fireflies in 0.4s
   Wrote fireflies.exr
-  Median Filter (7x7)... Done (5.03 seconds)
-  Dilate Over Invalid Using JFA... Done (0.34 seconds)
-  Transforming AHD to world space... Done (0.05 seconds)
-  Welding seams... Done (4.73 seconds)
+  Median Filter (7x7)... Done (5.18 seconds)
+  Dilate Over Invalid Using JFA... Done (0.33 seconds)
+  Transforming AHD to world space... Done (0.04 seconds)
+  Welding seams... Done (4.78 seconds)
   Transforming AHD back to tangent space... Done (0.05 seconds)
-  Writing irradiance.exr... Done (0.05 seconds)
-  Writing directional_irradiance.exr... Done (0.21 seconds)
+  Writing irradiance.exr... Done (0.07 seconds)
+  Writing directional_irradiance.exr... Done (0.09 seconds)
   Writing direct_light_shadows.exr... Done (0.18 seconds)
-  Writing lightmap_chart_color.exr... Done (0.59 seconds)
+  Writing lightmap_chart_color.exr... Done (0.73 seconds)
   lightmap_free_memory: released 1600.3 MB (+packing geo)
-  Compute 65x65x5 LPV_219775656 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 3.05 seconds
+  Compute 65x65x5 LPV_219775656 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 3.32 seconds
   Wrote lpv_219775656_ambientcube_noisy.exr (325x623x1).
-  Wrote lpv_219775656_fireflies.exr (54 fireflies)
-  LPV Resolve... Done (0.01 seconds)
+  Wrote lpv_219775656_fireflies.exr (51 fireflies)
+  LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775656_ambientcube.exr (325x623x1).
   Wrote lpv_219775656_dlshd.exr (325x89x1).
-  Compute 93x93x5 LPV_219775657 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.09 seconds
+  Compute 93x93x5 LPV_219775657 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.08 seconds
   Wrote lpv_219775657_ambientcube_noisy.exr (465x133x1).
-  Wrote lpv_219775657_fireflies.exr (355 fireflies)
+  Wrote lpv_219775657_fireflies.exr (195 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775657_ambientcube.exr (465x133x1).
   Wrote lpv_219775657_dlshd.exr (465x19x1).
-  Compute 52x52x5 LPV_219775658 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.41 seconds
+  Compute 52x52x5 LPV_219775658 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.44 seconds
   Wrote lpv_219775658_ambientcube_noisy.exr (260x266x1).
-  Wrote lpv_219775658_fireflies.exr (24 fireflies)
+  Wrote lpv_219775658_fireflies.exr (21 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775658_ambientcube.exr (260x266x1).
   Wrote lpv_219775658_dlshd.exr (260x38x1).
@@ -228,13 +228,13 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775660_ambientcube.exr (200x42x1).
   Wrote lpv_219775660_dlshd.exr (200x6x1).
-  Compute 37x37x5 LPV_219775661 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
+  Compute 37x37x5 LPV_219775661 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.26 seconds
   Wrote lpv_219775661_ambientcube_noisy.exr (185x273x1).
   Wrote lpv_219775661_fireflies.exr (39 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775661_ambientcube.exr (185x273x1).
   Wrote lpv_219775661_dlshd.exr (185x39x1).
-  Compute 93x93x5 LPV_219775662 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.56 seconds
+  Compute 93x93x5 LPV_219775662 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
   Wrote lpv_219775662_ambientcube_noisy.exr (465x210x1).
   Wrote lpv_219775662_fireflies.exr (30 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -246,7 +246,7 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775663_ambientcube.exr (45x238x1).
   Wrote lpv_219775663_dlshd.exr (45x34x1).
-  Compute 4x4x5 LPV_219775664 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
+  Compute 4x4x5 LPV_219775664 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
   Wrote lpv_219775664_ambientcube_noisy.exr (20x119x1).
   Wrote lpv_219775664_fireflies.exr (10 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -270,13 +270,13 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775667_ambientcube.exr (225x273x1).
   Wrote lpv_219775667_dlshd.exr (225x39x1).
-  Compute 17x17x3 LPV_219775668 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
+  Compute 17x17x3 LPV_219775668 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.08 seconds
   Wrote lpv_219775668_ambientcube_noisy.exr (51x105x1).
   Wrote lpv_219775668_fireflies.exr (19 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775668_ambientcube.exr (51x105x1).
   Wrote lpv_219775668_dlshd.exr (51x15x1).
-  Compute 10x10x5 LPV_219775669 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
+  Compute 10x10x5 LPV_219775669 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
   Wrote lpv_219775669_ambientcube_noisy.exr (50x280x1).
   Wrote lpv_219775669_fireflies.exr (60 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -306,7 +306,7 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775673_ambientcube.exr (165x84x1).
   Wrote lpv_219775673_dlshd.exr (165x12x1).
-  Compute 12x12x5 LPV_219775674 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
+  Compute 12x12x5 LPV_219775674 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
   Wrote lpv_219775674_ambientcube_noisy.exr (60x196x1).
   Wrote lpv_219775674_fireflies.exr (56 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -314,7 +314,7 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   Wrote lpv_219775674_dlshd.exr (60x28x1).
   Compute 26x26x5 LPV_219775675 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
   Wrote lpv_219775675_ambientcube_noisy.exr (130x77x1).
-  Wrote lpv_219775675_fireflies.exr (43 fireflies)
+  Wrote lpv_219775675_fireflies.exr (45 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775675_ambientcube.exr (130x77x1).
   Wrote lpv_219775675_dlshd.exr (130x11x1).
@@ -324,13 +324,13 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775676_ambientcube.exr (33x245x1).
   Wrote lpv_219775676_dlshd.exr (33x35x1).
-  Compute 11x11x3 LPV_219775677 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.08 seconds
+  Compute 11x11x3 LPV_219775677 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
   Wrote lpv_219775677_ambientcube_noisy.exr (33x245x1).
   Wrote lpv_219775677_fireflies.exr (2 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775677_ambientcube.exr (33x245x1).
   Wrote lpv_219775677_dlshd.exr (33x35x1).
-  Compute 11x11x3 LPV_219775678 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
+  Compute 11x11x3 LPV_219775678 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.08 seconds
   Wrote lpv_219775678_ambientcube_noisy.exr (33x245x1).
   Wrote lpv_219775678_fireflies.exr (25 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -342,13 +342,13 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775679_ambientcube.exr (33x245x1).
   Wrote lpv_219775679_dlshd.exr (33x35x1).
-  Compute 40x40x3 LPV_219775680 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
+  Compute 40x40x3 LPV_219775680 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
   Wrote lpv_219775680_ambientcube_noisy.exr (120x56x1).
   Wrote lpv_219775680_fireflies.exr (4 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775680_ambientcube.exr (120x56x1).
   Wrote lpv_219775680_dlshd.exr (120x8x1).
-  Compute 40x40x3 LPV_219775681 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.07 seconds
+  Compute 40x40x3 LPV_219775681 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
   Wrote lpv_219775681_ambientcube_noisy.exr (120x77x1).
   Wrote lpv_219775681_fireflies.exr (10 fireflies)
   LPV Resolve... Done (0.00 seconds)
@@ -356,7 +356,7 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   Wrote lpv_219775681_dlshd.exr (120x11x1).
   Compute 40x40x3 LPV_219775682 [..voxelize....0....1....2....3....4....5....6....7....8....9....10....] Done in 0.06 seconds
   Wrote lpv_219775682_ambientcube_noisy.exr (120x56x1).
-  Wrote lpv_219775682_fireflies.exr (4 fireflies)
+  Wrote lpv_219775682_fireflies.exr (6 fireflies)
   LPV Resolve... Done (0.00 seconds)
   Wrote lpv_219775682_ambientcube.exr (120x56x1).
   Wrote lpv_219775682_dlshd.exr (120x8x1).
@@ -386,63 +386,63 @@ VRAD3-GPU   VRAD3 - Distributed Lighting Tool
   Wrote lpv_219775686_dlshd.exr (114x8x1).
   lpv_free_memory: released 0.2 MB
   Exiting (code 0)
-0....1....2....3....4....5....6....7....8....9....] Done (51.68 seconds)
-ProcessReceivedLightingPackets [0....1....2....3....4....5....6....7....8....9....] Done (1.62 seconds)
+0....1....2....3....4....5....6....7....8....9....] Done (46.65 seconds)
+ProcessReceivedLightingPackets [0....1....2....3....4....5....6....7....8....9....] Done (1.61 seconds)
 Writing E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\_vrad3\lpv_atlas_ambientcube.exr (3136x784x1)...Done
 Writing E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\_vrad3\lpv_atlas_dlshd.exr (3136x112x1)...  +- csgo_addons\the\maps\the_school\lightmaps\env_light_probe_volume_atlas.vtex
        Read 1 Input(s): 7ms
-       Generated Mips and Output: 7ms
-       Encoding 112x112x168 texture to BC6H (Q=3): 577ms
+       Generated Mips and Output: 16ms
+       Encoding 112x112x168 texture to BC6H (Q=3): 772ms
        Compressed lz4 2058kb -> on disk 801kb (38%): 17ms
   +- csgo_addons\the\maps\the_school\lightmaps\env_light_probe_volume_atlas_dlshd.vtex
-       Read 1 Input(s): 1ms
+       Read 1 Input(s): 0ms
        Generated Mips and Output: 1ms
-       Encoding 112x112x28 texture to BC7 (Q=3): 125ms
-       Compressed lz4 343kb -> on disk 32kb (9%): 3ms
+       Encoding 112x112x28 texture to BC7 (Q=3): 181ms
+       Compressed lz4 343kb -> on disk 31kb (9%): 5ms
 Compressing Lightmaps...
   +- csgo_addons\the\maps\the_school\lightmaps\direct_light_shadows.vtex
        Read 1 Input(s): 15ms
-       Generated Mips and Output: 95ms
-       Encoding 4096x4096x1 texture to ATI1N (Q=3): 100ms
-       Compressed lz4 8192kb -> on disk 548kb (6%): 44ms
+       Generated Mips and Output: 99ms
+       Encoding 4096x4096x1 texture to ATI1N (Q=3): 140ms
+       Compressed lz4 8192kb -> on disk 552kb (6%): 44ms
   +- csgo_addons\the\maps\the_school\lightmaps\irradiance.vtex
-       Read 1 Input(s): 16ms
-       Generated Mips and Output: 55ms
-       Encoding 4096x4096x1 texture to BC6H (Q=3): 1597ms
-       Compressed lz4 16384kb -> on disk 5899kb (36%): 210ms
+       Read 1 Input(s): 15ms
+       Generated Mips and Output: 57ms
+       Encoding 4096x4096x1 texture to BC6H (Q=3): 1610ms
+       Compressed lz4 16384kb -> on disk 5889kb (35%): 212ms
   +- csgo_addons\the\maps\the_school\lightmaps\debug_chart_color.vtex
-       Read 1 Input(s): 20ms
-       Generated Mips and Output: 60ms
-       Encoding 4096x4096x1 texture to DXT1 (Q=3): 534ms
-       Compressed lz4 8192kb -> on disk 826kb (10%): 71ms
+       Read 1 Input(s): 15ms
+       Generated Mips and Output: 53ms
+       Encoding 4096x4096x1 texture to DXT1 (Q=3): 588ms
+       Compressed lz4 8192kb -> on disk 829kb (10%): 66ms
   +- csgo_addons\the\maps\the_school\lightmaps\directional_irradiance.vtex
-       Read 1 Input(s): 16ms
-       Generated Mips and Output: 58ms
-       Encoding 4096x4096x1 texture to DXT1 (Q=3): 704ms
-       Compressed lz4 8192kb -> on disk 3631kb (44%): 97ms
-47057 / 2443950 (01%) of triangles are at least 240.000000 units away from lightmap resolution volumes
-LIGHTMAP QUERY SIMPLIFY: indices 7138533->3566562
-LIGHTMAP QUERY MEM: verts 3162354->3000426, indices 7331850->3566562 (76mb -> 59mb)
+       Read 1 Input(s): 15ms
+       Generated Mips and Output: 55ms
+       Encoding 4096x4096x1 texture to DXT1 (Q=3): 742ms
+       Compressed lz4 8192kb -> on disk 3632kb (44%): 102ms
+47198 / 2444054 (01%) of triangles are at least 240.000000 units away from lightmap resolution volumes
+LIGHTMAP QUERY SIMPLIFY: indices 7138437->3566688
+LIGHTMAP QUERY MEM: verts 3162536->3000355, indices 7332162->3566688 (76mb -> 59mb)
 Added lightmap query data to VPK: maps\the_school\lightmaps\lightmap_query_data.kv3
-  Vertex Data Uncompressed: 48006816 bytes
-  Index Data Uncompressed: 14266248 bytes
-Baked Lighting Total Time : (0 hrs 1 mins 7 seconds)
+  Vertex Data Uncompressed: 48005680 bytes
+  Index Data Uncompressed: 14266752 bytes
+Baked Lighting Total Time : (0 hrs 1 mins 2 seconds)
 Generate Overlay Meshes...[Failed loading resource "models/weapons/w_eq_tablet_dropped.vmdl_c" (ERROR_FILEOPEN: File not found)
 Failed to load models/weapons/w_eq_tablet_dropped.vmdl!
-0....1....2....3....4....5....6....7....8....9....] Done (0.19 seconds)
+0....1....2....3....4....5....6....7....8....9....] Done (0.18 seconds)
 Failed to read data for models/weapons/w_eq_tablet_dropped.vmdl
-Splitting geometry using visibility...[0....1....2....3....4....5....6....7....8....9....] Done (1.71 seconds)
-Found 178647/2363905 triangles outside of vis, 39272/2363905 with too many overlaps
-Clustering 3976 meshes with no vis membership (volume size 1024, max 2048 triangles, from game default)
-Building render clusters... 3976 meshes, 217919 triangles... 46 clusters (0.06 seconds)
+Splitting geometry using visibility...[0....1....2....3....4....5....6....7....8....9....] Done (1.77 seconds)
+Found 178349/2364009 triangles outside of vis, 48906/2364009 with too many overlaps
+Clustering 4097 meshes with no vis membership (volume size 1024, max 2048 triangles, from game default)
+Building render clusters... 4097 meshes, 227255 triangles... 47 clusters (0.06 seconds)
 Splitting geometry using visibility...[0....1....2....3....4....5....6....7....8....9....] Done (0.02 seconds)
-Found 49/27311 triangles outside of vis, 191/27311 with too many overlaps
+Found 49/27313 triangles outside of vis, 190/27313 with too many overlaps
 Clustering 46 meshes with no vis membership (volume size 1024, max 2048 triangles, from game default)
-Building render clusters... 46 meshes, 240 triangles... 47 clusters (0.00 seconds)
+Building render clusters... 46 meshes, 239 triangles... 48 clusters (0.00 seconds)
 Splitting geometry using visibility...[0....1....2....3....4....5....6....7....8....9....] Done (0.01 seconds)
 Found 8/26122 triangles outside of vis, 0/26122 with too many overlaps
 Clustering 2 meshes with no vis membership (volume size 1024, max 2048 triangles, from game default)
-Building render clusters... 2 meshes, 8 triangles... 48 clusters (0.00 seconds)
+Building render clusters... 2 meshes, 8 triangles... 49 clusters (0.00 seconds)
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c0_s_cb_b_vism0_mt_hostage_head_varianta.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c1_s_cb_b_vism0_mt_hostage_body_varianta.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c2_s_cb_b_vism0_mt_chicken_catalan_tan.vmdl
@@ -480,8 +480,8 @@ Created 0+0 overlay sceneobjects for 0 meshes in 0 groups, 0 materials
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c28_s_mesh_overlay28.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c29_s_mesh_overlay29.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c30_s_mesh_overlay30.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c31_s_mesh_overlay31.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c32_s_mesh_overlay32_nz_nsh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c31_s_mesh_overlay31_nz_nsh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c32_s_mesh_overlay32.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c33_s_mesh_overlay33.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c34_s_mesh_overlay34.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c35_s_mesh_overlay35.vmdl
@@ -636,7 +636,7 @@ Created 0+0 overlay sceneobjects for 0 meshes in 0 groups, 0 materials
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c16_s_mesh_overlay181.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c18_s_nv_mesh_overlay182.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c19_s_nv_mesh_overlay183.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c46_s_nv_mesh_overlay184.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c47_s_nv_mesh_overlay184.vmdl
 Created 188+0 overlay sceneobjects for 225 meshes in 185 groups, 79 materials
 	materials/decals/dust_poster5.vmat (1 meshes)
 	materials/decals/graffiti_venice_04.vmat (2 meshes)
@@ -648,13 +648,13 @@ Created 188+0 overlay sceneobjects for 225 meshes in 185 groups, 79 materials
 	materials/decals/bombsite_letter_a.vmat (2 meshes)
 	materials/decals/graffiti_venice_02.vmat (3 meshes)
 	materials/decals/graffiti_venice_07.vmat (2 meshes)
-	materials/de_nuke/hr_nuke/puddle_sheet_001.vmat (5 meshes)
+	materials/de_nuke/hr_nuke/puddle_sheet_001.vmat (6 meshes)
 	materials/decals/decalgraffiti051a.vmat (1 meshes)
 	materials/cs_office/cs_poster_greed.vmat (3 meshes)
 	materials/decals/graffiti_tag_03.vmat (1 meshes)
 	materials/de_mirage/decals/poster_a_decal.vmat (2 meshes)
 	materials/decals/italy_chiuso_graffitti.vmat (1 meshes)
-	materials/decals/milstains002.vmat (25 meshes)
+	materials/decals/milstains002.vmat (24 meshes)
 	materials/de_overpass/overlays/grime_patch_1.vmat (4 meshes)
 	materials/de_mirage/decals/poster_c_decal.vmat (2 meshes)
 	materials/decals/hr_decals/large_stain_a.vmat (3 meshes)
@@ -738,7 +738,6 @@ Added aggregate with 2 meshes, 2 fragments, 2,828 tris [models/generic/tv_crt_vh
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c0_s_cb_b_nomerge4_cs_office_glass_01.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c0_s_cb_b_nomerge5_cs_office_glass_01.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c0_s_cb_nomerge6_sumac_tree_leaves_01.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c0_s_cb_nomerge7_sumac_tree_leaves_01.vmdl
 Added aggregate with 2 meshes, 2 fragments, 196 tris [dev/helper/reflectivity_90b.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_reflectivity_90b_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 6 tris [dev/helper/reflectivity_90b.vmat]
@@ -755,7 +754,7 @@ Added aggregate with 1 meshes, 1 fragments, 3,520 tris [materials/ar_baggage/lug
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_baggage_luggage_01_0.vmdl
 Added aggregate with 24 meshes, 24 fragments, 202 tris [materials/buildings/carpet001.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_carpet001_0.vmdl
-Added aggregate with 17 meshes, 17 fragments, 110 tris [materials/carpet/carpet03.vmat]
+Added aggregate with 15 meshes, 15 fragments, 110 tris [materials/carpet/carpet03.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_carpet03_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 30 tris [materials/ceiling/hr_c/hr_ceiling_tile_001_color.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hr_ceiling_tile_001_color_0.vmdl
@@ -771,11 +770,11 @@ Added aggregate with 2 meshes, 2 fragments, 4,340 tris [materials/cs_italy/trim/
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_italy_railingkit_metal_01_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 1,337 tris [materials/de_anubis/anubis_wood_planks01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_anubis_wood_planks01_0.vmdl
-Added aggregate with 11 meshes, 11 fragments, 49 tris [materials/de_dust/hr_dust/hr_dust_blend_plaster_white_01.vmat]
+Added aggregate with 12 meshes, 12 fragments, 49 tris [materials/de_dust/hr_dust/hr_dust_blend_plaster_white_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hr_dust_blend_plaster_white_01_0.vmdl
-Added aggregate with 67 meshes, 67 fragments, 42,636 tris [materials/de_inferno/gates/inferno_metalgates_01a_base.vmat]
+Added aggregate with 64 meshes, 64 fragments, 42,636 tris [materials/de_inferno/gates/inferno_metalgates_01a_base.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_inferno_metalgates_01a_base_0.vmdl
-Added aggregate with 6 meshes, 6 fragments, 90 tris [materials/de_inferno/ground/inferno_stone_floor_05_dark.vmat]
+Added aggregate with 5 meshes, 5 fragments, 90 tris [materials/de_inferno/ground/inferno_stone_floor_05_dark.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_inferno_stone_floor_05_dark_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 1,104 tris [materials/de_inferno/trim/inferno_trim_wood01_painted_blend_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_inferno_trim_wood01_painted_blend_01_0.vmdl
@@ -803,7 +802,7 @@ Added aggregate with 11 meshes, 11 fragments, 112 tris [materials/dev/dev_measur
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dev_measuregeneric01_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 24,843 tris [materials/dev/gray_50.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_gray_50_0.vmdl
-Added aggregate with 19 meshes, 19 fragments, 158 tris [materials/dev/reflectivity_30.vmat]
+Added aggregate with 18 meshes, 18 fragments, 158 tris [materials/dev/reflectivity_30.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_reflectivity_30_0.vmdl
 Added aggregate with 8 meshes, 8 fragments, 70 tris [materials/metal/hr_metal/hr_metal_corrugated_001.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hr_metal_corrugated_001_0.vmdl
@@ -889,7 +888,7 @@ Added aggregate with 6 meshes, 6 fragments, 28 tris [materials/models/props/cs_o
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_screen_0.vmdl
 Added aggregate with 4 meshes, 4 fragments, 1,181 tris [materials/models/props/de_ancient/ancient_archaelogy/ancient_archaelogy_tools_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_ancient_archaelogy_tools_01_0.vmdl
-Added aggregate with 524 meshes, 524 fragments, 478,396 tris [materials/models/props/de_ancient/ancient_grounds/hr_ancient_ground_rock_01_individual_rocks_wet.vmat]
+Added aggregate with 541 meshes, 541 fragments, 478,396 tris [materials/models/props/de_ancient/ancient_grounds/hr_ancient_ground_rock_01_individual_rocks_wet.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hr_ancient_ground_rock_01_individual_rocks_wet_0.vmdl
 Added aggregate with 10 meshes, 10 fragments, 2,272 tris [materials/models/props/de_ancient/ancient_rock/ancient_river_rock_01_wet.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_ancient_river_rock_01_wet_0.vmdl
@@ -901,7 +900,7 @@ Added aggregate with 1 meshes, 1 fragments, 540 tris [materials/models/props/de_
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_soccerball001_color_0.vmdl
 Added aggregate with 14 meshes, 14 fragments, 10,534 tris [materials/models/props/de_dust/hr_dust/dust_windows/dust_window_frame_wood_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dust_window_frame_wood_01_0.vmdl
-Added aggregate with 20 meshes, 20 fragments, 24,128 tris [materials/models/props/de_dust/hr_dust/foliage/dust_weeds_01.vmat]
+Added aggregate with 32 meshes, 32 fragments, 24,128 tris [materials/models/props/de_dust/hr_dust/foliage/dust_weeds_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dust_weeds_01_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 2,667 tris [materials/models/props/de_dust/hr_dust/foliage/olive_bark_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_olive_bark_01_0.vmdl
@@ -911,29 +910,29 @@ Added aggregate with 3 meshes, 3 fragments, 768 tris [materials/models/props/de_
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_claypot02_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 1,416 tris [materials/models/props/de_inferno/hr_i/table_a/table_a.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_table_a_0.vmdl
-Added aggregate with 6 meshes, 6 fragments, 32,628 tris [materials/models/props/de_inferno/tree_large.vmat]
+Added aggregate with 5 meshes, 5 fragments, 32,628 tris [materials/models/props/de_inferno/tree_large.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_tree_large_0.vmdl
 Added aggregate with 13 meshes, 13 fragments, 145 tris [materials/models/props/de_mirage/wood_roof_plank/wood_ver3_diffuse.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_ver3_diffuse_0.vmdl
-Added aggregate with 5 meshes, 5 fragments, 10,800 tris [materials/models/props/de_nuke/hr_nuke/foliage/barberry_01.vmat]
+Added aggregate with 6 meshes, 6 fragments, 10,800 tris [materials/models/props/de_nuke/hr_nuke/foliage/barberry_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_barberry_01_0.vmdl
-Added aggregate with 2 meshes, 2 fragments, 6,474 tris [materials/models/props/de_nuke/hr_nuke/foliage/beech_bark_01.vmat]
+Added aggregate with 3 meshes, 3 fragments, 6,474 tris [materials/models/props/de_nuke/hr_nuke/foliage/beech_bark_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_beech_bark_01_0.vmdl
-Added aggregate with 3 meshes, 3 fragments, 3,322 tris [materials/models/props/de_nuke/hr_nuke/foliage/beech_branch_01.vmat]
+Added aggregate with 4 meshes, 4 fragments, 3,322 tris [materials/models/props/de_nuke/hr_nuke/foliage/beech_branch_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_beech_branch_01_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 1,700 tris [materials/models/props/de_nuke/hr_nuke/foliage/cedar_branch_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cedar_branch_01_0.vmdl
-Added aggregate with 5 meshes, 5 fragments, 3,748 tris [materials/models/props/de_nuke/hr_nuke/foliage/viburnum_davidii_01_color.vmat]
+Added aggregate with 4 meshes, 4 fragments, 3,748 tris [materials/models/props/de_nuke/hr_nuke/foliage/viburnum_davidii_01_color.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_viburnum_davidii_01_color_0.vmdl
-Added aggregate with 35 meshes, 35 fragments, 21,219 tris [materials/models/props/de_nuke/hr_nuke/foliage/weeds_01.vmat]
+Added aggregate with 33 meshes, 33 fragments, 21,219 tris [materials/models/props/de_nuke/hr_nuke/foliage/weeds_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_weeds_01_0.vmdl
-Added aggregate with 60 meshes, 60 fragments, 99,843 tris [materials/models/props/de_nuke/hr_nuke/foliage/weeds_clover_01.vmat]
+Added aggregate with 90 meshes, 90 fragments, 99,843 tris [materials/models/props/de_nuke/hr_nuke/foliage/weeds_clover_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_weeds_clover_01_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 4,682 tris [materials/models/props/de_nuke/hr_nuke/metal_crate_001/metal_crate_001b.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_metal_crate_001b_0.vmdl
-Added aggregate with 7 meshes, 7 fragments, 2,870 tris [materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmat]
+Added aggregate with 5 meshes, 5 fragments, 2,870 tris [materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_metal_door_001_0.vmdl
-Added aggregate with 8 meshes, 8 fragments, 5,224 tris [materials/models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001.vmat]
+Added aggregate with 6 meshes, 6 fragments, 5,224 tris [materials/models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_metal_railing_001_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 1,184 tris [materials/models/props/de_nuke/hr_nuke/nuke_computers/nuke_supercomputer_02_color.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_nuke_supercomputer_02_color_0.vmdl
@@ -951,7 +950,7 @@ Added aggregate with 1 meshes, 1 fragments, 1,084 tris [materials/models/props/d
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_nuke_office_desk_monitor_color_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 430 tris [materials/models/props/de_nuke/hr_nuke/nuke_vending_machine/nuke_snacks_color.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_nuke_snacks_color_0.vmdl
-Added aggregate with 2 meshes, 2 fragments, 714 tris [materials/models/props/de_train/hr_t/trash_b/food_pile_color.vmat]
+Added aggregate with 3 meshes, 3 fragments, 714 tris [materials/models/props/de_train/hr_t/trash_b/food_pile_color.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_food_pile_color_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 3,850 tris [materials/models/props/de_venice/loggetta_statue_3/loggetta_statue_3.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_loggetta_statue_3_0.vmdl
@@ -973,103 +972,103 @@ Added aggregate with 1 meshes, 1 fragments, 2,400 tris [materials/models/props_l
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_light_shop_0.vmdl
 Added aggregate with 4 meshes, 4 fragments, 856 tris [materials/models/props_office/office_props.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_office_props_0.vmdl
-Added aggregate with 190 meshes, 190 fragments, 876 tris [materials/shared/asphalt.vmat]
+Added aggregate with 196 meshes, 196 fragments, 876 tris [materials/shared/asphalt.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_asphalt_0.vmdl
-Added aggregate with 11 meshes, 11 fragments, 72 tris [materials/shared/asphalt_patch.vmat]
+Added aggregate with 13 meshes, 13 fragments, 72 tris [materials/shared/asphalt_patch.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_asphalt_patch_0.vmdl
-Added aggregate with 33 meshes, 33 fragments, 1,056 tris [materials/shared/asphalt_prop.vmat]
+Added aggregate with 36 meshes, 36 fragments, 1,056 tris [materials/shared/asphalt_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_asphalt_prop_0.vmdl
-Added aggregate with 2 meshes, 2 fragments, 96 tris [materials/shared/boards_weathered.vmat]
+Added aggregate with 3 meshes, 3 fragments, 96 tris [materials/shared/boards_weathered.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_boards_weathered_0.vmdl
-Added aggregate with 12 meshes, 12 fragments, 91 tris [materials/shared/brick_paver.vmat]
+Added aggregate with 6 meshes, 6 fragments, 91 tris [materials/shared/brick_paver.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_brick_paver_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 4,440 tris [materials/shared/brushed_steel_prop.vmat]
+Added aggregate with 12 meshes, 12 fragments, 4,440 tris [materials/shared/brushed_steel_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_brushed_steel_prop_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 324 tris [materials/shared/canvas_cream_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_canvas_cream_prop_0.vmdl
-Added aggregate with 6 meshes, 6 fragments, 672 tris [materials/shared/canvas_red_prop.vmat]
+Added aggregate with 8 meshes, 8 fragments, 672 tris [materials/shared/canvas_red_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_canvas_red_prop_0.vmdl
 Added aggregate with 4 meshes, 4 fragments, 336 tris [materials/shared/canvas_teal_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_canvas_teal_prop_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 528 tris [materials/shared/cardboard_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cardboard_prop_0.vmdl
-Added aggregate with 75 meshes, 75 fragments, 480 tris [materials/shared/carpet_brown.vmat]
+Added aggregate with 74 meshes, 74 fragments, 480 tris [materials/shared/carpet_brown.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_carpet_brown_0.vmdl
-Added aggregate with 110 meshes, 110 fragments, 794 tris [materials/shared/carpet_charcoal.vmat]
+Added aggregate with 118 meshes, 118 fragments, 794 tris [materials/shared/carpet_charcoal.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_carpet_charcoal_0.vmdl
-Added aggregate with 315 meshes, 315 fragments, 4,761 tris [materials/shared/ceiling_white.vmat]
+Added aggregate with 314 meshes, 314 fragments, 4,761 tris [materials/shared/ceiling_white.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_ceiling_white_0.vmdl
-Added aggregate with 503 meshes, 503 fragments, 5,889 tris [materials/shared/concrete_agg.vmat]
+Added aggregate with 498 meshes, 498 fragments, 5,760 tris [materials/shared/concrete_agg.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_concrete_agg_0.vmdl
-Added aggregate with 36 meshes, 36 fragments, 1,477 tris [materials/shared/concrete_agg.vmat]
+Added aggregate with 40 meshes, 40 fragments, 1,608 tris [materials/shared/concrete_agg.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_concrete_agg_1.vmdl
-Added aggregate with 276 meshes, 276 fragments, 4,680 tris [materials/shared/concrete_agg_prop.vmat]
+Added aggregate with 271 meshes, 271 fragments, 4,680 tris [materials/shared/concrete_agg_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_concrete_agg_prop_0.vmdl
-Added aggregate with 22 meshes, 22 fragments, 142 tris [materials/shared/concrete_block.vmat]
+Added aggregate with 23 meshes, 23 fragments, 142 tris [materials/shared/concrete_block.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_concrete_block_0.vmdl
-Added aggregate with 8 meshes, 8 fragments, 83 tris [materials/shared/corrugated_dark.vmat]
+Added aggregate with 8 meshes, 8 fragments, 87 tris [materials/shared/corrugated_dark.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_corrugated_dark_0.vmdl
-Added aggregate with 60 meshes, 60 fragments, 336 tris [materials/shared/corrugated_grey.vmat]
+Added aggregate with 58 meshes, 58 fragments, 336 tris [materials/shared/corrugated_grey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_corrugated_grey_0.vmdl
-Added aggregate with 976 meshes, 976 fragments, 43,802 tris [materials/shared/cream_panel.vmat]
+Added aggregate with 965 meshes, 965 fragments, 44,126 tris [materials/shared/cream_panel.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cream_panel_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 463 tris [materials/shared/cream_panel.vmat]
+Added aggregate with 9 meshes, 9 fragments, 139 tris [materials/shared/cream_panel.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cream_panel_1.vmdl
-Added aggregate with 245 meshes, 245 fragments, 10,712 tris [materials/shared/cream_panel_prop.vmat]
+Added aggregate with 259 meshes, 259 fragments, 10,712 tris [materials/shared/cream_panel_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cream_panel_prop_0.vmdl
-Added aggregate with 118 meshes, 118 fragments, 498 tris [materials/shared/cream_ribbed.vmat]
+Added aggregate with 119 meshes, 119 fragments, 498 tris [materials/shared/cream_ribbed.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cream_ribbed_0.vmdl
-Added aggregate with 81 meshes, 81 fragments, 976 tris [materials/shared/cream_ribbed_prop.vmat]
+Added aggregate with 83 meshes, 83 fragments, 976 tris [materials/shared/cream_ribbed_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cream_ribbed_prop_0.vmdl
 Added aggregate with 6 meshes, 6 fragments, 576 tris [materials/shared/curtain_grey_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_curtain_grey_prop_0.vmdl
 Added aggregate with 7 meshes, 7 fragments, 432 tris [materials/shared/curtain_rose_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_curtain_rose_prop_0.vmdl
-Added aggregate with 26 meshes, 26 fragments, 516 tris [materials/shared/dark_metal.vmat]
+Added aggregate with 27 meshes, 27 fragments, 504 tris [materials/shared/dark_metal.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dark_metal_0.vmdl
 Added aggregate with 99 meshes, 99 fragments, 37,080 tris [materials/shared/dark_metal_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dark_metal_prop_0.vmdl
-Added aggregate with 16 meshes, 16 fragments, 148 tris [materials/shared/deck_across.vmat]
+Added aggregate with 15 meshes, 15 fragments, 148 tris [materials/shared/deck_across.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_deck_across_0.vmdl
-Added aggregate with 91 meshes, 91 fragments, 1,333 tris [materials/shared/deck_grey.vmat]
+Added aggregate with 94 meshes, 94 fragments, 1,333 tris [materials/shared/deck_grey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_deck_grey_0.vmdl
-Added aggregate with 5 meshes, 5 fragments, 24 tris [materials/shared/dirt.vmat]
+Added aggregate with 2 meshes, 2 fragments, 24 tris [materials/shared/dirt.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_dirt_0.vmdl
-Added aggregate with 11 meshes, 11 fragments, 3,200 tris [materials/shared/door_white_prop.vmat]
+Added aggregate with 10 meshes, 10 fragments, 3,200 tris [materials/shared/door_white_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_door_white_prop_0.vmdl
-Added aggregate with 27 meshes, 27 fragments, 337 tris [materials/shared/felt_black.vmat]
+Added aggregate with 28 meshes, 28 fragments, 337 tris [materials/shared/felt_black.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_felt_black_0.vmdl
-Added aggregate with 17 meshes, 17 fragments, 2,780 tris [materials/shared/felt_black_prop.vmat]
+Added aggregate with 16 meshes, 16 fragments, 2,780 tris [materials/shared/felt_black_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_felt_black_prop_0.vmdl
 Added aggregate with 15 meshes, 15 fragments, 164 tris [materials/shared/felt_blue.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_felt_blue_0.vmdl
-Added aggregate with 22 meshes, 22 fragments, 7,784 tris [materials/shared/felt_blue_prop.vmat]
+Added aggregate with 24 meshes, 24 fragments, 7,784 tris [materials/shared/felt_blue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_felt_blue_prop_0.vmdl
-Added aggregate with 145 meshes, 145 fragments, 6,204 tris [materials/shared/galvanised.vmat]
+Added aggregate with 150 meshes, 150 fragments, 6,204 tris [materials/shared/galvanised.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_galvanised_0.vmdl
-Added aggregate with 276 meshes, 276 fragments, 154,346 tris [materials/shared/galvanised_prop.vmat]
+Added aggregate with 283 meshes, 283 fragments, 154,346 tris [materials/shared/galvanised_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_galvanised_prop_0.vmdl
 Added aggregate with 16 meshes, 16 fragments, 84 tris [materials/shared/glass_pale_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_glass_pale_prop_0.vmdl
-Added aggregate with 181 meshes, 181 fragments, 625 tris [materials/shared/grass_lawn.vmat]
+Added aggregate with 175 meshes, 175 fragments, 665 tris [materials/shared/grass_lawn.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_grass_lawn_0.vmdl
-Added aggregate with 35 meshes, 35 fragments, 191 tris [materials/shared/grass_lawn.vmat]
+Added aggregate with 29 meshes, 29 fragments, 151 tris [materials/shared/grass_lawn.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_grass_lawn_1.vmdl
-Added aggregate with 31 meshes, 31 fragments, 110 tris [materials/shared/grass_rough.vmat]
+Added aggregate with 30 meshes, 30 fragments, 110 tris [materials/shared/grass_rough.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_grass_rough_0.vmdl
-Added aggregate with 14 meshes, 14 fragments, 44 tris [materials/shared/gravel.vmat]
+Added aggregate with 11 meshes, 11 fragments, 44 tris [materials/shared/gravel.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_gravel_0.vmdl
-Added aggregate with 7 meshes, 7 fragments, 2,304 tris [materials/shared/green_paint_prop.vmat]
+Added aggregate with 6 meshes, 6 fragments, 2,304 tris [materials/shared/green_paint_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_green_paint_prop_0.vmdl
 Added aggregate with 8 meshes, 8 fragments, 3,488 tris [materials/shared/laminate_blue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_laminate_blue_prop_0.vmdl
-Added aggregate with 43 meshes, 43 fragments, 16,620 tris [materials/shared/laminate_brown_prop.vmat]
+Added aggregate with 47 meshes, 47 fragments, 16,620 tris [materials/shared/laminate_brown_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_laminate_brown_prop_0.vmdl
 Added aggregate with 14 meshes, 14 fragments, 192 tris [materials/shared/laminate_white.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_laminate_white_0.vmdl
-Added aggregate with 112 meshes, 112 fragments, 28,044 tris [materials/shared/laminate_white_prop.vmat]
+Added aggregate with 115 meshes, 115 fragments, 28,044 tris [materials/shared/laminate_white_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_laminate_white_prop_0.vmdl
-Added aggregate with 103 meshes, 103 fragments, 858 tris [materials/shared/leaf_dark.vmat]
+Added aggregate with 100 meshes, 100 fragments, 858 tris [materials/shared/leaf_dark.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_leaf_dark_0.vmdl
 Added aggregate with 28 meshes, 28 fragments, 378 tris [materials/shared/leaf_fern.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_leaf_fern_0.vmdl
@@ -1077,9 +1076,9 @@ Added aggregate with 26 meshes, 26 fragments, 342 tris [materials/shared/leaf_he
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_leaf_hedge_0.vmdl
 Added aggregate with 8 meshes, 8 fragments, 568 tris [materials/shared/light_glow_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_light_glow_prop_0.vmdl
-Added aggregate with 51 meshes, 51 fragments, 248 tris [materials/shared/lino_grey.vmat]
+Added aggregate with 55 meshes, 55 fragments, 248 tris [materials/shared/lino_grey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_lino_grey_0.vmdl
-Added aggregate with 37 meshes, 37 fragments, 170 tris [materials/shared/lino_terracotta.vmat]
+Added aggregate with 31 meshes, 31 fragments, 170 tris [materials/shared/lino_terracotta.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_lino_terracotta_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 120 tris [materials/shared/mirror.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_mirror_0.vmdl
@@ -1087,67 +1086,67 @@ Added aggregate with 4 meshes, 4 fragments, 13 tris [materials/shared/mural_fade
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_mural_faded_0.vmdl
 Added aggregate with 17 meshes, 17 fragments, 166 tris [materials/shared/paint_darkgreen.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_darkgreen_0.vmdl
-Added aggregate with 7 meshes, 7 fragments, 2,348 tris [materials/shared/paint_darkgreen_prop.vmat]
+Added aggregate with 8 meshes, 8 fragments, 2,348 tris [materials/shared/paint_darkgreen_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_darkgreen_prop_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 184 tris [materials/shared/paint_schoolblue.vmat]
+Added aggregate with 12 meshes, 12 fragments, 184 tris [materials/shared/paint_schoolblue.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_schoolblue_0.vmdl
 Added aggregate with 10 meshes, 10 fragments, 948 tris [materials/shared/paint_schoolblue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_schoolblue_prop_0.vmdl
-Added aggregate with 26 meshes, 26 fragments, 9,664 tris [materials/shared/paint_seatgreen_prop.vmat]
+Added aggregate with 29 meshes, 29 fragments, 9,664 tris [materials/shared/paint_seatgreen_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_seatgreen_prop_0.vmdl
-Added aggregate with 30 meshes, 30 fragments, 408 tris [materials/shared/paint_worn.vmat]
+Added aggregate with 31 meshes, 31 fragments, 408 tris [materials/shared/paint_worn.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paint_worn_0.vmdl
 Added aggregate with 342 meshes, 342 fragments, 5,173 tris [materials/shared/painted_red.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_painted_red_0.vmdl
-Added aggregate with 561 meshes, 561 fragments, 34,034 tris [materials/shared/painted_red_prop.vmat]
+Added aggregate with 579 meshes, 579 fragments, 34,034 tris [materials/shared/painted_red_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_painted_red_prop_0.vmdl
-Added aggregate with 58 meshes, 58 fragments, 310 tris [materials/shared/paving_dark.vmat]
+Added aggregate with 60 meshes, 60 fragments, 310 tris [materials/shared/paving_dark.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_paving_dark_0.vmdl
-Added aggregate with 4 meshes, 4 fragments, 20 tris [materials/shared/piano_keys_prop.vmat]
+Added aggregate with 5 meshes, 5 fragments, 20 tris [materials/shared/piano_keys_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_piano_keys_prop_0.vmdl
-Added aggregate with 44 meshes, 44 fragments, 505 tris [materials/shared/planks.vmat]
+Added aggregate with 42 meshes, 42 fragments, 505 tris [materials/shared/planks.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_planks_0.vmdl
-Added aggregate with 5 meshes, 5 fragments, 1,032 tris [materials/shared/planks_prop.vmat]
+Added aggregate with 7 meshes, 7 fragments, 1,032 tris [materials/shared/planks_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_planks_prop_0.vmdl
 Added aggregate with 9 meshes, 9 fragments, 2,388 tris [materials/shared/plastic_blue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_blue_prop_0.vmdl
-Added aggregate with 136 meshes, 136 fragments, 86,088 tris [materials/shared/plastic_chairblue_prop.vmat]
+Added aggregate with 142 meshes, 142 fragments, 86,088 tris [materials/shared/plastic_chairblue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_chairblue_prop_0.vmdl
-Added aggregate with 20 meshes, 20 fragments, 600 tris [materials/shared/plastic_dark.vmat]
+Added aggregate with 21 meshes, 21 fragments, 600 tris [materials/shared/plastic_dark.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_dark_0.vmdl
 Added aggregate with 78 meshes, 78 fragments, 35,992 tris [materials/shared/plastic_dark_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_dark_prop_0.vmdl
-Added aggregate with 2 meshes, 2 fragments, 48 tris [materials/shared/plastic_green.vmat]
+Added aggregate with 4 meshes, 4 fragments, 48 tris [materials/shared/plastic_green.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_green_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 240 tris [materials/shared/plastic_green_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_green_prop_0.vmdl
-Added aggregate with 91 meshes, 91 fragments, 1,536 tris [materials/shared/plastic_yellow.vmat]
+Added aggregate with 90 meshes, 90 fragments, 1,536 tris [materials/shared/plastic_yellow.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_yellow_0.vmdl
-Added aggregate with 25 meshes, 25 fragments, 3,356 tris [materials/shared/plastic_yellow_prop.vmat]
+Added aggregate with 26 meshes, 26 fragments, 3,356 tris [materials/shared/plastic_yellow_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_yellow_prop_0.vmdl
-Added aggregate with 10 meshes, 10 fragments, 296 tris [materials/shared/ply_honey.vmat]
+Added aggregate with 9 meshes, 9 fragments, 296 tris [materials/shared/ply_honey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_ply_honey_0.vmdl
-Added aggregate with 26 meshes, 26 fragments, 1,020 tris [materials/shared/posters.vmat]
+Added aggregate with 27 meshes, 27 fragments, 1,020 tris [materials/shared/posters.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_posters_0.vmdl
-Added aggregate with 8 meshes, 8 fragments, 49 tris [materials/shared/roof_red.vmat]
+Added aggregate with 10 meshes, 10 fragments, 49 tris [materials/shared/roof_red.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_roof_red_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 52 tris [materials/shared/roof_slate.vmat]
+Added aggregate with 10 meshes, 10 fragments, 52 tris [materials/shared/roof_slate.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_roof_slate_0.vmdl
-Added aggregate with 19 meshes, 19 fragments, 74 tris [materials/shared/roof_yellow.vmat]
+Added aggregate with 20 meshes, 20 fragments, 74 tris [materials/shared/roof_yellow.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_roof_yellow_0.vmdl
-Added aggregate with 132 meshes, 132 fragments, 1,366 tris [materials/shared/siding.vmat]
+Added aggregate with 126 meshes, 126 fragments, 1,366 tris [materials/shared/siding.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_siding_0.vmdl
-Added aggregate with 7 meshes, 7 fragments, 1,360 tris [materials/shared/stone_prop.vmat]
+Added aggregate with 8 meshes, 8 fragments, 1,360 tris [materials/shared/stone_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_stone_prop_0.vmdl
-Added aggregate with 43 meshes, 43 fragments, 662 tris [materials/shared/timber_brown.vmat]
+Added aggregate with 43 meshes, 43 fragments, 698 tris [materials/shared/timber_brown.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_brown_0.vmdl
-Added aggregate with 39 meshes, 39 fragments, 7,240 tris [materials/shared/timber_brown_prop.vmat]
+Added aggregate with 44 meshes, 44 fragments, 7,240 tris [materials/shared/timber_brown_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_brown_prop_0.vmdl
 Added aggregate with 7 meshes, 7 fragments, 48 tris [materials/shared/timber_green.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_green_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 1,680 tris [materials/shared/timber_green_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_green_prop_0.vmdl
-Added aggregate with 211 meshes, 211 fragments, 1,913 tris [materials/shared/timber_grey.vmat]
+Added aggregate with 216 meshes, 216 fragments, 1,913 tris [materials/shared/timber_grey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_grey_0.vmdl
 Added aggregate with 16 meshes, 16 fragments, 368 tris [materials/shared/timber_grey.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_timber_grey_1.vmdl
@@ -1159,33 +1158,33 @@ Added aggregate with 4 meshes, 4 fragments, 1,100 tris [materials/shared/upholst
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_upholstery_red_prop_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 752 tris [materials/shared/upholstery_sky_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_upholstery_sky_prop_0.vmdl
-Added aggregate with 9 meshes, 9 fragments, 156 tris [materials/shared/water_still.vmat]
+Added aggregate with 8 meshes, 8 fragments, 156 tris [materials/shared/water_still.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_water_still_0.vmdl
-Added aggregate with 286 meshes, 286 fragments, 9,502 tris [materials/shared/white_paint.vmat]
+Added aggregate with 296 meshes, 296 fragments, 9,600 tris [materials/shared/white_paint.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_white_paint_0.vmdl
-Added aggregate with 17 meshes, 17 fragments, 116 tris [materials/shared/white_paint.vmat]
+Added aggregate with 15 meshes, 15 fragments, 116 tris [materials/shared/white_paint.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_white_paint_1.vmdl
-Added aggregate with 245 meshes, 245 fragments, 74,676 tris [materials/shared/white_paint_prop.vmat]
+Added aggregate with 258 meshes, 258 fragments, 74,676 tris [materials/shared/white_paint_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_white_paint_prop_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 4 tris [materials/shared/window_blue.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_window_blue_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 88 tris [materials/shared/window_blue_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_window_blue_prop_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 360 tris [materials/shared/window_glass.vmat]
+Added aggregate with 14 meshes, 14 fragments, 336 tris [materials/shared/window_glass.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_window_glass_0.vmdl
-Added aggregate with 29 meshes, 29 fragments, 364 tris [materials/shared/window_glass_prop.vmat]
+Added aggregate with 32 meshes, 32 fragments, 364 tris [materials/shared/window_glass_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_window_glass_prop_0.vmdl
-Added aggregate with 112 meshes, 112 fragments, 1,360 tris [materials/shared/wood_beam.vmat]
+Added aggregate with 110 meshes, 110 fragments, 1,360 tris [materials/shared/wood_beam.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_beam_0.vmdl
-Added aggregate with 31 meshes, 31 fragments, 1,296 tris [materials/shared/wood_beam_prop.vmat]
+Added aggregate with 32 meshes, 32 fragments, 1,296 tris [materials/shared/wood_beam_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_beam_prop_0.vmdl
-Added aggregate with 502 meshes, 502 fragments, 14,662 tris [materials/shared/wood_orange.vmat]
+Added aggregate with 513 meshes, 513 fragments, 14,662 tris [materials/shared/wood_orange.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_orange_0.vmdl
-Added aggregate with 201 meshes, 201 fragments, 63,782 tris [materials/shared/wood_orange_prop.vmat]
+Added aggregate with 206 meshes, 206 fragments, 63,782 tris [materials/shared/wood_orange_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_orange_prop_0.vmdl
-Added aggregate with 168 meshes, 168 fragments, 747 tris [materials/shared/woodchip.vmat]
+Added aggregate with 170 meshes, 170 fragments, 747 tris [materials/shared/woodchip.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_woodchip_0.vmdl
-Added aggregate with 19 meshes, 19 fragments, 68 tris [materials/shared/woodchip.vmat]
+Added aggregate with 21 meshes, 21 fragments, 68 tris [materials/shared/woodchip.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_woodchip_1.vmdl
 Added aggregate with 12 meshes, 12 fragments, 68,172 tris [materials/trim/metal_trim_weathered_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_metal_trim_weathered_01_0.vmdl
@@ -1193,19 +1192,19 @@ Added aggregate with 1 meshes, 1 fragments, 2,578 tris [materials/trim/metal_tri
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_metal_trim_weathered_01_1.vmdl
 Added aggregate with 2 meshes, 2 fragments, 72 tris [materials/trim/plastic_trim_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plastic_trim_01_0.vmdl
-Added aggregate with 9 meshes, 9 fragments, 10,292 tris [materials/trim/wood_trim_clean_02.vmat]
+Added aggregate with 8 meshes, 8 fragments, 10,292 tris [materials/trim/wood_trim_clean_02.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_trim_clean_02_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 104 tris [materials/trim/wood_trim_plywood_02.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_trim_plywood_02_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 231 tris [materials/wall.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wall_0.vmdl
-Added aggregate with 48 meshes, 48 fragments, 3,708 tris [materials/wood/planks/wood_planks_clean_01.vmat]
+Added aggregate with 67 meshes, 67 fragments, 3,708 tris [materials/wood/planks/wood_planks_clean_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_planks_clean_01_0.vmdl
 Added aggregate with 6 meshes, 6 fragments, 66 tris [materials/wood/plywood02.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_plywood02_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 302 tris [materials/wood/wood_ext_05.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wood_ext_05_0.vmdl
-Added aggregate with 181 meshes, 181 fragments, 3,154 tris [materials/wood/woodsiding_ext_05.vmat]
+Added aggregate with 187 meshes, 187 fragments, 3,154 tris [materials/wood/woodsiding_ext_05.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_woodsiding_ext_05_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 11,732 tris [models/ar_baggage/csgo_drop_crate.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_csgo_drop_crate_0.vmdl
@@ -1213,27 +1212,27 @@ Added aggregate with 1 meshes, 1 fragments, 1,118 tris [models/cs_italy/interior
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wine_bottles_02_0.vmdl
 Added aggregate with 3 meshes, 3 fragments, 14,592 tris [models/cs_italy/interior/living/couch_chair_cushion_1_cushions001.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_couch_chair_cushion_1_cushions001_0.vmdl
-Added aggregate with 10 meshes, 10 fragments, 8,152 tris [models/cs_italy/props/books/italy_books_1.vmat]
+Added aggregate with 9 meshes, 9 fragments, 8,152 tris [models/cs_italy/props/books/italy_books_1.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_italy_books_1_0.vmdl
 Added aggregate with 4 meshes, 4 fragments, 32,476 tris [models/cs_italy/props/box/cardboard_box_1.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cardboard_box_1_0.vmdl
-Added aggregate with 9 meshes, 9 fragments, 5,280 tris [models/de_inferno/bk01/bk01_trim_wood01b.vmat]
+Added aggregate with 12 meshes, 12 fragments, 5,280 tris [models/de_inferno/bk01/bk01_trim_wood01b.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_bk01_trim_wood01b_0.vmdl
-Added aggregate with 13 meshes, 13 fragments, 67,982 tris [models/de_inferno/grass/inferno_grass_01.vmat]
+Added aggregate with 19 meshes, 19 fragments, 67,982 tris [models/de_inferno/grass/inferno_grass_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_inferno_grass_01_0.vmdl
-Added aggregate with 6 meshes, 6 fragments, 3,090 tris [models/de_inferno/imported/imported_viburnum_davidii_bush_01_a.vmat]
+Added aggregate with 7 meshes, 7 fragments, 3,090 tris [models/de_inferno/imported/imported_viburnum_davidii_bush_01_a.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_imported_viburnum_davidii_bush_01_a_0.vmdl
-Added aggregate with 7 meshes, 7 fragments, 3,383 tris [models/de_inferno/imported/imported_viburnum_davidii_bush_02_a_01.vmat]
+Added aggregate with 4 meshes, 4 fragments, 3,383 tris [models/de_inferno/imported/imported_viburnum_davidii_bush_02_a_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_imported_viburnum_davidii_bush_02_a_01_0.vmdl
 Added aggregate with 12 meshes, 12 fragments, 7,946 tris [models/de_inferno/imported/imported_viburnum_davidii_bush_03_a_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_imported_viburnum_davidii_bush_03_a_01_0.vmdl
-Added aggregate with 30 meshes, 30 fragments, 21,700 tris [models/de_mirage/lights/flourescent_light/light_flourescent_01_lit.vmat]
+Added aggregate with 32 meshes, 32 fragments, 21,700 tris [models/de_mirage/lights/flourescent_light/light_flourescent_01_lit.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_light_flourescent_01_lit_0.vmdl
 Added aggregate with 2 meshes, 2 fragments, 2,240 tris [models/de_overpass/appliances/computer01_keyboard/computer01_keyboard.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_computer01_keyboard_0.vmdl
 Added aggregate with 4 meshes, 4 fragments, 51,720 tris [models/de_overpass/chair/school_chair_1.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_school_chair_1_0.vmdl
-Added aggregate with 2 meshes, 2 fragments, 5,094 tris [models/de_overpass/decorations/food/food_container_set_1.vmat]
+Added aggregate with 4 meshes, 4 fragments, 5,094 tris [models/de_overpass/decorations/food/food_container_set_1.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_food_container_set_1_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 924 tris [models/de_overpass/decorations/food/food_cooler_1.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_food_cooler_1_0.vmdl
@@ -1243,13 +1242,13 @@ Added aggregate with 6 meshes, 6 fragments, 46,416 tris [models/de_overpass/foli
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hedge_128a_0.vmdl
 Added aggregate with 5 meshes, 5 fragments, 3,912 tris [models/de_overpass/foliage/hedge/hedge_128a_noalpha.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_hedge_128a_noalpha_0.vmdl
-Added aggregate with 15 meshes, 15 fragments, 8,756 tris [models/de_overpass/foliage/viburnum_davidii/viburnum_davidii_01.vmat]
+Added aggregate with 12 meshes, 12 fragments, 8,756 tris [models/de_overpass/foliage/viburnum_davidii/viburnum_davidii_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_viburnum_davidii_01_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 426 tris [models/de_overpass/industrial/wireset/wire_attachments.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_wire_attachments_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 930 tris [models/de_overpass/junk/cardboard_box/cardboard_box_4.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_cardboard_box_4_0.vmdl
-Added aggregate with 110 meshes, 110 fragments, 91,292 tris [models/de_overpass/lights/flourescent/flourescent_light_housing3_lit.vmat]
+Added aggregate with 108 meshes, 108 fragments, 91,292 tris [models/de_overpass/lights/flourescent/flourescent_light_housing3_lit.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_flourescent_light_housing3_lit_0.vmdl
 Added aggregate with 11 meshes, 11 fragments, 14,784 tris [models/de_overpass/park/park_bench/bench_metal_rusted_01a.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_bench_metal_rusted_01a_0.vmdl
@@ -1281,141 +1280,141 @@ Added aggregate with 1 meshes, 1 fragments, 3,288 tris [models/generic/furniture
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_furniture_couch_02a_0.vmdl
 Added aggregate with 6 meshes, 6 fragments, 12 tris [models/generic/pipe01/pipe_metal01a_paint_red.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_pipe_metal01a_paint_red_0.vmdl
-Added aggregate with 1 meshes, 1 fragments, 7,578 tris [models/generic/plants/spindle_bush_kit/spindle_bush_kit_01.vmat]
+Added aggregate with 2 meshes, 2 fragments, 7,578 tris [models/generic/plants/spindle_bush_kit/spindle_bush_kit_01.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_spindle_bush_kit_01_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 2,336 tris [models/generic/toolkit_01/toolbox_01_dirty.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_merge_toolbox_01_dirty_0.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c46_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c46_s_cb_b_mesh_nz.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c51_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c57_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c57_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c47_s_cb_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c47_s_cb_b_mesh_nz.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c52_s_cb_mesh.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c58_s_cb_mesh.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c58_s_cb_b_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c62_s_cb_b_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c62_s_cb_b_mesh_nz_nsh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c64_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c65_s_cb_b_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c70_s_cb_b_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c71_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c78_s_cb_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c87_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c59_s_cb_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c59_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c63_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c63_s_cb_b_mesh_nz_nsh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c65_s_cb_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c66_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c71_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c72_s_cb_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c79_s_cb_mesh.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c89_s_cb_b_mesh.vmdl
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c92_s_cb_b_mesh_nz.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c91_s_cb_b_mesh.vmdl
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c94_s_cb_b_mesh_nz.vmdl
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_c19_s_cb_b_nv_mesh_base.vmdl
 Failed to load model for prop models/weapons/w_eq_tablet_dropped.vmdl!
-Added aggregate with 3 meshes, 49 fragments, 305,600 tris [materials/shared/sprig_hedge_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_hedge_prop_0.vmdl
-Added aggregate with 1 meshes, 6 fragments, 288 tris [materials/shared/guard_green_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_guard_green_prop_0.vmdl
-Added aggregate with 3 meshes, 89 fragments, 627,112 tris [materials/shared/sprig_dark_prop.vmat]
+Added aggregate with 10 meshes, 297 fragments, 254,592 tris [materials/shared/timber_brown_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_timber_brown_prop_0.vmdl
+Added aggregate with 3 meshes, 15 fragments, 1,872 tris [materials/shared/galvanised_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_galvanised_prop_0.vmdl
+Added aggregate with 2 meshes, 51 fragments, 80,664 tris [materials/shared/leaf_green_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_green_prop_0.vmdl
+Added aggregate with 3 meshes, 29 fragments, 656 tris [materials/shared/white_paint_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_white_paint_prop_0.vmdl
+Added aggregate with 1 meshes, 44 fragments, 161,920 tris [materials/shared/leaf_yellow_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_yellow_prop_0.vmdl
+Added aggregate with 6 meshes, 99 fragments, 299,528 tris [materials/shared/sprig_fern_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_fern_prop_0.vmdl
+Added aggregate with 3 meshes, 90 fragments, 626,536 tris [materials/shared/sprig_dark_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_dark_prop_0.vmdl
 Added aggregate with 1 meshes, 1 fragments, 2,160 tris [materials/shared/leaf_fern_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_fern_prop_0.vmdl
-Added aggregate with 1 meshes, 6 fragments, 1,224 tris [materials/shared/painted_red_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_painted_red_prop_0.vmdl
-Added aggregate with 1 meshes, 36 fragments, 52,992 tris [materials/shared/leaf_flax_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_flax_prop_0.vmdl
 Added aggregate with 1 meshes, 3 fragments, 5,040 tris [materials/shared/canvas_cream_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_canvas_cream_prop_0.vmdl
-Added aggregate with 1 meshes, 5 fragments, 12,000 tris [materials/shared/flower_pink_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_flower_pink_prop_0.vmdl
-Added aggregate with 3 meshes, 29 fragments, 656 tris [materials/shared/white_paint_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_white_paint_prop_0.vmdl
-Added aggregate with 3 meshes, 15 fragments, 1,872 tris [materials/shared/galvanised_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_galvanised_prop_0.vmdl
-Added aggregate with 6 meshes, 102 fragments, 14,148 tris [materials/shared/timber_grey_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_timber_grey_prop_0.vmdl
-Added aggregate with 1 meshes, 6 fragments, 72 tris [materials/shared/leaf_maroon_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_maroon_prop_0.vmdl
-Added aggregate with 1 meshes, 15 fragments, 42,000 tris [materials/shared/flower_red_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_flower_red_prop_0.vmdl
-Added aggregate with 5 meshes, 107 fragments, 431,096 tris [materials/shared/sprig_tree_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_tree_prop_0.vmdl
-Added aggregate with 2 meshes, 103 fragments, 4,992 tris [materials/shared/paint_darkgreen_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_paint_darkgreen_prop_0.vmdl
-Added aggregate with 1 meshes, 44 fragments, 161,920 tris [materials/shared/leaf_yellow_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_yellow_prop_0.vmdl
+Added aggregate with 1 meshes, 70 fragments, 693,560 tris [materials/shared/sprig_big_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_big_prop_0.vmdl
 Added aggregate with 2 meshes, 16 fragments, 37,260 tris [materials/shared/sprig_yellow_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_yellow_prop_0.vmdl
-Added aggregate with 2 meshes, 11 fragments, 68,580 tris [materials/shared/sprig_maroon_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_maroon_prop_0.vmdl
-Added aggregate with 1 meshes, 75 fragments, 743,100 tris [materials/shared/sprig_big_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_big_prop_0.vmdl
-Added aggregate with 5 meshes, 65 fragments, 780 tris [materials/shared/leaf_dark_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_dark_prop_0.vmdl
-Added aggregate with 3 meshes, 104 fragments, 416 tris [materials/shared/chainlink_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_chainlink_prop_0.vmdl
-Added aggregate with 1 meshes, 2 fragments, 4 tris [materials/shared/street_end_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_street_end_prop_0.vmdl
-Added aggregate with 2 meshes, 51 fragments, 80,664 tris [materials/shared/leaf_green_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_green_prop_0.vmdl
-Added aggregate with 6 meshes, 99 fragments, 299,528 tris [materials/shared/sprig_fern_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_fern_prop_0.vmdl
+Added aggregate with 5 meshes, 112 fragments, 454,656 tris [materials/shared/sprig_tree_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_tree_prop_0.vmdl
 Added aggregate with 2 meshes, 8 fragments, 55,360 tris [materials/shared/leaf_big_prop.vmat]
   +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_big_prop_0.vmdl
-Added aggregate with 10 meshes, 301 fragments, 256,120 tris [materials/shared/timber_brown_prop.vmat]
-  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_timber_brown_prop_0.vmdl
-Generated 306 aggregates, 11,376 total fragments.  Deduplicated 0 bytes -> 0 bytes of vertex albedo and 0 bytes -> 0 bytes of vertex emissive
+Added aggregate with 1 meshes, 6 fragments, 1,224 tris [materials/shared/painted_red_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_painted_red_prop_0.vmdl
+Added aggregate with 1 meshes, 2 fragments, 4 tris [materials/shared/street_end_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_street_end_prop_0.vmdl
+Added aggregate with 1 meshes, 5 fragments, 12,000 tris [materials/shared/flower_pink_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_flower_pink_prop_0.vmdl
+Added aggregate with 1 meshes, 6 fragments, 288 tris [materials/shared/guard_green_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_guard_green_prop_0.vmdl
+Added aggregate with 2 meshes, 103 fragments, 4,992 tris [materials/shared/paint_darkgreen_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_paint_darkgreen_prop_0.vmdl
+Added aggregate with 1 meshes, 15 fragments, 42,000 tris [materials/shared/flower_red_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_flower_red_prop_0.vmdl
+Added aggregate with 3 meshes, 104 fragments, 416 tris [materials/shared/chainlink_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_chainlink_prop_0.vmdl
+Added aggregate with 5 meshes, 65 fragments, 780 tris [materials/shared/leaf_dark_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_dark_prop_0.vmdl
+Added aggregate with 2 meshes, 11 fragments, 68,580 tris [materials/shared/sprig_maroon_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_maroon_prop_0.vmdl
+Added aggregate with 6 meshes, 107 fragments, 14,608 tris [materials/shared/timber_grey_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_timber_grey_prop_0.vmdl
+Added aggregate with 3 meshes, 49 fragments, 305,600 tris [materials/shared/sprig_hedge_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_sprig_hedge_prop_0.vmdl
+Added aggregate with 1 meshes, 36 fragments, 52,992 tris [materials/shared/leaf_flax_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_flax_prop_0.vmdl
+Added aggregate with 1 meshes, 6 fragments, 72 tris [materials/shared/leaf_maroon_prop.vmat]
+  +- csgo_addons\the\maps\the_school\worldnodes\n0_lr0_agg_prop_leaf_maroon_prop_0.vmdl
+Generated 306 aggregates, 11,545 total fragments.  Deduplicated 0 bytes -> 0 bytes of vertex albedo and 0 bytes -> 0 bytes of vertex emissive
  Mesh Memory Stats
  __________ Aggregates __________
     |  agg | fragmt | unique | instnc | meshlt ( V, T) |                vertex |                 index |       instance stream | material
-    |  612 |  11376 |  10038 |   1338 |  60352 (61,42) |   3540821 ( 91.65 MB) |   7689330 ( 15.38 MB) |                     - | TOTAL
-    |    1 |    524 |    524 |      0 |  10239 (51,47) |    479055 ( 13.41 MB) |   1435188 (  2.87 MB) |                     - | materials/models/props/de_ancient/ancient_grounds/hr_ancient_ground_rock_01_individual_rocks_wet.vmat
-    |    2 |    291 |    277 |     14 |   3268 (93,47) |    304756 (  7.31 MB) |    463902 (927.80 KB) |                     - | materials/shared/galvanised_prop.vmat
-    |    1 |    136 |    136 |      0 |   1905 (94,45) |    177188 (  4.25 MB) |    258264 (516.53 KB) |                     - | materials/shared/plastic_chairblue_prop.vmat
-    |    1 |     13 |     13 |      0 |   1424 (107,48) |    151251 (  3.63 MB) |    203946 (407.89 KB) |                     - | models/de_inferno/grass/inferno_grass_01.vmat
-    |    2 |    274 |    245 |     29 |   1681 (86,44) |    143772 (  3.45 MB) |    224220 (448.44 KB) |                     - | materials/shared/white_paint_prop.vmat
-    |    1 |     60 |     60 |      0 |   2119 (67,47) |    137429 (  3.30 MB) |    299529 (599.06 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/weeds_clover_01.vmat
-    |    1 |    201 |    201 |      0 |   1435 (88,44) |    124916 (  3.00 MB) |    191346 (382.69 KB) |                     - | materials/shared/wood_orange_prop.vmat
-    |    2 |    989 |    989 |      0 |   1584 (42,28) |     65307 (  2.87 MB) |    132795 (265.59 KB) |                     - | materials/shared/cream_panel.vmat
-    |    1 |    110 |    110 |      0 |   1974 (46,46) |     80112 (  1.92 MB) |    273876 (547.75 KB) |                     - | models/de_overpass/lights/flourescent/flourescent_light_housing3_lit.vmat
+    |  612 |  11545 |  10205 |   1340 |  60370 (61,42) |   3534574 ( 91.53 MB) |   7678746 ( 15.36 MB) |                     - | TOTAL
+    |    1 |    541 |    541 |      0 |  10252 (51,47) |    479427 ( 13.42 MB) |   1435188 (  2.87 MB) |                     - | materials/models/props/de_ancient/ancient_grounds/hr_ancient_ground_rock_01_individual_rocks_wet.vmat
+    |    2 |    298 |    284 |     14 |   3266 (94,47) |    304944 (  7.32 MB) |    463902 (927.80 KB) |                     - | materials/shared/galvanised_prop.vmat
+    |    1 |    142 |    142 |      0 |   1909 (94,45) |    177208 (  4.25 MB) |    258264 (516.53 KB) |                     - | materials/shared/plastic_chairblue_prop.vmat
+    |    1 |     19 |     19 |      0 |   1429 (107,48) |    151272 (  3.63 MB) |    203946 (407.89 KB) |                     - | models/de_inferno/grass/inferno_grass_01.vmat
+    |    2 |    287 |    258 |     29 |   1694 (86,44) |    143714 (  3.45 MB) |    224220 (448.44 KB) |                     - | materials/shared/white_paint_prop.vmat
+    |    1 |     90 |     90 |      0 |   2129 (67,47) |    137443 (  3.30 MB) |    299529 (599.06 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/weeds_clover_01.vmat
+    |    1 |    206 |    206 |      0 |   1431 (88,45) |    124964 (  3.00 MB) |    191346 (382.69 KB) |                     - | materials/shared/wood_orange_prop.vmat
+    |    2 |    974 |    974 |      0 |   1583 (42,28) |     65179 (  2.87 MB) |    132795 (265.59 KB) |                     - | materials/shared/cream_panel.vmat
+    |    1 |    108 |    108 |      0 |   1972 (46,46) |     80120 (  1.92 MB) |    273876 (547.75 KB) |                     - | models/de_overpass/lights/flourescent/flourescent_light_housing3_lit.vmat
     |    1 |      4 |      4 |      0 |   1080 (69,48) |     71467 (  1.72 MB) |    155160 (310.32 KB) |                     - | models/de_overpass/chair/school_chair_1.vmat
-    |    2 |    567 |    561 |      6 |   1091 (65,31) |     71302 (  1.71 MB) |    102714 (205.43 KB) |                     - | materials/shared/painted_red_prop.vmat
-    |    1 |     99 |     99 |      0 |    824 (86,45) |     70660 (  1.70 MB) |    111240 (222.48 KB) |                     - | materials/shared/dark_metal_prop.vmat
-    |    1 |     78 |     78 |      0 |    790 (89,46) |     69869 (  1.68 MB) |    107976 (215.95 KB) |                     - | materials/shared/plastic_dark_prop.vmat
+    |    2 |    585 |    579 |      6 |   1106 (65,31) |     71330 (  1.71 MB) |    102714 (205.43 KB) |                     - | materials/shared/painted_red_prop.vmat
+    |    1 |     99 |     99 |      0 |    821 (86,45) |     70666 (  1.70 MB) |    111240 (222.48 KB) |                     - | materials/shared/dark_metal_prop.vmat
+    |    1 |     78 |     78 |      0 |    790 (89,46) |     69871 (  1.68 MB) |    107976 (215.95 KB) |                     - | materials/shared/plastic_dark_prop.vmat
     |    1 |      6 |      6 |      0 |    969 (57,48) |     52202 (  1.46 MB) |    139248 (278.50 KB) |                     - | models/de_overpass/foliage/hedge/hedge_128a.vmat
-    |    1 |     67 |     67 |      0 |    930 (58,46) |     51722 (  1.45 MB) |    127908 (255.82 KB) |                     - | materials/de_inferno/gates/inferno_metalgates_01a_base.vmat
-    |    2 |     13 |     13 |      0 |   1480 (42,48) |     51240 (  1.45 MB) |    212250 (424.50 KB) |                     - | materials/trim/metal_trim_weathered_01.vmat
-    |    1 |    112 |    112 |      0 |    645 (87,43) |     56102 (  1.35 MB) |     84132 (168.26 KB) |                     - | materials/shared/laminate_white_prop.vmat
+    |    1 |     64 |     64 |      0 |    927 (58,46) |     51820 (  1.45 MB) |    127908 (255.82 KB) |                     - | materials/de_inferno/gates/inferno_metalgates_01a_base.vmat
+    |    2 |     13 |     13 |      0 |   1480 (42,48) |     51246 (  1.45 MB) |    212250 (424.50 KB) |                     - | materials/trim/metal_trim_weathered_01.vmat
+    |    1 |    115 |    115 |      0 |    649 (87,43) |     56094 (  1.35 MB) |     84132 (168.26 KB) |                     - | materials/shared/laminate_white_prop.vmat
     |    2 |     30 |     30 |      0 |   1012 (47,48) |     42747 (  1.33 MB) |    145260 (290.52 KB) |                     - | models/generic/chair_folding_01/chair_folding_01.vmat
-    |    1 |    502 |    502 |      0 |    642 (34,23) |     21829 (960.48 KB) |     43986 ( 87.97 KB) |                     - | materials/shared/wood_orange.vmat
+    |    1 |    513 |    513 |      0 |    648 (34,23) |     21778 (958.23 KB) |     43986 ( 87.97 KB) |                     - | materials/shared/wood_orange.vmat
     |    1 |     99 |      0 |     99 |    485 (95,48) |     46312 (926.24 KB) |     69468 (138.94 KB) |                     - | materials/shared/sprig_fern_prop.vmat
-    |    1 |     89 |      1 |     88 |    461 (96,48) |     44064 (881.28 KB) |     66096 (132.19 KB) |                     - | materials/shared/sprig_dark_prop.vmat
-    |    1 |      6 |      6 |      0 |    683 (57,48) |     36403 (873.67 KB) |     97884 (195.77 KB) |                     - | materials/models/props/de_inferno/tree_large.vmat
+    |    1 |      5 |      5 |      0 |    681 (56,48) |     36255 (870.12 KB) |     97884 (195.77 KB) |                     - | materials/models/props/de_inferno/tree_large.vmat
     |    1 |     49 |      0 |     49 |    443 (96,48) |     42416 (848.32 KB) |     63624 (127.25 KB) |                     - | materials/shared/sprig_hedge_prop.vmat
     |    1 |      6 |      6 |      0 |    386 (92,48) |     35094 (842.26 KB) |     55098 (110.20 KB) |                     - | materials/models/props/cs_office/bookshelf1.vmat
-    |    2 |    303 |    303 |      0 |    424 (44,23) |     18385 (808.94 KB) |     28854 ( 57.71 KB) |                     - | materials/shared/white_paint.vmat
+    |    2 |    311 |    311 |      0 |    430 (43,23) |     18608 (818.75 KB) |     29148 ( 58.30 KB) |                     - | materials/shared/white_paint.vmat
     |    1 |      6 |      6 |      0 |   1151 (39,48) |     33011 (792.26 KB) |    165240 (330.48 KB) |                     - | materials/models/inventory_items/music_kit/record.vmat
-    |    1 |     43 |     43 |      0 |    365 (85,46) |     30960 (743.04 KB) |     49860 ( 99.72 KB) |                     - | materials/shared/laminate_brown_prop.vmat
-    |    1 |    107 |      0 |    107 |    377 (95,48) |     35992 (719.84 KB) |     53988 (107.98 KB) |                     - | materials/shared/sprig_tree_prop.vmat
-    |    2 |    340 |     41 |    299 |    346 (92,46) |     31644 (691.86 KB) |     47436 ( 94.87 KB) |                     - | materials/shared/timber_brown_prop.vmat
-    |    1 |      2 |      2 |      0 |    356 (62,48) |     21384 (684.29 KB) |     51168 (102.34 KB) |                     - | models/foliage/trees/maple/maple_01/maple_tree_leaves_1.vmat
-    |    1 |     35 |     35 |      0 |    465 (62,46) |     27718 (665.23 KB) |     63657 (127.31 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/weeds_01.vmat
+    |    1 |     47 |     47 |      0 |    365 (85,46) |     30952 (742.85 KB) |     49860 ( 99.72 KB) |                     - | materials/shared/laminate_brown_prop.vmat
+    |    1 |     90 |      1 |     89 |    384 (96,48) |     36736 (734.72 KB) |     55104 (110.21 KB) |                     - | materials/shared/sprig_dark_prop.vmat
+    |    1 |    112 |      0 |    112 |    377 (95,48) |     35992 (719.84 KB) |     53988 (107.98 KB) |                     - | materials/shared/sprig_tree_prop.vmat
+    |    2 |    341 |     46 |    295 |    350 (91,45) |     31704 (693.06 KB) |     47532 ( 95.06 KB) |                     - | materials/shared/timber_brown_prop.vmat
+    |    1 |      2 |      2 |      0 |    356 (62,48) |     21347 (683.10 KB) |     51168 (102.34 KB) |                     - | models/foliage/trees/maple/maple_01/maple_tree_leaves_1.vmat
+    |    1 |     33 |     33 |      0 |    463 (62,46) |     27679 (664.30 KB) |     63657 (127.31 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/weeds_01.vmat
     |    1 |      2 |      2 |      0 |    519 (55,48) |     26451 (634.82 KB) |     74529 (149.06 KB) |                     - | materials/dev/gray_50.vmat
-    |    1 |     20 |     20 |      0 |    513 (47,47) |     21982 (615.50 KB) |     72384 (144.77 KB) |                     - | materials/models/props/de_dust/hr_dust/foliage/dust_weeds_01.vmat
-    |    2 |    539 |    539 |      0 |    602 (22,12) |     13285 (584.54 KB) |     22098 ( 44.20 KB) |                     - | materials/shared/concrete_agg.vmat
+    |    1 |     32 |     32 |      0 |    520 (46,46) |     22023 (616.64 KB) |     72384 (144.77 KB) |                     - | materials/models/props/de_dust/hr_dust/foliage/dust_weeds_01.vmat
+    |    2 |    538 |    538 |      0 |    605 (22,12) |     13271 (583.92 KB) |     22104 ( 44.21 KB) |                     - | materials/shared/concrete_agg.vmat
     |    1 |      4 |      4 |      0 |    679 (40,48) |     22382 (537.17 KB) |     97428 (194.86 KB) |                     - | models/cs_italy/props/box/cardboard_box_1.vmat
-    |    1 |    145 |    145 |      0 |    224 (53,28) |     11818 (519.99 KB) |     18612 ( 37.22 KB) |                     - | materials/shared/galvanised.vmat
+    |    1 |    150 |    150 |      0 |    227 (52,27) |     11838 (520.87 KB) |     18612 ( 37.22 KB) |                     - | materials/shared/galvanised.vmat
     |    1 |     11 |      0 |     11 |    261 (96,48) |     24968 (499.36 KB) |     37452 ( 74.90 KB) |                     - | materials/shared/sprig_maroon_prop.vmat
     |    1 |      8 |      0 |      8 |    257 (96,48) |     24640 (492.80 KB) |     36960 ( 73.92 KB) |                     - | materials/shared/leaf_big_prop.vmat
-    |    1 |    245 |    245 |      0 |    382 (54,28) |     20468 (491.23 KB) |     32136 ( 64.27 KB) |                     - | materials/shared/cream_panel_prop.vmat
-    |    1 |     26 |     26 |      0 |    210 (92,46) |     19320 (463.68 KB) |     28992 ( 57.98 KB) |                     - | materials/shared/paint_seatgreen_prop.vmat
-    |    1 |    342 |    342 |      0 |    390 (26,13) |      9959 (438.20 KB) |     15519 ( 31.04 KB) |                     - | materials/shared/painted_red.vmat
-    |    1 |     75 |      0 |     75 |    207 (96,48) |     19816 (396.32 KB) |     29724 ( 59.45 KB) |                     - | materials/shared/sprig_big_prop.vmat
-    |    1 |     30 |     30 |      0 |    466 (41,47) |     16430 (394.32 KB) |     65100 (130.20 KB) |                     - | models/de_mirage/lights/flourescent_light/light_flourescent_01_lit.vmat
-    |    1 |     22 |     22 |      0 |    166 (94,47) |     15568 (373.63 KB) |     23352 ( 46.70 KB) |                     - | materials/shared/felt_blue_prop.vmat
-    |    1 |     11 |     11 |      0 |    310 (39,48) |      9864 (355.10 KB) |     44352 ( 88.70 KB) |                     - | models/de_overpass/park/park_bench/bench_metal_rusted_01a.vmat
-    |    1 |    315 |    315 |      0 |    344 (23,14) |      7823 (344.21 KB) |     14283 ( 28.57 KB) |                     - | materials/shared/ceiling_white.vmat
+    |    1 |    259 |    259 |      0 |    393 (52,27) |     20524 (492.58 KB) |     32136 ( 64.27 KB) |                     - | materials/shared/cream_panel_prop.vmat
+    |    1 |     29 |     29 |      0 |    214 (90,45) |     19320 (463.68 KB) |     28992 ( 57.98 KB) |                     - | materials/shared/paint_seatgreen_prop.vmat
+    |    1 |    342 |    342 |      0 |    391 (26,13) |      9961 (438.28 KB) |     15519 ( 31.04 KB) |                     - | materials/shared/painted_red.vmat
+    |    1 |     70 |      0 |     70 |    207 (96,48) |     19816 (396.32 KB) |     29724 ( 59.45 KB) |                     - | materials/shared/sprig_big_prop.vmat
+    |    1 |     32 |     32 |      0 |    465 (41,47) |     16430 (394.32 KB) |     65100 (130.20 KB) |                     - | models/de_mirage/lights/flourescent_light/light_flourescent_01_lit.vmat
+    |    1 |     24 |     24 |      0 |    168 (93,46) |     15568 (373.63 KB) |     23352 ( 46.70 KB) |                     - | materials/shared/felt_blue_prop.vmat
+    |    1 |     11 |     11 |      0 |    310 (39,48) |      9880 (355.68 KB) |     44352 ( 88.70 KB) |                     - | models/de_overpass/park/park_bench/bench_metal_rusted_01a.vmat
+    |    1 |    314 |    314 |      0 |    345 (23,14) |      7808 (343.55 KB) |     14283 ( 28.57 KB) |                     - | materials/shared/ceiling_white.vmat
     |    1 |     16 |      1 |     15 |    172 (95,48) |     16392 (327.84 KB) |     24588 ( 49.18 KB) |                     - | materials/shared/sprig_yellow_prop.vmat
-    |    1 |      3 |      3 |      0 |    259 (44,48) |      9953 (318.50 KB) |     37158 ( 74.32 KB) |                     - | models/foliage/trees/maple/maple_01/maple_tree_bark_1.vmat
-    |    1 |     14 |     14 |      0 |    224 (62,47) |     13256 (318.14 KB) |     31602 ( 63.20 KB) |                     - | materials/models/props/de_dust/hr_dust/dust_windows/dust_window_frame_wood_01.vmat
-    |    1 |      5 |      5 |      0 |    226 (61,48) |     13223 (317.35 KB) |     32400 ( 64.80 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/barberry_01.vmat
+    |    1 |     14 |     14 |      0 |    224 (62,47) |     13242 (317.81 KB) |     31602 ( 63.20 KB) |                     - | materials/models/props/de_dust/hr_dust/dust_windows/dust_window_frame_wood_01.vmat
+    |    1 |      6 |      6 |      0 |    227 (61,48) |     13229 (317.50 KB) |     32400 ( 64.80 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/barberry_01.vmat
+    |    1 |      3 |      3 |      0 |    259 (44,48) |      9913 (317.22 KB) |     37158 ( 74.32 KB) |                     - | models/foliage/trees/maple/maple_01/maple_tree_bark_1.vmat
     |    1 |      1 |      1 |      0 |    245 (51,48) |     11255 (315.14 KB) |     35196 ( 70.39 KB) |                     - | models/ar_baggage/csgo_drop_crate.vmat
-    |    1 |     10 |     10 |      0 |    174 (73,47) |     12516 (300.38 KB) |     24456 ( 48.91 KB) |                     - | models/cs_italy/props/books/italy_books_1.vmat
+    |    1 |      9 |      9 |      0 |    174 (73,47) |     12516 (300.38 KB) |     24456 ( 48.91 KB) |                     - | models/cs_italy/props/books/italy_books_1.vmat
     |    1 |      5 |      5 |      0 |    243 (52,48) |     11806 (283.34 KB) |     34866 ( 69.73 KB) |                     - | materials/models/props/cs_office/computer.vmat
-    |    1 |      9 |      9 |      0 |    217 (50,47) |     10031 (280.87 KB) |     30876 ( 61.75 KB) |                     - | materials/trim/wood_trim_clean_02.vmat
-    |    1 |     15 |     15 |      0 |    193 (60,45) |     11216 (269.18 KB) |     26268 ( 52.54 KB) |                     - | models/de_overpass/foliage/viburnum_davidii/viburnum_davidii_01.vmat
+    |    1 |      8 |      8 |      0 |    217 (50,47) |     10095 (282.66 KB) |     30876 ( 61.75 KB) |                     - | materials/trim/wood_trim_clean_02.vmat
+    |    1 |     12 |     12 |      0 |    187 (63,47) |     11360 (272.64 KB) |     26268 ( 52.54 KB) |                     - | models/de_overpass/foliage/viburnum_davidii/viburnum_davidii_01.vmat
     |    1 |      1 |      1 |      0 |    242 (51,48) |     11161 (267.86 KB) |     34788 ( 69.58 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal2_base.vmat
     |    1 |      1 |      1 |      0 |    242 (51,48) |     11161 (267.86 KB) |     34788 ( 69.58 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_bloodhound_base.vmat
     |    1 |      1 |      1 |      0 |    242 (51,48) |     11161 (267.86 KB) |     34788 ( 69.58 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_32_base.vmat
@@ -1423,73 +1422,73 @@ Generated 306 aggregates, 11,376 total fragments.  Deduplicated 0 bytes -> 0 byt
     |    1 |      1 |      1 |      0 |    242 (51,48) |     11161 (267.86 KB) |     34788 ( 69.58 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_nightmare_base.vmat
     |    1 |      1 |      1 |      0 |    242 (51,48) |     11161 (267.86 KB) |     34788 ( 69.58 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_hydra_base.vmat
     |    1 |      1 |      1 |      0 |    239 (50,48) |     10824 (259.78 KB) |     34383 ( 68.77 KB) |                     - | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_wildfire_base.vmat
-    |    1 |     48 |     48 |      0 |    114 (51,33) |      5724 (251.86 KB) |     11124 ( 22.25 KB) |                     - | materials/wood/planks/wood_planks_clean_01.vmat
-    |    1 |     12 |     12 |      0 |    171 (60,46) |      9937 (238.49 KB) |     23838 ( 47.68 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_03_a_01.vmat
-    |    1 |      9 |      9 |      0 |    115 (74,46) |      8400 (235.20 KB) |     15840 ( 31.68 KB) |                     - | models/de_inferno/bk01/bk01_trim_wood01b.vmat
-    |    1 |      2 |      2 |      0 |    107 (90,48) |      9504 (228.10 KB) |     15282 ( 30.56 KB) |                     - | models/de_overpass/decorations/food/food_container_set_1.vmat
-    |    1 |    276 |    276 |      0 |    296 (32,16) |      9366 (224.78 KB) |     14040 ( 28.08 KB) |                     - | materials/shared/concrete_agg_prop.vmat
+    |    1 |     67 |     67 |      0 |    124 (47,30) |      5735 (252.34 KB) |     11124 ( 22.25 KB) |                     - | materials/wood/planks/wood_planks_clean_01.vmat
+    |    1 |     12 |     12 |      0 |    172 (60,46) |      9937 (238.49 KB) |     23838 ( 47.68 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_03_a_01.vmat
+    |    1 |     12 |     12 |      0 |    117 (74,45) |      8500 (   238 KB) |     15840 ( 31.68 KB) |                     - | models/de_inferno/bk01/bk01_trim_wood01b.vmat
+    |    1 |      4 |      4 |      0 |    108 (90,47) |      9504 (228.10 KB) |     15282 ( 30.56 KB) |                     - | models/de_overpass/decorations/food/food_container_set_1.vmat
+    |    1 |    271 |    271 |      0 |    289 (32,16) |      9372 (224.93 KB) |     14040 ( 28.08 KB) |                     - | materials/shared/concrete_agg_prop.vmat
     |    1 |      4 |      4 |      0 |    129 (61,47) |      7435 (208.18 KB) |     18045 ( 36.09 KB) |                     - | materials/models/props/cs_office/chair_office.vmat
     |    1 |      3 |      3 |      0 |    304 (36,48) |      8664 (207.94 KB) |     43776 ( 87.55 KB) |                     - | models/cs_italy/interior/living/couch_chair_cushion_1_cushions001.vmat
-    |    1 |      1 |      1 |      0 |    158 (50,48) |      7298 (204.34 KB) |     22734 ( 45.47 KB) |                     - | models/generic/plants/spindle_bush_kit/spindle_bush_kit_01.vmat
-    |    1 |     13 |     13 |      0 |    102 (83,44) |      8408 (201.79 KB) |     13320 ( 26.64 KB) |                     - | materials/shared/brushed_steel_prop.vmat
-    |    2 |    227 |    227 |      0 |    240 (19,10) |      4475 (196.90 KB) |      6843 ( 13.69 KB) |                     - | materials/shared/timber_grey.vmat
+    |    1 |      2 |      2 |      0 |    159 (50,48) |      7416 (207.65 KB) |     22734 ( 45.47 KB) |                     - | models/generic/plants/spindle_bush_kit/spindle_bush_kit_01.vmat
+    |    1 |     12 |     12 |      0 |    101 (84,44) |      8408 (201.79 KB) |     13320 ( 26.64 KB) |                     - | materials/shared/brushed_steel_prop.vmat
+    |    2 |    232 |    232 |      0 |    246 (18, 9) |      4476 (196.94 KB) |      6843 ( 13.69 KB) |                     - | materials/shared/timber_grey.vmat
     |    1 |      2 |      2 |      0 |     92 (68,47) |      6032 (193.02 KB) |     13020 ( 26.04 KB) |                     - | materials/cs_italy/trim/italy_railingkit_metal_01.vmat
     |    1 |      2 |      2 |      0 |     98 (68,48) |      6452 (180.66 KB) |     14046 ( 28.09 KB) |                     - | materials/models/props/de_nuke/hr_nuke/metal_crate_001/metal_crate_001b.vmat
     |    1 |      8 |      8 |      0 |     75 (99,47) |      7440 (178.56 KB) |     10464 ( 20.93 KB) |                     - | materials/shared/laminate_blue_prop.vmat
-    |    1 |      3 |      3 |      0 |     71 (90,47) |      6262 (175.34 KB) |      9966 ( 19.93 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/beech_branch_01.vmat
-    |    1 |     17 |     17 |      0 |     70 (98,44) |      6820 (163.68 KB) |      9240 ( 18.48 KB) |                     - | materials/shared/upholstery_green_prop.vmat
-    |    1 |     25 |     25 |      0 |     82 (82,41) |      6728 (161.47 KB) |     10068 ( 20.14 KB) |                     - | materials/shared/plastic_yellow_prop.vmat
+    |    1 |      4 |      4 |      0 |     70 (91,47) |      6269 (175.53 KB) |      9966 ( 19.93 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/beech_branch_01.vmat
+    |    1 |     17 |     17 |      0 |     71 (97,43) |      6834 (164.02 KB) |      9240 ( 18.48 KB) |                     - | materials/shared/upholstery_green_prop.vmat
+    |    1 |     26 |     26 |      0 |     83 (81,40) |      6728 (161.47 KB) |     10068 ( 20.14 KB) |                     - | materials/shared/plastic_yellow_prop.vmat
     |    1 |     51 |      0 |     51 |     83 (97,48) |      7938 (158.76 KB) |     11832 ( 23.66 KB) |                     - | materials/shared/leaf_green_prop.vmat
-    |    1 |    181 |    181 |      0 |    206 (28,15) |      5651 (158.23 KB) |      9462 ( 18.92 KB) |                     - | materials/wood/woodsiding_ext_05.vmat
+    |    1 |    187 |    187 |      0 |    210 (27,15) |      5634 (157.75 KB) |      9462 ( 18.92 KB) |                     - | materials/wood/woodsiding_ext_05.vmat
     |    1 |      1 |      1 |      0 |    130 (48,48) |      5604 (156.91 KB) |     18588 ( 37.18 KB) |                     - | materials/models/props/crates/cs2_drop_crate/cs2_drop_crate_01a.vmat
     |    1 |      2 |      2 |      0 |    141 (50,48) |      6337 (152.09 KB) |     20196 ( 40.39 KB) |                     - | materials/models/props/coop_cementplant/grenade_box/grenade_box_color.vmat
     |    1 |      2 |      2 |      0 |     56 (96,48) |      5352 (149.86 KB) |      8064 ( 16.13 KB) |                     - | materials/de_overpass/trim/bare_metal_trim_blend_1b_railing.vmat
-    |    1 |      2 |      2 |      0 |    136 (45,48) |      5323 (149.04 KB) |     19422 ( 38.84 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/beech_bark_01.vmat
+    |    1 |      3 |      3 |      0 |    136 (45,48) |      5323 (149.04 KB) |     19422 ( 38.84 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/beech_bark_01.vmat
     |    1 |     44 |      0 |     44 |     77 (96,48) |      7360 (147.20 KB) |     11040 ( 22.08 KB) |                     - | materials/shared/leaf_yellow_prop.vmat
-    |    1 |     11 |     11 |      0 |     71 (84,45) |      5874 (140.98 KB) |      9600 ( 19.20 KB) |                     - | materials/shared/door_white_prop.vmat
-    |    1 |      8 |      8 |      0 |    113 (54,46) |      5838 (140.11 KB) |     15672 ( 31.34 KB) |                     - | materials/models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001.vmat
-    |    1 |     91 |     91 |      0 |    112 (27,14) |      3078 (135.43 KB) |      4608 (  9.22 KB) |                     - | materials/shared/plastic_yellow.vmat
-    |    1 |     17 |     17 |      0 |     65 (85,43) |      5544 (133.06 KB) |      8340 ( 16.68 KB) |                     - | materials/shared/felt_black_prop.vmat
-    |    1 |      4 |      4 |      0 |     80 (49,47) |      3612 (130.03 KB) |     11172 ( 22.34 KB) |                     - | models/de_overpass/park/park_bench/bench_wood_painted_01a.vmat
-    |    1 |      2 |      2 |      0 |     80 (69,48) |      5390 (129.36 KB) |     11424 ( 22.85 KB) |                     - | materials/models/props_interiors/furniture_wood01.vmat
+    |    1 |     10 |     10 |      0 |     70 (85,46) |      5874 (140.98 KB) |      9600 ( 19.20 KB) |                     - | materials/shared/door_white_prop.vmat
+    |    1 |      6 |      6 |      0 |    111 (55,47) |      5836 (140.06 KB) |     15672 ( 31.34 KB) |                     - | materials/models/props/de_nuke/hr_nuke/metal_railing_001/metal_railing_001.vmat
+    |    1 |     90 |     90 |      0 |    110 (28,14) |      3076 (135.34 KB) |      4608 (  9.22 KB) |                     - | materials/shared/plastic_yellow.vmat
+    |    1 |     16 |     16 |      0 |     64 (87,43) |      5544 (133.06 KB) |      8340 ( 16.68 KB) |                     - | materials/shared/felt_black_prop.vmat
+    |    1 |      4 |      4 |      0 |     81 (48,46) |      3612 (130.03 KB) |     11172 ( 22.34 KB) |                     - | models/de_overpass/park/park_bench/bench_wood_painted_01a.vmat
+    |    1 |      2 |      2 |      0 |     80 (70,48) |      5398 (129.55 KB) |     11424 ( 22.85 KB) |                     - | materials/models/props_interiors/furniture_wood01.vmat
     |    1 |      3 |      3 |      0 |     92 (61,47) |      5341 (128.18 KB) |     13020 ( 26.04 KB) |                     - | materials/models/props_junk/food_used.vmat
-    |    1 |      5 |      5 |      0 |     82 (58,46) |      4544 (127.23 KB) |     11244 ( 22.49 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/viburnum_davidii_01_color.vmat
-    |    2 |    110 |      8 |    102 |     56 (94,45) |      5244 (124.85 KB) |      7476 ( 14.95 KB) |                     - | materials/shared/paint_darkgreen_prop.vmat
-    |    1 |    112 |    112 |      0 |    112 (24,12) |      2742 (120.65 KB) |      4080 (  8.16 KB) |                     - | materials/shared/wood_beam.vmat
+    |    1 |      4 |      4 |      0 |     81 (58,46) |      4542 (127.18 KB) |     11244 ( 22.49 KB) |                     - | materials/models/props/de_nuke/hr_nuke/foliage/viburnum_davidii_01_color.vmat
+    |    2 |    111 |      9 |    102 |     57 (92,44) |      5244 (124.85 KB) |      7476 ( 14.95 KB) |                     - | materials/shared/paint_darkgreen_prop.vmat
+    |    1 |    110 |    110 |      0 |    112 (24,12) |      2738 (120.47 KB) |      4080 (  8.16 KB) |                     - | materials/shared/wood_beam.vmat
     |    1 |     15 |      0 |     15 |     59 (95,47) |      5600 (   112 KB) |      8400 ( 16.80 KB) |                     - | materials/shared/flower_red_prop.vmat
-    |    1 |      7 |      7 |      0 |     52 (89,44) |      4614 (110.74 KB) |      6912 ( 13.82 KB) |                     - | materials/shared/green_paint_prop.vmat
-    |    1 |    132 |    132 |      0 |    140 (18,10) |      2479 (109.08 KB) |      4098 (  8.20 KB) |                     - | materials/shared/siding.vmat
-    |    2 |    117 |     16 |    101 |     62 (77,40) |      4792 (109.01 KB) |      7380 ( 14.76 KB) |                     - | materials/shared/timber_grey_prop.vmat
+    |    1 |      6 |      6 |      0 |     50 (92,46) |      4608 (110.59 KB) |      6912 ( 13.82 KB) |                     - | materials/shared/green_paint_prop.vmat
+    |    1 |    126 |    126 |      0 |    134 (19,10) |      2484 (109.30 KB) |      4098 (  8.20 KB) |                     - | materials/shared/siding.vmat
+    |    2 |    122 |     16 |    106 |     64 (75,38) |      4792 (109.01 KB) |      7380 ( 14.76 KB) |                     - | materials/shared/timber_grey_prop.vmat
     |    1 |      2 |      2 |      0 |    154 (38,48) |      4528 (108.67 KB) |     22176 ( 44.35 KB) |                     - | materials/models/props_interiors/chairlobby01.vmat
     |    1 |      9 |      9 |      0 |     51 (87,47) |      4448 (106.75 KB) |      7164 ( 14.33 KB) |                     - | materials/shared/plastic_blue_prop.vmat
     |    1 |      1 |      1 |      0 |     76 (61,48) |      4424 (106.18 KB) |     10842 ( 21.68 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_conference_table_color.vmat
     |    1 |      2 |      2 |      0 |     48 (93,47) |      4384 (105.22 KB) |      6720 ( 13.44 KB) |                     - | models/de_overpass/appliances/computer01_keyboard/computer01_keyboard.vmat
-    |    1 |      7 |      7 |      0 |     75 (60,45) |      4328 (103.87 KB) |     10149 ( 20.30 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_02_a_01.vmat
+    |    1 |      4 |      4 |      0 |     73 (61,46) |      4328 (103.87 KB) |     10149 ( 20.30 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_02_a_01.vmat
     |    1 |      2 |      2 |      0 |     86 (51,47) |      4128 ( 99.07 KB) |     12108 ( 24.22 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_office_desk_color.vmat
+    |    1 |      7 |      7 |      0 |     69 (61,45) |      4079 ( 97.90 KB) |      9270 ( 18.54 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_01_a.vmat
     |    1 |      6 |      6 |      0 |     72 (46,45) |      3042 ( 97.34 KB) |      9720 ( 19.44 KB) |                     - | materials/cs_italy/food/food_bananas.vmat
-    |    1 |      6 |      6 |      0 |     69 (61,45) |      4047 ( 97.13 KB) |      9270 ( 18.54 KB) |                     - | models/de_inferno/imported/imported_viburnum_davidii_bush_01_a.vmat
-    |    1 |      7 |      7 |      0 |     33 (122,41) |      4028 ( 96.67 KB) |      4080 (  8.16 KB) |                     - | materials/shared/stone_prop.vmat
+    |    1 |      8 |      8 |      0 |     34 (119,40) |      4028 ( 96.67 KB) |      4080 (  8.16 KB) |                     - | materials/shared/stone_prop.vmat
     |    1 |      5 |      0 |      5 |     50 (96,48) |      4800 (    96 KB) |      7200 ( 14.40 KB) |                     - | materials/shared/flower_pink_prop.vmat
     |    1 |      5 |      5 |      0 |     53 (65,46) |      3360 ( 94.08 KB) |      7362 ( 14.72 KB) |                     - | models/generic/book_kit_01/book_kit_01.vmat
     |    1 |      5 |      5 |      0 |     84 (44,47) |      3330 ( 93.24 KB) |     11736 ( 23.47 KB) |                     - | models/de_overpass/foliage/hedge/hedge_128a_noalpha.vmat
     |    1 |      1 |      1 |      0 |     64 (65,48) |      3870 ( 92.88 KB) |      9201 ( 18.40 KB) |                     - | materials/models/chicken/chicken_roasted.vmat
-    |    1 |     91 |     91 |      0 |     95 (22,14) |      2097 ( 92.27 KB) |      3999 (  8.00 KB) |                     - | materials/shared/deck_grey.vmat
+    |    1 |     94 |     94 |      0 |     98 (22,14) |      2108 ( 92.75 KB) |      3999 (  8.00 KB) |                     - | materials/shared/deck_grey.vmat
     |    1 |      3 |      3 |      0 |     34 (94,47) |      3146 ( 88.09 KB) |      4776 (  9.55 KB) |                     - | materials/models/props_foliage/urban_trees_branches03.vmat
     |    1 |      1 |      1 |      0 |     45 (96,48) |      4320 ( 86.40 KB) |      6480 ( 12.96 KB) |                     - | materials/shared/leaf_fern_prop.vmat
     |    1 |      1 |      1 |      0 |     55 (64,47) |      3407 ( 81.77 KB) |      7821 ( 15.64 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_file_cabinet/nuke_file_cabinet_color.vmat
     |    1 |      2 |      2 |      0 |     60 (46,47) |      2555 ( 81.76 KB) |      8484 ( 16.97 KB) |                     - | models/generic/tv_crt_vhs_combo_01/tv_crt_vhs_combo_01.vmat
     |    1 |      2 |      2 |      0 |     35 (96,48) |      3360 ( 80.64 KB) |      5040 ( 10.08 KB) |                     - | materials/shared/timber_green_prop.vmat
-    |    2 |    216 |    216 |      0 |    216 ( 8, 4) |      1788 ( 78.67 KB) |      2448 (  4.90 KB) |                     - | materials/shared/grass_lawn.vmat
+    |    2 |    204 |    204 |      0 |    204 ( 9, 4) |      1792 ( 78.85 KB) |      2448 (  4.90 KB) |                     - | materials/shared/grass_lawn.vmat
     |    1 |      1 |      1 |      0 |     50 (68,48) |      3264 ( 78.34 KB) |      7200 ( 14.40 KB) |                     - | materials/models/props_lighting/light_shop.vmat
+    |    1 |    196 |    196 |      0 |    196 ( 9, 4) |      1776 ( 78.14 KB) |      2628 (  5.26 KB) |                     - | materials/shared/asphalt.vmat
     |    1 |      1 |      1 |      0 |     43 (77,48) |      3232 ( 77.57 KB) |      6144 ( 12.29 KB) |                     - | materials/models/props_c17/chair_stool01a.vmat
-    |    1 |      7 |      7 |      0 |     64 (54,45) |      3227 ( 77.45 KB) |      8610 ( 17.22 KB) |                     - | materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmat
-    |    1 |    190 |    190 |      0 |    190 ( 9, 5) |      1758 ( 77.35 KB) |      2628 (  5.26 KB) |                     - | materials/shared/asphalt.vmat
-    |    1 |    103 |    103 |      0 |    106 (16, 8) |      1718 ( 75.59 KB) |      2574 (  5.15 KB) |                     - | materials/shared/leaf_dark.vmat
+    |    1 |      5 |      5 |      0 |     63 (54,46) |      3220 ( 77.28 KB) |      8610 ( 17.22 KB) |                     - | materials/models/props/de_nuke/hr_nuke/metal_door_001/metal_door_001.vmat
+    |    1 |    100 |    100 |      0 |    102 (17, 8) |      1712 ( 75.33 KB) |      2574 (  5.15 KB) |                     - | materials/shared/leaf_dark.vmat
     |    1 |      4 |      4 |      0 |     53 (60,47) |      3070 ( 73.68 KB) |      7464 ( 14.93 KB) |                     - | materials/models/props/cs_office/box_office_indoor_32.vmat
-    |    1 |     26 |     26 |      0 |     33 (62,31) |      2040 ( 73.44 KB) |      3060 (  6.12 KB) |                     - | materials/shared/posters.vmat
+    |    1 |     27 |     27 |      0 |     33 (62,31) |      2040 ( 73.44 KB) |      3060 (  6.12 KB) |                     - | materials/shared/posters.vmat
     |    1 |      1 |      1 |      0 |     24 (109,47) |      2582 ( 72.30 KB) |      3372 (  6.74 KB) |                     - | materials/models/props/de_dust/hr_dust/foliage/olive_branch_01.vmat
-    |    2 |    187 |    187 |      0 |    187 ( 9, 4) |      1639 ( 72.12 KB) |      2445 (  4.89 KB) |                     - | materials/shared/woodchip.vmat
     |    2 |      4 |      1 |      3 |     42 (86,48) |      3560 (    72 KB) |      6012 ( 12.02 KB) |                     - | materials/shared/canvas_cream_prop.vmat
+    |    2 |    191 |    191 |      0 |    191 ( 9, 4) |      1631 ( 71.76 KB) |      2445 (  4.89 KB) |                     - | materials/shared/woodchip.vmat
     |    1 |      1 |      1 |      0 |     49 (55,48) |      2535 ( 70.98 KB) |      7008 ( 14.02 KB) |                     - | models/generic/toolkit_01/toolbox_01_dirty.vmat
     |    1 |      3 |      3 |      0 |     83 (41,47) |      2907 ( 69.77 KB) |     11784 ( 23.57 KB) |                     - | materials/de_overpass/overpass_cardboard_box/overpass_cardboard_box_01.vmat
     |    1 |      1 |      1 |      0 |     51 (60,47) |      2896 ( 69.50 KB) |      7266 ( 14.53 KB) |                     - | materials/cs_italy/food/italy_food_box_01.vmat
@@ -1501,207 +1500,207 @@ Generated 306 aggregates, 11,376 total fragments.  Deduplicated 0 bytes -> 0 byt
     |    1 |      3 |      3 |      0 |     57 (46,47) |      2300 ( 64.40 KB) |      8001 ( 16.00 KB) |                     - | materials/models/props/de_dust/hr_dust/foliage/olive_bark_01.vmat
     |    1 |      2 |      2 |      0 |     32 (83,46) |      2608 ( 62.59 KB) |      4380 (  8.76 KB) |                     - | materials/models/editor/player_start.vmat
     |    1 |      3 |      3 |      0 |     30 (67,45) |      1933 ( 61.86 KB) |      4011 (  8.02 KB) |                     - | materials/de_anubis/anubis_wood_planks01.vmat
-    |    1 |     31 |     31 |      0 |     44 (58,29) |      2568 ( 61.63 KB) |      3888 (  7.78 KB) |                     - | materials/shared/wood_beam_prop.vmat
+    |    1 |     32 |     32 |      0 |     44 (58,29) |      2568 ( 61.63 KB) |      3888 (  7.78 KB) |                     - | materials/shared/wood_beam_prop.vmat
+    |    1 |    118 |    118 |      0 |    118 (12, 7) |      1393 ( 61.29 KB) |      2382 (  4.76 KB) |                     - | materials/shared/carpet_charcoal.vmat
     |    1 |      5 |      5 |      0 |     30 (85,43) |      2538 ( 60.91 KB) |      3852 (  7.70 KB) |                     - | materials/models/props_interiors/books.vmat
-    |    1 |    110 |    110 |      0 |    110 (13, 7) |      1384 ( 60.90 KB) |      2382 (  4.76 KB) |                     - | materials/shared/carpet_charcoal.vmat
     |    1 |      1 |      1 |      0 |     81 (39,48) |      2535 ( 60.84 KB) |     11550 ( 23.10 KB) |                     - | materials/models/props/de_venice/loggetta_statue_3/loggetta_statue_3.vmat
     |    1 |     36 |      0 |     36 |     31 (95,47) |      2944 ( 58.88 KB) |      4416 (  8.83 KB) |                     - | materials/shared/leaf_flax_prop.vmat
     |    1 |      4 |      4 |      0 |     25 (96,44) |      2400 ( 57.60 KB) |      3300 (  6.60 KB) |                     - | materials/shared/upholstery_red_prop.vmat
+    |    1 |     43 |     43 |      0 |     50 (25,14) |      1249 ( 54.96 KB) |      2094 (  4.19 KB) |                     - | materials/shared/timber_brown.vmat
     |    1 |      3 |      3 |      0 |     43 (55,45) |      2224 ( 53.38 KB) |      5856 ( 11.71 KB) |                     - | materials/models/props/cs_office/computer_case.vmat
     |    1 |      2 |      2 |      0 |     28 (80,46) |      2212 ( 53.09 KB) |      3840 (  7.68 KB) |                     - | materials/models/props/cs_office/file_box.vmat
     |    1 |      1 |      1 |      0 |     50 (49,47) |      2205 ( 52.92 KB) |      7098 ( 14.20 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_office_chair/nuke_office_chair_color.vmat
-    |    1 |     43 |     43 |      0 |     51 (24,13) |      1201 ( 52.84 KB) |      1986 (  3.97 KB) |                     - | materials/shared/timber_brown.vmat
-    |    1 |     33 |     33 |      0 |     38 (56,28) |      2112 ( 50.69 KB) |      3168 (  6.34 KB) |                     - | materials/shared/asphalt_prop.vmat
-    |    1 |      5 |      5 |      0 |     22 (94,47) |      2064 ( 49.54 KB) |      3096 (  6.19 KB) |                     - | materials/shared/planks_prop.vmat
-    |    1 |     20 |     20 |      0 |     27 (41,22) |      1104 ( 48.58 KB) |      1800 (  3.60 KB) |                     - | materials/shared/plastic_dark.vmat
+    |    1 |     36 |     36 |      0 |     41 (52,26) |      2112 ( 50.69 KB) |      3168 (  6.34 KB) |                     - | materials/shared/asphalt_prop.vmat
+    |    1 |      7 |      7 |      0 |     24 (86,43) |      2064 ( 49.54 KB) |      3096 (  6.19 KB) |                     - | materials/shared/planks_prop.vmat
+    |    1 |     21 |     21 |      0 |     28 (39,21) |      1104 ( 48.58 KB) |      1800 (  3.60 KB) |                     - | materials/shared/plastic_dark.vmat
     |    1 |      4 |      4 |      0 |     60 (39,47) |      1968 ( 47.23 KB) |      8424 ( 16.85 KB) |                     - | materials/de_overpass/overpass_exit_sign/overlay_exit_sign.vmat
     |    1 |     10 |     10 |      0 |     26 (73,36) |      1896 ( 45.50 KB) |      2844 (  5.69 KB) |                     - | materials/shared/paint_schoolblue_prop.vmat
-    |    1 |     26 |     26 |      0 |     28 (37,18) |      1032 ( 45.41 KB) |      1548 (  3.10 KB) |                     - | materials/shared/dark_metal.vmat
-    |    1 |     81 |     81 |      0 |     82 (23,12) |      1890 ( 45.36 KB) |      2928 (  5.86 KB) |                     - | materials/shared/cream_ribbed_prop.vmat
+    |    1 |     83 |     83 |      0 |     84 (22,12) |      1890 ( 45.36 KB) |      2928 (  5.86 KB) |                     - | materials/shared/cream_ribbed_prop.vmat
     |    1 |      1 |      1 |      0 |     30 (65,47) |      1880 ( 45.12 KB) |      4248 (  8.50 KB) |                     - | materials/models/props/de_inferno/hr_i/table_a/table_a.vmat
     |    1 |     10 |     10 |      0 |     51 (37,45) |      1600 ( 44.80 KB) |      6816 ( 13.63 KB) |                     - | materials/models/props/de_ancient/ancient_rock/ancient_river_rock_01_wet.vmat
-    |    1 |     44 |     44 |      0 |     49 (21,10) |      1010 ( 44.44 KB) |      1515 (  3.03 KB) |                     - | materials/shared/planks.vmat
+    |    1 |     27 |     27 |      0 |     30 (34,17) |      1008 ( 44.35 KB) |      1512 (  3.02 KB) |                     - | materials/shared/dark_metal.vmat
+    |    1 |     42 |     42 |      0 |     48 (21,11) |      1005 ( 44.22 KB) |      1515 (  3.03 KB) |                     - | materials/shared/planks.vmat
     |    1 |      1 |      1 |      0 |     25 (74,47) |      1784 ( 42.82 KB) |      3552 (  7.10 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_computers/nuke_supercomputer_02_color.vmat
     |    1 |      1 |      1 |      0 |     47 (41,47) |      1523 ( 42.64 KB) |      6654 ( 13.31 KB) |                     - | models/generic/fire_extinguisher_01/fire_extinguisher_01.vmat
-    |    1 |    118 |    118 |      0 |    118 ( 8, 4) |       963 ( 42.37 KB) |      1494 (  2.99 KB) |                     - | materials/shared/cream_ribbed.vmat
+    |    1 |    119 |    119 |      0 |    119 ( 8, 4) |       959 ( 42.20 KB) |      1494 (  2.99 KB) |                     - | materials/shared/cream_ribbed.vmat
     |    1 |      1 |      1 |      0 |     12 (78,45) |       926 ( 40.74 KB) |      1614 (  3.23 KB) |                     - | materials/de_overpass/trim/painted_metal_trim_blend_2.vmat
     |    1 |      1 |      1 |      0 |     50 (38,47) |      1586 ( 38.06 KB) |      7101 ( 14.20 KB) |                     - | materials/anubis/models/structures/statue01.vmat
     |    1 |      3 |      3 |      0 |     49 (39,47) |      1580 ( 37.92 KB) |      6960 ( 13.92 KB) |                     - | models/food/dishes/interior_cup_mug_001.vmat
     |    1 |      6 |      6 |      0 |     36 (46,42) |      1568 ( 37.63 KB) |      4530 (  9.06 KB) |                     - | materials/models/inventory_items/music_kit/label.vmat
     |    1 |      1 |      1 |      0 |     16 (95,47) |      1514 ( 36.34 KB) |      2256 (  4.51 KB) |                     - | materials/shared/upholstery_sky_prop.vmat
     |    1 |      1 |      1 |      0 |     20 (78,47) |      1501 ( 36.02 KB) |      2790 (  5.58 KB) |                     - | models/de_overpass/junk/cardboard_box/cardboard_box_4.vmat
-    |    1 |     30 |     30 |      0 |     35 (23,12) |       816 ( 35.90 KB) |      1224 (  2.45 KB) |                     - | materials/shared/paint_worn.vmat
+    |    1 |     31 |     31 |      0 |     36 (23,11) |       816 ( 35.90 KB) |      1224 (  2.45 KB) |                     - | materials/shared/paint_worn.vmat
     |    1 |      5 |      5 |      0 |     41 (37,44) |      1260 ( 35.28 KB) |      5400 ( 10.80 KB) |                     - | models/food/bread/food_hotdog_1.vmat
-    |    1 |     75 |     75 |      0 |     76 (10, 6) |       783 ( 34.45 KB) |      1440 (  2.88 KB) |                     - | materials/shared/carpet_brown.vmat
-    |    1 |      2 |      2 |      0 |     16 (76,47) |      1192 ( 33.38 KB) |      2238 (  4.48 KB) |                     - | materials/metal/prodibeama.vmat
+    |    1 |     74 |     74 |      0 |     75 (10, 6) |       781 ( 34.36 KB) |      1440 (  2.88 KB) |                     - | materials/shared/carpet_brown.vmat
     |    1 |      4 |      4 |      0 |     27 (46,44) |      1192 ( 33.38 KB) |      3543 (  7.09 KB) |                     - | materials/models/props/de_ancient/ancient_archaelogy/ancient_archaelogy_tools_01.vmat
+    |    1 |      2 |      2 |      0 |     16 (76,47) |      1192 ( 33.38 KB) |      2238 (  4.48 KB) |                     - | materials/metal/prodibeama.vmat
     |    1 |      2 |      2 |      0 |     47 (37,47) |      1350 ( 32.40 KB) |      6630 ( 13.26 KB) |                     - | materials/cs_italy/food/italy_food_fish.vmat
     |    1 |      3 |      3 |      0 |     36 (43,48) |      1344 ( 32.26 KB) |      5184 ( 10.37 KB) |                     - | materials/models/props/de_aztec/hr_aztec/aztec_pottery/aztec_pottery_01.vmat
-    |    1 |     28 |     28 |      0 |     31 (23,12) |       722 ( 31.77 KB) |      1134 (  2.27 KB) |                     - | materials/shared/leaf_fern.vmat
+    |    1 |     28 |     28 |      0 |     30 (24,13) |       722 ( 31.77 KB) |      1134 (  2.27 KB) |                     - | materials/shared/leaf_fern.vmat
     |    1 |      1 |      1 |      0 |     23 (47,48) |       979 ( 31.33 KB) |      3312 (  6.62 KB) |                     - | materials/de_inferno/trim/inferno_trim_wood01_painted_blend_01.vmat
     |    1 |      1 |      1 |      0 |     20 (67,46) |      1301 ( 31.22 KB) |      2772 (  5.54 KB) |                     - | models/de_overpass/decorations/food/food_cooler_1.vmat
-    |    1 |     13 |     13 |      0 |     14 (51,26) |       708 ( 31.15 KB) |      1080 (  2.16 KB) |                     - | materials/shared/window_glass.vmat
     |    1 |      4 |      4 |      0 |     19 (69,45) |      1288 ( 30.91 KB) |      2568 (  5.14 KB) |                     - | materials/models/props_office/office_props.vmat
-    |    1 |     60 |     60 |      0 |     60 (12, 6) |       694 ( 30.54 KB) |      1008 (  2.02 KB) |                     - | materials/shared/corrugated_grey.vmat
-    |    1 |     27 |     27 |      0 |     28 (24,12) |       667 ( 29.35 KB) |      1011 (  2.02 KB) |                     - | materials/shared/felt_black.vmat
+    |    1 |     58 |     58 |      0 |     58 (12, 6) |       696 ( 30.62 KB) |      1008 (  2.02 KB) |                     - | materials/shared/corrugated_grey.vmat
+    |    1 |     28 |     28 |      0 |     29 (23,12) |       667 ( 29.35 KB) |      1011 (  2.02 KB) |                     - | materials/shared/felt_black.vmat
+    |    1 |     14 |     14 |      0 |     15 (44,22) |       660 ( 29.04 KB) |      1008 (  2.02 KB) |                     - | materials/shared/window_glass.vmat
     |    1 |     26 |     26 |      0 |     28 (24,12) |       658 ( 28.95 KB) |      1026 (  2.05 KB) |                     - | materials/shared/leaf_hedge.vmat
     |    1 |      2 |      2 |      0 |     26 (47,46) |      1180 ( 28.32 KB) |      3600 (  7.20 KB) |                     - | models/de_overpass/foliage/eg_huckleberry/evergreen_huckleberry_01_nomotion.vmat
     |    1 |      3 |      3 |      0 |     42 (36,48) |      1168 ( 28.03 KB) |      5988 ( 11.98 KB) |                     - | models/food/vegetables/zucchini01a.vmat
     |    1 |      6 |      6 |      0 |     12 (96,48) |      1152 ( 27.65 KB) |      1728 (  3.46 KB) |                     - | materials/shared/curtain_grey_prop.vmat
-    |    1 |     58 |     58 |      0 |     59 (10, 5) |       587 ( 25.83 KB) |       930 (  1.86 KB) |                     - | materials/shared/paving_dark.vmat
+    |    1 |     60 |     60 |      0 |     61 (10, 5) |       594 ( 26.14 KB) |       930 (  1.86 KB) |                     - | materials/shared/paving_dark.vmat
     |    1 |      2 |      2 |      0 |      8 (73,38) |       585 ( 25.74 KB) |       918 (  1.84 KB) |                     - | materials/de_overpass/trim/painted_metal_trim_blend_1.vmat
     |    1 |      2 |      2 |      0 |     19 (59,45) |      1064 ( 25.54 KB) |      2580 (  5.16 KB) |                     - | materials/models/props/cs_office/projector.vmat
     |    1 |      3 |      3 |      0 |     12 (88,44) |      1056 ( 25.34 KB) |      1584 (  3.17 KB) |                     - | materials/shared/cardboard_prop.vmat
     |    1 |      1 |      1 |      0 |     23 (49,47) |      1036 ( 24.86 KB) |      3252 (  6.50 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_office_desk_monitor_color.vmat
     |    1 |      8 |      8 |      0 |     16 (62,36) |       984 ( 23.62 KB) |      1704 (  3.41 KB) |                     - | materials/shared/light_glow_prop.vmat
     |    1 |      2 |      2 |      0 |     14 (61,42) |       840 ( 23.52 KB) |      1764 (  3.53 KB) |                     - | materials/de_overpass/trim/plywood_trim_blend_1.vmat
-    |    1 |      2 |      2 |      0 |     16 (59,45) |       906 ( 21.74 KB) |      2142 (  4.28 KB) |                     - | materials/models/props/de_train/hr_t/trash_b/food_pile_color.vmat
+    |    1 |      3 |      3 |      0 |     16 (58,45) |       886 ( 21.26 KB) |      2142 (  4.28 KB) |                     - | materials/models/props/de_train/hr_t/trash_b/food_pile_color.vmat
     |    1 |      1 |      1 |      0 |     24 (39,47) |       752 ( 21.06 KB) |      3354 (  6.71 KB) |                     - | models/cs_italy/interior/kitchen/wine_bottles_02.vmat
-    |    1 |     10 |     10 |      0 |     11 (43,27) |       472 ( 20.77 KB) |       888 (  1.78 KB) |                     - | materials/shared/ply_honey.vmat
+    |    1 |      9 |      9 |      0 |     10 (47,30) |       472 ( 20.77 KB) |       888 (  1.78 KB) |                     - | materials/shared/ply_honey.vmat
     |    1 |      7 |      7 |      0 |     10 (86,43) |       864 ( 20.74 KB) |      1296 (  2.59 KB) |                     - | materials/shared/curtain_rose_prop.vmat
-    |    1 |     51 |     51 |      0 |     51 ( 9, 5) |       462 ( 20.33 KB) |       744 (  1.49 KB) |                     - | materials/shared/lino_grey.vmat
+    |    1 |     55 |     55 |      0 |     55 ( 8, 5) |       458 ( 20.15 KB) |       744 (  1.49 KB) |                     - | materials/shared/lino_grey.vmat
     |    1 |      2 |      2 |      0 |     18 (38,45) |       590 ( 18.88 KB) |      2430 (  4.86 KB) |                     - | models/food/vegetables/pepper02a.vmat
     |    1 |      2 |      2 |      0 |     15 (42,45) |       570 ( 18.24 KB) |      2028 (  4.06 KB) |                     - | models/food/vegetables/onion02a.vmat
-    |    1 |     29 |     29 |      0 |     30 (24,12) |       720 ( 17.28 KB) |      1092 (  2.18 KB) |                     - | materials/shared/window_glass_prop.vmat
+    |    1 |     32 |     32 |      0 |     33 (22,11) |       720 ( 17.28 KB) |      1092 (  2.18 KB) |                     - | materials/shared/window_glass_prop.vmat
     |    1 |     14 |     14 |      0 |     14 (27,14) |       384 ( 16.90 KB) |       576 (  1.15 KB) |                     - | materials/shared/laminate_white.vmat
     |    1 |     26 |     26 |      0 |     26 (14, 7) |       376 ( 16.54 KB) |       546 (  1.09 KB) |                     - | materials/de_overpass/cinderblock/cinderblock_1_white.vmat
     |    1 |      3 |      3 |      0 |     18 (42,43) |       675 ( 16.20 KB) |      2304 (  4.61 KB) |                     - | materials/models/props/de_inferno/claypot02.vmat
     |    1 |     10 |     10 |      0 |     14 (40,20) |       560 ( 15.68 KB) |       828 (  1.66 KB) |                     - | materials/cs_italy/pwood1.vmat
-    |    1 |     12 |     12 |      0 |     14 (25,14) |       348 ( 15.31 KB) |       606 (  1.21 KB) |                     - | materials/concrete/vertigo_concretefloorc.vmat
+    |    1 |     12 |     12 |      0 |     14 (25,14) |       350 ( 15.40 KB) |       606 (  1.21 KB) |                     - | materials/concrete/vertigo_concretefloorc.vmat
     |    1 |      2 |      2 |      0 |      7 (78,43) |       544 ( 15.23 KB) |       906 (  1.81 KB) |                     - | materials/wood/wood_ext_05.vmat
-    |    1 |      6 |      6 |      0 |     18 (38,37) |       634 ( 15.22 KB) |      2016 (  4.03 KB) |                     - | materials/shared/canvas_red_prop.vmat
+    |    1 |      8 |      8 |      0 |     19 (35,35) |       627 ( 15.05 KB) |      2016 (  4.03 KB) |                     - | materials/shared/canvas_red_prop.vmat
     |    1 |      3 |      3 |      0 |     10 (65,45) |       624 ( 14.98 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/ianhultquist_01/sleeve_cover.vmat
-    |    1 |     37 |     37 |      0 |     37 ( 9, 5) |       335 ( 14.74 KB) |       510 (  1.02 KB) |                     - | materials/shared/lino_terracotta.vmat
-    |    1 |     13 |     13 |      0 |     15 (22,12) |       332 ( 14.61 KB) |       552 (  1.10 KB) |                     - | materials/shared/paint_schoolblue.vmat
+    |    1 |     12 |     12 |      0 |     14 (24,13) |       332 ( 14.61 KB) |       552 (  1.10 KB) |                     - | materials/shared/paint_schoolblue.vmat
     |    1 |     17 |     17 |      0 |     17 (20,10) |       332 ( 14.61 KB) |       498 (996 bytes) |                     - | materials/shared/paint_darkgreen.vmat
     |    1 |     15 |     15 |      0 |     15 (22,11) |       328 ( 14.43 KB) |       492 (984 bytes) |                     - | materials/shared/felt_blue.vmat
     |    1 |      2 |      2 |      0 |      6 (56,39) |       325 ( 14.30 KB) |       693 (  1.39 KB) |                     - | materials/wall.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/halo_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/austinwintory_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/jesseharlin_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/3kliksphilip_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/hades_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/freakydna_01/sleeve_cover.vmat
     |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/beartooth_02/sleeve_cover.vmat
     |    1 |      1 |      1 |      0 |     10 (63,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/isoxo_01/sleeve_cover.vmat
-    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/amontobin_01/sleeve_cover.vmat
     |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/danielsadowski_05/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/amontobin_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/3kliksphilip_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/hades_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/jesseharlin_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/freakydna_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/austinwintory_01/sleeve_cover.vmat
+    |    1 |      1 |      1 |      0 |     10 (64,45) |       592 ( 14.21 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/halo_01/sleeve_cover.vmat
     |    1 |      6 |      6 |      0 |     12 (49,31) |       588 ( 14.11 KB) |      1122 (  2.24 KB) |                     - | materials/anubis/models/market/wood_planks_4.vmat
+    |    1 |     31 |     31 |      0 |     31 (10, 5) |       317 ( 13.95 KB) |       510 (  1.02 KB) |                     - | materials/shared/lino_terracotta.vmat
     |    1 |      2 |      2 |      0 |     14 (46,45) |       570 ( 13.68 KB) |      1872 (  3.74 KB) |                     - | materials/models/props_interiors/soap_dispenser.vmat
-    |    1 |      9 |      9 |      0 |      9 (34,17) |       306 ( 13.46 KB) |       468 (936 bytes) |                     - | materials/shared/water_still.vmat
+    |    1 |      8 |      8 |      0 |      8 (38,20) |       306 ( 13.46 KB) |       468 (936 bytes) |                     - | materials/shared/water_still.vmat
     |    1 |      1 |      1 |      0 |     20 (37,48) |       558 ( 13.39 KB) |      2850 (  5.70 KB) |                     - | models/food/vegetables/cabbage01a.vmat
     |    1 |      1 |      1 |      0 |      9 (64,45) |       557 ( 13.37 KB) |      1218 (  2.44 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_office_desk/nuke_clipboard_color.vmat
-    |    1 |     16 |     16 |      0 |     17 (18, 9) |       300 ( 13.20 KB) |       444 (888 bytes) |                     - | materials/shared/deck_across.vmat
+    |    1 |     15 |     15 |      0 |     16 (19, 9) |       298 ( 13.11 KB) |       444 (888 bytes) |                     - | materials/shared/deck_across.vmat
     |    1 |      1 |      1 |      0 |     17 (36,46) |       517 ( 12.41 KB) |      2355 (  4.71 KB) |                     - | materials/anubis/models/market/market_bag02.vmat
     |    1 |      3 |      3 |      0 |      6 (84,40) |       504 ( 12.10 KB) |       720 (  1.44 KB) |                     - | materials/shared/plastic_green_prop.vmat
-    |    1 |     31 |     31 |      0 |     31 ( 9, 4) |       274 ( 12.06 KB) |       330 (660 bytes) |                     - | materials/shared/grass_rough.vmat
     |    1 |     24 |     24 |      0 |     24 (18, 8) |       428 ( 11.98 KB) |       606 (  1.21 KB) |                     - | materials/buildings/carpet001.vmat
     |    1 |      1 |      1 |      0 |     10 (54,45) |       492 ( 11.81 KB) |      1344 (  2.69 KB) |                     - | materials/models/inventory_items/music_kit/valve_cs2_01/sleeve_cover.vmat
     |    1 |      1 |      1 |      0 |      9 (57,47) |       492 ( 11.81 KB) |      1278 (  2.56 KB) |                     - | models/de_overpass/industrial/wireset/wire_attachments.vmat
-    |    1 |     22 |     22 |      0 |     22 (12, 6) |       264 ( 11.62 KB) |       426 (852 bytes) |                     - | materials/shared/concrete_block.vmat
+    |    1 |     30 |     30 |      0 |     30 ( 9, 4) |       266 ( 11.70 KB) |       330 (660 bytes) |                     - | materials/shared/grass_rough.vmat
+    |    1 |     23 |     23 |      0 |     23 (11, 6) |       260 ( 11.44 KB) |       426 (852 bytes) |                     - | materials/shared/concrete_block.vmat
     |    1 |      2 |      2 |      0 |     13 (33,43) |       354 ( 11.33 KB) |      1668 (  3.34 KB) |                     - | materials/cs_italy/food/food_eggplant.vmat
     |    2 |      5 |      5 |      0 |      9 (39,22) |       344 (  9.63 KB) |       606 (  1.21 KB) |                     - | dev/helper/reflectivity_90b.vmat
-    |    1 |      1 |      1 |      0 |     12 (37,45) |       392 (  9.41 KB) |      1620 (  3.24 KB) |                     - | materials/models/props/de_dust/hr_dust/dust_soccerball/soccerball001_color.vmat
     |    1 |      1 |      1 |      0 |      8 (53,47) |       392 (  9.41 KB) |      1134 (  2.27 KB) |                     - | materials/models/props/cs_office/phone.vmat
+    |    1 |      1 |      1 |      0 |     12 (37,45) |       392 (  9.41 KB) |      1620 (  3.24 KB) |                     - | materials/models/props/de_dust/hr_dust/dust_soccerball/soccerball001_color.vmat
     |    1 |      2 |      2 |      0 |      3 (80,40) |       240 (  8.64 KB) |       360 (720 bytes) |                     - | materials/shared/mirror.vmat
-    |    1 |     19 |     19 |      0 |     19 (16, 8) |       308 (  8.62 KB) |       474 (948 bytes) |                     - | materials/dev/reflectivity_30.vmat
-    |    1 |      2 |      2 |      0 |      3 (64,32) |       192 (  8.45 KB) |       288 (576 bytes) |                     - | materials/shared/boards_weathered.vmat
+    |    1 |      3 |      3 |      0 |      3 (64,32) |       192 (  8.45 KB) |       288 (576 bytes) |                     - | materials/shared/boards_weathered.vmat
+    |    1 |     18 |     18 |      0 |     18 (17, 9) |       298 (  8.34 KB) |       474 (948 bytes) |                     - | materials/dev/reflectivity_30.vmat
     |    1 |     13 |     13 |      0 |     13 (22,11) |       283 (  7.92 KB) |       435 (870 bytes) |                     - | materials/models/props/de_mirage/wood_roof_plank/wood_ver3_diffuse.vmat
     |    1 |      2 |      2 |      0 |      3 (66,35) |       198 (  7.92 KB) |       312 (624 bytes) |                     - | materials/trim/wood_trim_plywood_02.vmat
+    |    1 |      4 |      4 |      0 |     10 (34,34) |       324 (  7.78 KB) |      1008 (  2.02 KB) |                     - | materials/shared/canvas_teal_prop.vmat
     |    1 |      2 |      2 |      0 |      7 (38,42) |       243 (  7.78 KB) |       882 (  1.76 KB) |                     - | models/food/vegetables/potato01a.vmat
     |    1 |      2 |      2 |      0 |      8 (41,38) |       310 (  7.44 KB) |       906 (  1.81 KB) |                     - | materials/models/inventory_items/music_kit/label_cs2.vmat
-    |    1 |      4 |      4 |      0 |     10 (33,34) |       303 (  7.27 KB) |      1008 (  2.02 KB) |                     - | materials/shared/canvas_teal_prop.vmat
+    |    1 |      8 |      8 |      0 |      8 (19,11) |       151 (  6.64 KB) |       261 (522 bytes) |                     - | materials/shared/corrugated_dark.vmat
     |    1 |      1 |      1 |      0 |      9 (39,48) |       273 (  6.55 KB) |      1290 (  2.58 KB) |                     - | materials/models/props/de_nuke/hr_nuke/nuke_vending_machine/nuke_snacks_color.vmat
-    |    1 |     11 |     11 |      0 |     11 (13, 7) |       148 (  6.51 KB) |       216 (432 bytes) |                     - | materials/shared/asphalt_patch.vmat
-    |    1 |      8 |      8 |      0 |      8 (18,10) |       147 (  6.47 KB) |       249 (498 bytes) |                     - | materials/shared/corrugated_dark.vmat
-    |    1 |     12 |     12 |      0 |     12 (12, 8) |       146 (  6.42 KB) |       273 (546 bytes) |                     - | materials/shared/brick_paver.vmat
-    |    1 |     19 |     19 |      0 |     19 ( 8, 4) |       143 (  6.29 KB) |       222 (444 bytes) |                     - | materials/shared/roof_yellow.vmat
+    |    1 |     13 |     13 |      0 |     13 (11, 6) |       146 (  6.42 KB) |       216 (432 bytes) |                     - | materials/shared/asphalt_patch.vmat
+    |    1 |     20 |     20 |      0 |     20 ( 7, 4) |       145 (  6.38 KB) |       222 (444 bytes) |                     - | materials/shared/roof_yellow.vmat
     |    1 |      3 |      3 |      0 |      5 (52,30) |       260 (  6.24 KB) |       444 (888 bytes) |                     - | materials/models/cs_italy/mkt_table2.vmat
-    |    1 |      6 |      6 |      0 |      6 (29,15) |       172 (  6.19 KB) |       270 (540 bytes) |                     - | materials/de_inferno/ground/inferno_stone_floor_05_dark.vmat
     |    1 |      2 |      2 |      0 |      7 (40,43) |       257 (  6.17 KB) |       900 (  1.80 KB) |                     - | models/food/bread/bread04a.vmat
+    |    1 |      5 |      5 |      0 |      5 (34,18) |       170 (  6.12 KB) |       270 (540 bytes) |                     - | materials/de_inferno/ground/inferno_stone_floor_05_dark.vmat
+    |    1 |      6 |      6 |      0 |      6 (23,15) |       138 (  6.07 KB) |       273 (546 bytes) |                     - | materials/shared/brick_paver.vmat
     |    1 |     16 |     16 |      0 |     16 (13, 7) |       203 (  5.68 KB) |       330 (660 bytes) |                     - | materials/metal/hr_metal/hr_metal_corrugated_001_cheap.vmat
     |    1 |      1 |      1 |      0 |      7 (36,45) |       196 (  5.49 KB) |       948 (  1.90 KB) |                     - | models/generic/concrete_bag_kit_01/concrete_bag_01.vmat
-    |    1 |     17 |     17 |      0 |     17 (11, 6) |       186 (  5.21 KB) |       330 (660 bytes) |                     - | materials/carpet/carpet03.vmat
     |    1 |     11 |     11 |      0 |     11 (16,10) |       180 (  5.04 KB) |       336 (672 bytes) |                     - | materials/dev/dev_measuregeneric01.vmat
-    |    1 |     13 |     13 |      0 |     13 ( 9, 4) |       114 (  5.02 KB) |       156 (312 bytes) |                     - | materials/shared/roof_slate.vmat
+    |    1 |     15 |     15 |      0 |     15 (12, 7) |       180 (  5.04 KB) |       330 (660 bytes) |                     - | materials/carpet/carpet03.vmat
+    |    1 |     10 |     10 |      0 |     10 (11, 5) |       110 (  4.84 KB) |       156 (312 bytes) |                     - | materials/shared/roof_slate.vmat
     |    1 |      7 |      7 |      0 |      7 (24,12) |       168 (  4.70 KB) |       252 (504 bytes) |                     - | materials/de_mirage/metal/metal_basic_1.vmat
     |    1 |      8 |      8 |      0 |      8 (20, 9) |       162 (  4.54 KB) |       210 (420 bytes) |                     - | materials/metal/hr_metal/hr_metal_corrugated_001.vmat
     |    1 |      2 |      2 |      0 |      2 (56,36) |       112 (  4.48 KB) |       216 (432 bytes) |                     - | materials/trim/plastic_trim_01.vmat
-    |    1 |      7 |      7 |      0 |      7 (14, 7) |        98 (  4.31 KB) |       144 (288 bytes) |                     - | materials/shared/timber_green.vmat
-    |    1 |     14 |     14 |      0 |     14 ( 7, 3) |        98 (  4.31 KB) |       132 (264 bytes) |                     - | materials/shared/gravel.vmat
+    |    1 |      4 |      4 |      0 |      4 (25,12) |       100 (  4.40 KB) |       144 (288 bytes) |                     - | materials/shared/plastic_green.vmat
+    |    1 |      7 |      7 |      0 |      7 (14, 7) |        96 (  4.22 KB) |       144 (288 bytes) |                     - | materials/shared/timber_green.vmat
     |    1 |      3 |      3 |      0 |      4 (44,22) |       176 (  4.22 KB) |       264 (528 bytes) |                     - | materials/shared/window_blue_prop.vmat
-    |    1 |      2 |      2 |      0 |      2 (48,24) |        96 (  4.22 KB) |       144 (288 bytes) |                     - | materials/shared/plastic_green.vmat
+    |    1 |     11 |     11 |      0 |     11 ( 9, 4) |        94 (  4.14 KB) |       132 (264 bytes) |                     - | materials/shared/gravel.vmat
     |    1 |     16 |     16 |      0 |     16 (10, 5) |       168 (  4.03 KB) |       252 (504 bytes) |                     - | materials/shared/glass_pale_prop.vmat
     |    1 |      6 |      6 |      0 |      6 (22,11) |       132 (  3.70 KB) |       198 (396 bytes) |                     - | materials/wood/plywood02.vmat
-    |    1 |      8 |      8 |      0 |      8 (10, 6) |        79 (  3.48 KB) |       147 (294 bytes) |                     - | materials/shared/roof_red.vmat
-    |    1 |     11 |     11 |      0 |     11 ( 8, 4) |        93 (  2.98 KB) |       147 (294 bytes) |                     - | materials/de_dust/hr_dust/hr_dust_blend_plaster_white_01.vmat
+    |    1 |     10 |     10 |      0 |     10 ( 8, 5) |        83 (  3.65 KB) |       147 (294 bytes) |                     - | materials/shared/roof_red.vmat
+    |    1 |     12 |     12 |      0 |     12 ( 8, 4) |        95 (  3.04 KB) |       147 (294 bytes) |                     - | materials/de_dust/hr_dust/hr_dust_blend_plaster_white_01.vmat
     |    1 |     65 |      0 |     65 |      5 (24,12) |       120 (  2.40 KB) |       180 (360 bytes) |                     - | materials/shared/leaf_dark_prop.vmat
-    |    1 |      5 |      5 |      0 |      5 (10, 5) |        50 (  2.20 KB) |        72 (144 bytes) |                     - | materials/shared/dirt.vmat
+    |    1 |      2 |      2 |      0 |      2 (23,12) |        46 (  2.02 KB) |        72 (144 bytes) |                     - | materials/shared/dirt.vmat
     |    1 |      5 |      5 |      0 |      5 (14, 5) |        72 (  2.02 KB) |        72 (144 bytes) |                     - | materials/de_overpass/buildings/office_ceiling_tiles_2.vmat
     |    1 |      6 |      0 |      6 |      1 (96,48) |        96 (  1.92 KB) |       144 (288 bytes) |                     - | materials/shared/guard_green_prop.vmat
     |    1 |      3 |      3 |      0 |      3 (16,10) |        48 (  1.34 KB) |        90 (180 bytes) |                     - | materials/ceiling/hr_c/hr_ceiling_tile_001_color.vmat
-    |    1 |      6 |      6 |      0 |      6 ( 9, 5) |        56 (  1.34 KB) |        84 (168 bytes) |                     - | materials/models/props/cs_office/screen.vmat
     |    1 |      2 |      2 |      0 |      2 (24,12) |        48 (  1.34 KB) |        72 (144 bytes) |                     - | materials/de_overpass/metal/steel_ground_plate_1.vmat
+    |    1 |      6 |      6 |      0 |      6 ( 9, 5) |        56 (  1.34 KB) |        84 (168 bytes) |                     - | materials/models/props/cs_office/screen.vmat
     |    1 |      4 |      4 |      0 |      4 ( 7, 3) |        27 (  1.19 KB) |        39 ( 78 bytes) |                     - | materials/shared/mural_faded.vmat
-    |    1 |      4 |      4 |      0 |      4 (10, 5) |        40 (960 bytes) |        60 (120 bytes) |                     - | materials/shared/piano_keys_prop.vmat
+    |    1 |      5 |      5 |      0 |      5 ( 8, 4) |        40 (960 bytes) |        60 (120 bytes) |                     - | materials/shared/piano_keys_prop.vmat
     |    1 |      6 |      6 |      0 |      6 ( 4, 2) |        25 (700 bytes) |        36 ( 72 bytes) |                     - | models/generic/pipe01/pipe_metal01a_paint_red.vmat
     |    1 |      3 |      3 |      0 |      3 ( 7, 3) |        20 (560 bytes) |        24 ( 48 bytes) |                     - | materials/metal/hr_metal/hr_metal_corrugated_001_yellow_cheap.vmat
     |    1 |      2 |      2 |      0 |      2 ( 6, 2) |        12 (528 bytes) |        12 ( 24 bytes) |                     - | materials/shared/window_blue.vmat
-    |    1 |    104 |      2 |    102 |      3 ( 8, 4) |        24 (480 bytes) |        36 ( 72 bytes) |                     - | materials/shared/chainlink_prop.vmat
     |    1 |      6 |      0 |      6 |      1 (24,12) |        24 (480 bytes) |        36 ( 72 bytes) |                     - | materials/shared/leaf_maroon_prop.vmat
+    |    1 |    104 |      2 |    102 |      3 ( 8, 4) |        24 (480 bytes) |        36 ( 72 bytes) |                     - | materials/shared/chainlink_prop.vmat
     |    1 |      2 |      2 |      0 |      2 ( 4, 2) |         8 (192 bytes) |        12 ( 24 bytes) |                     - | dev/helper/testgrid.vmat
     |    1 |      2 |      0 |      2 |      1 ( 4, 2) |         4 ( 80 bytes) |         6 ( 12 bytes) |                     - | materials/shared/street_end_prop.vmat
  __________ SceneObjects __________
     | obj |                vertex |                 index | material
-    |   0 |     66353 (  1.62 MB) |    191073 (382.15 KB) | TOTAL
-    |  25 |     21013 (430.55 KB) |     37788 ( 75.58 KB) | materials/decals/milstains002.vmat
-    |   2 |      7290 (233.28 KB) |     17880 ( 35.76 KB) | models/foliage/trees/sumac_poison_tree/sumac_tree_leaves_01.vmat
+    |   0 |     66323 (  1.62 MB) |    191079 (382.16 KB) | TOTAL
+    |  24 |     21021 (430.74 KB) |     37788 ( 75.58 KB) | materials/decals/milstains002.vmat
+    |   1 |      7262 (232.38 KB) |     17880 ( 35.76 KB) | models/foliage/trees/sumac_poison_tree/sumac_tree_leaves_01.vmat
     |   2 |      4355 (121.94 KB) |     21942 ( 43.88 KB) | characters/models/hostage/materials/hostage_body_varianta.vmat
     |   2 |      4705 (112.92 KB) |     23646 ( 47.29 KB) | characters/models/hostage/materials/hostage_hands_feet_varianta.vmat
     |   1 |      4486 (107.66 KB) |     21915 ( 43.83 KB) | materials/models/chicken/chicken_catalan_tan.vmat
-    |   2 |      3315 ( 79.67 KB) |     10926 ( 21.85 KB) | materials/decals/hr_decals/storefront_paper_1.vmat
+    |   2 |      3315 ( 79.66 KB) |     10923 ( 21.85 KB) | materials/decals/hr_decals/storefront_paper_1.vmat
     |   1 |      2149 ( 51.58 KB) |     10827 ( 21.65 KB) | characters/models/hostage/materials/hostage_head_varianta.vmat
-    |   2 |      1840 ( 44.30 KB) |      6147 ( 12.29 KB) | materials/cs_office/cs_poster_achieve.vmat
-    |   2 |      1195 ( 28.79 KB) |      2613 (  5.23 KB) | materials/decals/mural_dragon_03.vmat
-    |   3 |      1065 ( 25.63 KB) |      3552 (  7.10 KB) | materials/decals/graffiti_venice_06.vmat
+    |   2 |      1836 ( 44.19 KB) |      6147 ( 12.29 KB) | materials/cs_office/cs_poster_achieve.vmat
+    |   2 |      1191 ( 28.70 KB) |      2613 (  5.23 KB) | materials/decals/mural_dragon_03.vmat
+    |   3 |      1067 ( 25.68 KB) |      3552 (  7.10 KB) | materials/decals/graffiti_venice_06.vmat
     |   1 |       756 ( 24.19 KB) |      3519 (  7.04 KB) | models/foliage/trees/sumac_poison_tree/sumac_tree_bark_01.vmat
-    |   2 |       663 ( 16.11 KB) |      1521 (  3.04 KB) | materials/decals/graffiti_spray_04_black.vmat
-    |   3 |       607 ( 14.60 KB) |      2112 (  4.22 KB) | materials/de_train/train_cement_stain_01.vmat
-    |   1 |       596 ( 14.30 KB) |      1203 (  2.41 KB) | materials/decals/italy_poster4.vmat
-    |   5 |       476 ( 13.42 KB) |      1047 (  2.09 KB) | materials/de_nuke/hr_nuke/puddle_sheet_001.vmat
+    |   2 |       661 ( 16.06 KB) |      1521 (  3.04 KB) | materials/decals/graffiti_spray_04_black.vmat
+    |   3 |       604 ( 14.53 KB) |      2112 (  4.22 KB) | materials/de_train/train_cement_stain_01.vmat
+    |   1 |       598 ( 14.35 KB) |      1203 (  2.41 KB) | materials/decals/italy_poster4.vmat
+    |   6 |       476 ( 13.42 KB) |      1047 (  2.09 KB) | materials/de_nuke/hr_nuke/puddle_sheet_001.vmat
     |   1 |       522 ( 12.53 KB) |       768 (  1.54 KB) | materials/models/props/cs_office/vending_machine_dark.vmat
     |   1 |       520 ( 12.48 KB) |      1389 (  2.78 KB) | materials/de_inferno/decals/inferno_chicken_lover_01.vmat
-    |   3 |       503 ( 12.46 KB) |      1017 (  2.03 KB) | materials/decals/italy_signs_ad_01.vmat
+    |   3 |       502 ( 12.43 KB) |      1011 (  2.02 KB) | materials/decals/italy_signs_ad_01.vmat
+    |   4 |       487 ( 11.77 KB) |       807 (  1.61 KB) | materials/decals/italy_poster5.vmat
     |   1 |       490 ( 11.76 KB) |       774 (  1.55 KB) | materials/models/props/cs_office/vending_machine.vmat
-    |   4 |       485 ( 11.72 KB) |       801 (  1.60 KB) | materials/decals/italy_poster5.vmat
-    |   2 |       451 ( 10.86 KB) |       780 (  1.56 KB) | materials/decals/dust_poster3.vmat
-    |   2 |       425 ( 10.36 KB) |       942 (  1.88 KB) | materials/decals/decalgraffiti056a_cs.vmat
+    |   2 |       450 ( 10.84 KB) |       780 (  1.56 KB) | materials/decals/dust_poster3.vmat
+    |   2 |       428 ( 10.42 KB) |       945 (  1.89 KB) | materials/decals/decalgraffiti056a_cs.vmat
     |   4 |       415 ( 10.01 KB) |      1008 (  2.02 KB) | materials/de_overpass/overlays/grime_patch_1.vmat
-    |   3 |       361 (  8.89 KB) |       594 (  1.19 KB) | materials/decals/drainage_stain_03.vmat
-    |   2 |       350 (  8.50 KB) |       723 (  1.45 KB) | materials/decals/graffiti_chicken.vmat
+    |   3 |       370 (  9.12 KB) |       594 (  1.19 KB) | materials/decals/drainage_stain_03.vmat
     |   6 |       383 (  8.33 KB) |       597 (  1.19 KB) | materials/cs_office/cs_poster_toys.vmat
-    |   2 |       325 (  7.92 KB) |       804 (  1.61 KB) | materials/decals/graffiti_venice_04.vmat
+    |   2 |       340 (  8.26 KB) |       723 (  1.45 KB) | materials/decals/graffiti_chicken.vmat
+    |   2 |       321 (  7.82 KB) |       804 (  1.61 KB) | materials/decals/graffiti_venice_04.vmat
     |   1 |       322 (  7.73 KB) |       456 (912 bytes) | materials/models/props/de_nuke/hr_nuke/foliage/cedar_bark_01.vmat
     |   1 |       307 (  7.37 KB) |       672 (  1.34 KB) | materials/anubis/models/structures/statue01_throne.vmat
     |  10 |       288 (  7.02 KB) |       567 (  1.13 KB) | materials/decals/decalpapers01.vmat
-    |   3 |       266 (  6.60 KB) |       615 (  1.23 KB) | materials/decals/bombsite_a.vmat
+    |   3 |       262 (  6.49 KB) |       615 (  1.23 KB) | materials/decals/bombsite_a.vmat
     |   1 |       270 (  6.48 KB) |       711 (  1.42 KB) | materials/models/props_junk/physics_trash.vmat
-    |   2 |       260 (  6.36 KB) |       642 (  1.28 KB) | materials/decals/bombsite_left_arrow.vmat
-    |   4 |       221 (  5.39 KB) |       384 (768 bytes) | materials/decals/dust_poster4.vmat
+    |   2 |       261 (  6.39 KB) |       642 (  1.28 KB) | materials/decals/bombsite_left_arrow.vmat
+    |   4 |       220 (  5.36 KB) |       384 (768 bytes) | materials/decals/dust_poster4.vmat
     |   3 |       228 (  4.74 KB) |       378 (756 bytes) | materials/cs_office/cs_poster_victory.vmat
     |   1 |       147 (  4.70 KB) |       534 (  1.07 KB) | materials/ui/ace_playing_card.vmat
-    |   3 |       181 (  4.48 KB) |       291 (582 bytes) | materials/decals/graffiti_venice_02.vmat
+    |   3 |       179 (  4.43 KB) |       291 (582 bytes) | materials/decals/graffiti_venice_02.vmat
     |   1 |       184 (  4.42 KB) |       300 (600 bytes) | materials/models/props/cs_office/shelves_stuff.vmat
     |   1 |       182 (  4.37 KB) |       540 (  1.08 KB) | materials/models/props/cs_office/snowmanb.vmat
     |   4 |       128 (  4.10 KB) |       144 (288 bytes) | materials/cs_office/cs_office_glass_01.vmat
-    |   1 |       166 (  3.98 KB) |       363 (726 bytes) | materials/decals/italy_poster3.vmat
-    |   3 |       147 (  3.59 KB) |       348 (696 bytes) | materials/decals/offpapers03.vmat
+    |   1 |       168 (  4.03 KB) |       363 (726 bytes) | materials/decals/italy_poster3.vmat
+    |   3 |       149 (  3.64 KB) |       348 (696 bytes) | materials/decals/offpapers03.vmat
     |   1 |       144 (  3.46 KB) |       216 (432 bytes) | materials/shared/deck_grey_prop.vmat
-    |   1 |       136 (  3.26 KB) |       228 (456 bytes) | materials/models/props/cs_militia/boxes1.vmat
+    |   1 |       138 (  3.31 KB) |       228 (456 bytes) | materials/models/props/cs_militia/boxes1.vmat
     |   1 |       116 (  3.25 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_bloodhound_side.vmat
     |   1 |       116 (  3.25 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_huntsman_side.vmat
     |   1 |       116 (  3.25 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_community_32_side.vmat
-    |   7 |       104 (  2.87 KB) |       162 (324 bytes) | materials/decals/mural_flower_01.vmat
+    |   7 |       101 (  2.79 KB) |       162 (324 bytes) | materials/decals/mural_flower_01.vmat
     |   1 |        96 (  2.69 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_armsdeal2_side.vmat
     |   1 |        96 (  2.69 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_wildfire_side.vmat
     |   1 |        96 (  2.69 KB) |       384 (768 bytes) | materials/models/props/crates/csgo_drop_crate/csgo_drop_crate_hydra_side.vmat
@@ -1710,56 +1709,56 @@ Generated 306 aggregates, 11,376 total fragments.  Deduplicated 0 bytes -> 0 byt
     |   2 |       106 (  2.56 KB) |       159 (318 bytes) | materials/decals/decalsigndanger001e.vmat
     |   1 |       104 (  2.50 KB) |       432 (864 bytes) | materials/models/props/cs_office/snowmanc.vmat
     |   2 |       100 (  2.46 KB) |       156 (312 bytes) | materials/decals/graffiti_venice_03.vmat
-    |   6 |        87 (  2.20 KB) |       156 (312 bytes) | materials/decals/decalpapers02.vmat
+    |   6 |        87 (  2.19 KB) |       159 (318 bytes) | materials/decals/decalpapers02.vmat
     |   1 |        48 (  2.11 KB) |        72 (144 bytes) | materials/shared/upholstery_sky.vmat
     |   8 |        78 (  2.11 KB) |        78 (156 bytes) | materials/decals/portgravel001.vmat
-    |   2 |        80 (  1.98 KB) |       171 (342 bytes) | materials/decals/decalgraffiti057a.vmat
+    |   2 |        78 (  1.93 KB) |       171 (342 bytes) | materials/decals/decalgraffiti057a.vmat
     |   2 |        69 (  1.71 KB) |       126 (252 bytes) | materials/decals/graffiti01.vmat
     |   1 |        38 (  1.67 KB) |        60 (120 bytes) | materials/shared/laminate_brown.vmat
-    |   2 |        66 (  1.66 KB) |       114 (228 bytes) | materials/decals/mural_flower_03.vmat
-    |   3 |        61 (  1.55 KB) |       111 (222 bytes) | materials/decals/poster_profumox.vmat
+    |   2 |        65 (  1.64 KB) |       117 (234 bytes) | materials/decals/mural_flower_03.vmat
+    |   3 |        59 (  1.50 KB) |       111 (222 bytes) | materials/decals/poster_profumox.vmat
+    |   5 |        48 (  1.44 KB) |        78 (156 bytes) | materials/de_overpass/graffiti/overpass_graffiti_tspawn_01.vmat
     |   1 |        32 (  1.41 KB) |        36 ( 72 bytes) | materials/de_overpass/misc/black.vmat
-    |   5 |        46 (  1.38 KB) |        78 (156 bytes) | materials/de_overpass/graffiti/overpass_graffiti_tspawn_01.vmat
-    |   4 |        48 (  1.34 KB) |        78 (156 bytes) | materials/decals/mural_flower_02.vmat
-    |   2 |        51 (  1.30 KB) |       102 (204 bytes) | materials/decals/graffiti_venice_05.vmat
+    |   4 |        47 (  1.32 KB) |        78 (156 bytes) | materials/decals/mural_flower_02.vmat
+    |   2 |        50 (  1.28 KB) |       102 (204 bytes) | materials/decals/graffiti_venice_05.vmat
     |   1 |        53 (  1.27 KB) |       132 (264 bytes) | materials/shared/dartboard_prop.vmat
-    |   5 |        38 (  1.06 KB) |        60 (120 bytes) | materials/decals/decalpapers04.vmat
     |   1 |        24 (  1.06 KB) |        36 ( 72 bytes) | materials/shared/paint_panelgreen.vmat
-    |   1 |        37 (  1.04 KB) |        72 (144 bytes) | materials/decals/bombsite_letter_b_spray.vmat
-    |   2 |        40 (996 bytes) |        57 (114 bytes) | materials/de_mirage/decals/poster_a_decal.vmat
+    |   5 |        37 (  1.04 KB) |        60 (120 bytes) | materials/decals/decalpapers04.vmat
+    |   1 |        36 (  1.01 KB) |        72 (144 bytes) | materials/decals/bombsite_letter_b_spray.vmat
+    |   3 |        36 (976 bytes) |        66 (132 bytes) | materials/decals/bombsite_right_arrow_spray.vmat
+    |   2 |        39 (968 bytes) |        57 (114 bytes) | materials/de_mirage/decals/poster_a_decal.vmat
     |   1 |        30 (960 bytes) |        48 ( 96 bytes) | materials/de_overpass/brick/stone_brick_1.vmat
     |   1 |        40 (960 bytes) |        96 (192 bytes) | materials/ar_baggage/luggage/baggage_luggage_02.vmat
-    |   3 |        35 (952 bytes) |        66 (132 bytes) | materials/decals/bombsite_right_arrow_spray.vmat
     |   1 |        26 (936 bytes) |        36 ( 72 bytes) | materials/shared/mural_blue.vmat
-    |   2 |        32 (896 bytes) |        57 (114 bytes) | materials/decals/bombsite_right_arrow.vmat
+    |   2 |        31 (868 bytes) |        57 (114 bytes) | materials/decals/bombsite_right_arrow.vmat
     |   1 |        24 (864 bytes) |        36 ( 72 bytes) | models/cs_italy/roof/italy_roof_top_1_01.vmat
     |   1 |        24 (864 bytes) |        36 ( 72 bytes) | materials/shared/canvas_cream.vmat
-    |   3 |        30 (808 bytes) |        48 ( 96 bytes) | materials/cs_office/cs_poster_greed.vmat
+    |   3 |        31 (836 bytes) |        48 ( 96 bytes) | materials/cs_office/cs_poster_greed.vmat
+    |   2 |        30 (816 bytes) |        54 (108 bytes) | materials/decals/mural_dragon_02.vmat
     |   1 |        27 (756 bytes) |        48 ( 96 bytes) | materials/decals/decalgraffiti051a.vmat
+    |   1 |        27 (756 bytes) |        48 ( 96 bytes) | materials/decals/decalgraffiti054a_cs.vmat
     |   4 |        25 (684 bytes) |        36 ( 72 bytes) | materials/signs/fireextinguisher01.vmat
-    |   1 |        24 (672 bytes) |        48 ( 96 bytes) | materials/decals/decalgraffiti054a_cs.vmat
-    |   2 |        24 (648 bytes) |        54 (108 bytes) | materials/decals/mural_dragon_02.vmat
+    |   5 |        23 (644 bytes) |        36 ( 72 bytes) | materials/decals/hr_decals/plaster_stain_4_dark.vmat
     |   1 |        23 (644 bytes) |        36 ( 72 bytes) | materials/decals/decalgraffiti001a_cs.vmat
-    |   5 |        22 (616 bytes) |        36 ( 72 bytes) | materials/decals/hr_decals/plaster_stain_4_dark.vmat
-    |   1 |        21 (588 bytes) |        33 ( 66 bytes) | materials/decals/italy_chiuso_graffitti.vmat
-    |   2 |        22 (576 bytes) |        39 ( 78 bytes) | materials/decals/bombsite_left_arrow_spray.vmat
+    |   1 |        22 (616 bytes) |        33 ( 66 bytes) | materials/decals/italy_chiuso_graffitti.vmat
+    |   2 |        23 (604 bytes) |        39 ( 78 bytes) | materials/decals/bombsite_left_arrow_spray.vmat
     |   1 |        20 (560 bytes) |        36 ( 72 bytes) | materials/decals/decalgraffiti015a.vmat
     |   2 |        20 (560 bytes) |        30 ( 60 bytes) | materials/decals/decalpoweroutlet001a.vmat
-    |   2 |        20 (540 bytes) |        39 ( 78 bytes) | materials/overlays/german_signs/german_posters_wall_color.vmat
+    |   4 |        19 (532 bytes) |        24 ( 48 bytes) | materials/decals/decalgraffiti050a_cs.vmat
     |   2 |        20 (528 bytes) |        30 ( 60 bytes) | materials/de_mirage/decals/poster_b_decal.vmat
+    |   2 |        19 (504 bytes) |        30 ( 60 bytes) | materials/de_mirage/decals/poster_c_decal.vmat
     |   3 |        18 (504 bytes) |        24 ( 48 bytes) | materials/decals/hr_decals/large_stain_a.vmat
     |   2 |        20 (504 bytes) |        30 ( 60 bytes) | materials/de_overpass/graffiti/overpass_graffiti_mouse_01.vmat
-    |   4 |        18 (504 bytes) |        24 ( 48 bytes) | materials/decals/decalgraffiti050a_cs.vmat
-    |   2 |        18 (480 bytes) |        30 ( 60 bytes) | materials/de_mirage/decals/poster_c_decal.vmat
-    |   2 |        18 (468 bytes) |        33 ( 66 bytes) | materials/decals/bombsite_letter_a.vmat
-    |   2 |        18 (460 bytes) |        30 ( 60 bytes) | materials/decals/paper01.vmat
+    |   2 |        19 (496 bytes) |        33 ( 66 bytes) | materials/decals/bombsite_letter_a.vmat
+    |   2 |        18 (484 bytes) |        39 ( 78 bytes) | materials/overlays/german_signs/german_posters_wall_color.vmat
+    |   2 |        18 (456 bytes) |        30 ( 60 bytes) | materials/decals/paper01.vmat
     |   1 |        16 (448 bytes) |        24 ( 48 bytes) | materials/decals/decalgraffiti065a.vmat
     |   1 |        16 (448 bytes) |        24 ( 48 bytes) | materials/decals/miloutlet001.vmat
     |   1 |        15 (420 bytes) |        24 ( 48 bytes) | materials/decals/bills02a.vmat
-    |   2 |        15 (420 bytes) |        24 ( 48 bytes) | materials/decals/offpapers01.vmat
+    |   2 |        14 (392 bytes) |        24 ( 48 bytes) | materials/decals/offpapers01.vmat
     |   1 |        24 (384 bytes) |        36 ( 72 bytes) | materials/models/weapons/customization/paints/vmats/so_whiteout_riptide.vmat
-    |   2 |        15 (384 bytes) |        30 ( 60 bytes) | materials/decals/graffiti_venice_07.vmat
     |   2 |        14 (376 bytes) |        24 ( 48 bytes) | materials/decals/italy_poster1.vmat
+    |   2 |        14 (360 bytes) |        30 ( 60 bytes) | materials/decals/graffiti_venice_07.vmat
     |   1 |        12 (336 bytes) |        18 ( 36 bytes) | materials/decals/graffiti_tag_02.vmat
     |   1 |        12 (336 bytes) |        18 ( 36 bytes) | materials/decals/graffiti_tag_03.vmat
     |   1 |        12 (336 bytes) |        24 ( 48 bytes) | materials/cs_office/cs_poster_mondays.vmat
@@ -1801,15 +1800,15 @@ Baking CS2 Bomb Damage:
 Map has func_bomb_target but no NavMesh; skipping baked bomb damage.
 --> Map build finished.
 Pack the_school.vpk (E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk):
-Hashing metadata...Writing...Hashing embedded chunk (116778092 bytes)
+Hashing metadata...Writing...Hashing embedded chunk (116711928 bytes)
 Attempting to load signing keys.
 Couldn't load public key E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\src\devtools\bin\certificates\game\csgo/vpk.publickey.vdf, will not sign E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk.
 Not signing; keys not set.
-VPK: Wrote file E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk Length 116809262 MD5 5d3997c8b53d6c0beaa857eb822c9d88 
-VPK: Check file E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk Length 116809262 MD5 5d3997c8b53d6c0beaa857eb822c9d88 
+VPK: Wrote file E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk Length 116743035 MD5 8e09352409ca2275c611222b0c7ec3e4 
+VPK: Check file E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\game\csgo_addons\the\maps\the_school.vpk Length 116743035 MD5 8e09352409ca2275c611222b0c7ec3e4 
  Done.
-     0/   1 (elapsed 405.033):  E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\content\csgo_addons\the\maps\the_school.vmap
-Compile of 1 file(s) matching nonrecursive specification "E:/SteamLibrary/steamapps/common/Counter-Strike Global Offensive/content/csgo_addons/the/maps/the_school.vmap" took 405.033 seconds
+     0/   1 (elapsed 396.125):  E:\SteamLibrary\steamapps\common\Counter-Strike Global Offensive\content\csgo_addons\the\maps\the_school.vmap
+Compile of 1 file(s) matching nonrecursive specification "E:/SteamLibrary/steamapps/common/Counter-Strike Global Offensive/content/csgo_addons/the/maps/the_school.vmap" took 396.125 seconds
 
 ---------------------------------------------------------------------
  2 Compile WARNINGS
@@ -1820,5 +1819,5 @@ Compile of 1 file(s) matching nonrecursive specification "E:/SteamLibrary/steama
   Hull Too Complex for Runtime (82 verts, 258 edges, 49 faces)
 
 -----------------------------------------------------------------
- WARNING: 543 compiled, 0 failed, 1 skipped, 6m:45s
+ WARNING: 542 compiled, 0 failed, 1 skipped, 6m:36s
 -----------------------------------------------------------------

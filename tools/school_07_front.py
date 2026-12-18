@@ -74,12 +74,12 @@ def build(M):
     boards(494,668); boards(770,1478)
     for k in range(3): M.prop("hedge_ivy",(420-126*k,FY+4,0),90)
     M.prop("hedge_ivy",(560,FY+36,0),90)
-    for n,x,y,r in(("shrub_green",612,FY-46,0),("shrub_green",930,FY-58,60),("bush_clipped",1130,FY-48,20),("plant_tussock",1530,FY+10,0),("plant_tussock",1590,FY+40,70),("plant_grass_gold",1500,FY+60,120)): M.prop(n,(x,y,1),r)
+    for n,x,y,r in(("shrub_green",612,FY-46,0),("shrub_green",930,FY-58,60),("bush_clipped",1130,FY-48,20),("bush_clipped",190,FY-150,0),("plant_tussock",1530,FY+10,0),("plant_tussock",1590,FY+40,70),("plant_grass_gold",1500,FY+60,120)): M.prop(n,(x,y,1),r)
     for k in range(7): M.box((716+(k%2)*8,FY-40+k*20 if k<3 else -5820,0),(768+(k%2)*8,FY-24+k*20 if k<3 else -5800,3.2),c,96) if k<3 else M.box((790+110*(k-3),-5826+(k%2)*12,0),(862+110*(k-3),-5792+(k%2)*12,6.2),c,96)
     M.box((1330,-6200,-4),(1650,-6016,4),"woodchip",80); [M.beam((*a,6),(*b,6),13,13,"timber_grey") for a,b in(((1330,-6206),(1656,-6206)),((1656,-6200),(1672,-6016)))]; [M.prop("plant_tussock",(x,y,3),r) for x,y,r in((1400,-6120,0),(1520,-6070,90))]
     # ---- trees, traced from the photo ----
-    for n,x,y,r,*k in(("tree_big",-1620,-6250,0,1.25),("tree_big",-1050,-6560,70,1.3),("tree_big",-430,-6230,140,1.3),("tree_big",-560,-6800,200,1.2),("tree_big",-810,-6300,300,1.2),("tree_big",-150,-6590,250,1.25),("tree_big",350,-6620,30,1.25),("tree_big",880,-6240,100,1.25),("tree_big",1590,-6150,260,1.2),("tree_light",1240,-6640,60,1.6),("tree_birch",1705,-5905,0),("tree_birch",1835,-5850,80),("tree_birch",1985,-5900,170),("tree_birch",2120,-5830,250),("tree_birch",2300,-5790,40),("tree_conifer",330,-6010,0),
-        ("tree_big",2700,-6740,10,1.25),("tree_light",3010,-6690,80,1.6),("tree_redwood",3260,-6830,0,1.45),("tree_big",3610,-6800,200,1.25),("tree_sapling",4080,-6860,0),("tree_sapling",4330,-6850,90),("tree_sapling",4600,-6860,180),("tree_maple",4660,-3560,40),("tree_maple",-1280,-3880,0),("tree_maple",-1640,-3960,120),("tree_conifer",4120,-3300,50)): M.prop(n,(x,y,0),r)["scales"]=(k[0] if k else 1.,)*3      # sizes from Street View (2026-12-18): three to four times the buildings, the redwood tallest; two more in the eastern clump
+    for n,x,y,r,*k in(("tree_big",-1620,-6250,0,1.25),("tree_big",-1050,-6560,70,1.3),("tree_big",-430,-6230,140,1.3),("tree_big",-560,-6800,200,1.2),("tree_big",-810,-6300,300,1.2),("tree_big",-150,-6590,250,1.25),("tree_light",350,-6620,30,1.2),("tree_light",880,-6240,100,1.15),("tree_light",1590,-6150,260,1.15),("tree_light",1240,-6640,60,1.1),("tree_birch",1705,-5905,0),("tree_birch",1835,-5850,80),("tree_birch",1985,-5900,170),("tree_birch",2120,-5830,250),("tree_birch",2300,-5790,40),("tree_conifer",330,-6010,0),
+        ("tree_light",2700,-6740,10,1.3),("tree_light",3010,-6690,80,1.2),("tree_redwood_old",3260,-6830,0,1.45),("tree_light",3610,-6800,200,1.3),("tree_sapling",4080,-6860,0),("tree_sapling",4330,-6850,90),("tree_sapling",4600,-6860,180),("tree_maple",4660,-3560,40),("tree_maple",-1280,-3880,0),("tree_maple",-1640,-3960,120),("tree_conifer",4120,-3300,50)): M.prop(n,(x,y,0),r)["scales"]=(k[0] if k else 1.,)*3      # sizes from Street View (2026-12-18): three to four times the buildings in the eastern clump only (two more there); west of it and by the west car park slim trees about twice the buildings (all four Street View dates, 2026-12-19); the redwood tallest, bare below by 2023
     # ---- gardens in front of the office and classrooms ----
     for a,b,d,e in((1960,2780,-5190,-5030),(3200,4440,-5010,-4868)):
         M.box((a,d,-4),(b,e,5),"woodchip",80); [M.beam((*p,5),(*q,5),6,12,"timber_grey") for p,q in(((a,d),(b,d)),((a,d),(a,e)),((b,d),(b,e)))]
@@ -113,5 +113,10 @@ def build(M):
         except AssertionError: M.poly(v,[q[::-1] for q in f],[wm,wm,w,rm,rm],64)
         for x in(x0+90,x1-170): M.box((x,y0-2,50),(x+90,y0+1,108),"window_glass",96)
         for y in(y0+60,y1-150): M.box((x1-1,y,50),(x1+2,y+90,108),"window_glass",96)
-    house(-4350,-3720,-6150,-5500,"timber_brown","roof_slate",340); house(-6150,-5650,-6500,-5500,"cream_panel","corrugated_grey")
+    # the neighbour east of the entrance: an A-frame, its roof down to the ground, a balcony in the street gable (Street View 2008 to 2023)
+    x0,x1,y0,y1,pk=-4200,-3840,-6210,-5640,335; xm=(x0+x1)/2; v=[(x,y,z) for y in(y0,y1) for x,z in((x0,6),(x1,6),(xm,pk))]; f=[[0,1,2],[5,4,3],[0,3,4,1],[1,4,5,2],[2,5,3,0]]; mt=["timber_brown","timber_brown","concrete_agg","roof_slate","roof_slate"]
+    try: M.poly(v,f,mt,64)
+    except AssertionError: M.poly(v,[q[::-1] for q in f],mt,64)
+    M.box((xm-82,y0-34,150),(xm+82,y0,155),"timber_brown",64); [M.box((x-2,y0-34,155),(x+2,y0-30,190),w,64) for x in range(int(xm)-80,int(xm)+81,32)]; M.box((xm-82,y0-34,188),(xm+82,y0-30,192),w,64)
+    M.box((xm-40,y0-1.5,160),(xm+40,y0+1,236),"window_glass",96); M.box((xm-58,y0-1.5,30),(xm-8,y0+1,120),"window_glass",96); house(-6150,-5650,-6500,-5500,"cream_panel","corrugated_grey")
     for k,(x,y) in enumerate(((-3250,-4760),(-3300,-5300),(-3240,-5900),(-3300,-6450),(-4900,-5000),(-5000,-6300),(-4300,-4800),(-6700,-5200),(-6800,-6400),(-5700,-4800))): M.prop(("tree_conifer","tree_big","tree_light")[k%3],(x,y,0),k*47)
