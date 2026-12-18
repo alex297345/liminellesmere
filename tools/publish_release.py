@@ -64,7 +64,9 @@ text=f"""{say[0] if say else "The newest maps for both games."}
 
 ## CS2: `the_school.vpk`
 1. Put it in `Counter-Strike Global Offensive\\game\\csgo\\maps` (Steam: right-click CS2, Manage, Browse local files).
-2. Start CS2, open the console (turn it on in the game settings) and type `map the_school`.
+2. In Steam, right-click Counter-Strike 2, choose Properties, and type `-insecure` in the Launch Options box. CS2 refuses any map that is not from the Workshop unless it is started this way (tried on 2026-12-19: without it you land back on the main menu).
+3. Start CS2, open the console (turn it on in the game settings) and type `map the_school`.
+4. When you are done, delete `-insecure` from the Launch Options again. While it is there you cannot join normal online games.
 
 This is for looking round on your own PC. Playing together needs the Steam Workshop. Bots cannot walk on this map.
 
