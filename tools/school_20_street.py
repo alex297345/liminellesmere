@@ -33,9 +33,10 @@ def build(M):
         try: M.poly(v,f,[m]*5,64)
         except AssertionError: M.poly(v,[q[::-1] for q in f],[m]*5,64)
     x=X0+8
-    while x<-3460: n=min(-3456,x+r.uniform(380,820)); M.box((x,-9240,-4),(n,-9150,r.uniform(230,300)),r.choice(("leaf_fern",dk,"leaf_hedge",dk)),96); x=n      # trees behind the roofs: they hide the black band at the foot of the sky
+    while x<-3460: n=min(-3456,x+r.uniform(380,820)); M.box((x,-9240,-4),(n,-9150,r.uniform(230,300)),dk,96); x=n      # trees behind the roofs: they hide the black band at the foot of the sky
     for x in(-3350,-3240): M.box((x,-8350,1),(x+96,-8230,4),"planks",64)
-    for dy,z in((0,16),(30,16),(60,16),(90,16),(15,42),(45,42),(75,42),(30,68)): M.beam((-3380,-8340+dy,z),(-3130,-8340+dy,z),25,25,c,64)       # drain pipes stacked by the end of the fence
+    for dy,z in((0,16),(30,16),(60,16),(90,16),(15,42),(45,42),(75,42),(30,68)):                                    # round drain pipes stacked by the end of the fence, dark inside
+        ring=lambda q:[(-8340+dy+q*math.cos(t*math.pi/5),z+q*math.sin(t*math.pi/5)) for t in range(10)]; extrude(ring(14.5),-3380,-3130,0,c,64); extrude(ring(11.5),-3381,-3129,0,"plastic_dark",64)
     M.slab([(X0,-8010),(X0,-7950),(-4000,-7950),(-4090,-8010)],-4,2.2,c,128)                                           # the new footpath
     for x in(-3900,-6100,-8300): P("lamp_post",x,-7905,1,90,1.45)
     for k in range(7): P("tree_young",-4350-k*900+r.uniform(-60,60),-8090,1,r.uniform(0,360),r.uniform(.9,1.15))
@@ -58,7 +59,7 @@ def build(M):
     for n,x,y,a in(("shrub_viburnum",-120,34,0),("shrub_viburnum",110,30,90),("shrub_green",0,26,40),("plant_tussock",-40,52,0),("plant_tussock",60,56,130),("plant_grass_gold",-170,22,60)): P(n,cx+x,N0+y,2,a)
     M.box((cx-150,N0+60,0),(cx-146,N0+64,40),w,64); M.box((cx-150.5,N0+59.5,30),(cx-145.5,N0+64.5,36),"painted_red",64)   # white marker post
     # ---- far edge: a dark tree line and two sheds to the north-west, instead of a fence ----
-    x=-3450; TL=("leaf_fern",dk,"leaf_hedge",dk)
+    x=-3450; TL=(dk,)       # one dark material: mixed ones read as stripes
     while x<X1-10: n=min(X1-6,x+r.uniform(380,820)); M.box((x,S+8,D-2),(n,S+r.uniform(70,100),r.uniform(225,300)),r.choice(TL),96); x=n      # tall enough to hide the black band at the foot of the sky
     y=S+8
     while y<-8150: n=min(-8140,y+r.uniform(380,760)); M.box((X1-r.uniform(70,96),y,D-2),(X1-6,n,r.uniform(225,300)),r.choice(TL),96); y=n

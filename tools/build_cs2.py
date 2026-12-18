@@ -1,4 +1,4 @@
-"""Full CS2 build of the_school.vmap with a time per stage.   python build_cs2.py logfile [--draft] [--nav]
+"""Full CS2 build of the_school.vmap with a time per stage.   python build_cs2.py logfile [--draft] [--nav] [--nocubemaps]
    --nav: also build bot navigation. On this map that takes HOURS (33,000 areas: 18 min + 3 h 9 min of analysis, then bomb damage baking), so it is only done when asked.
    --draft: no visibility and no bot navigation, smaller lightmap: quick look at shapes, materials and light (the game draws everything, so it runs slower)."""
 import os, re, subprocess, sys, time; from paths import *
@@ -17,4 +17,13 @@ while p.poll() is None:
 T=time.time()-t0; o=sorted(seen.items(),key=lambda q:q[1]); print("exit",p.returncode,"| total %.1f min"%(T/60),"| first seen at (min):",{n:round(v/60,1) for n,v in o})
 L=open(log,errors="replace").read(); print([l.strip() for l in L.splitlines() if " compiled, " in l][-1:]); print([l.strip() for l in L.splitlines() if re.search(r"(took|in) [\d.]+ ?s",l) and float(re.search(r"(?:took|in) ([\d.]+)",l)[1])>15])
 ok=os.path.exists(vpk) and os.path.getmtime(vpk)>t0; print("fresh map file" if ok else "*** NO NEW MAP FILE")
+if ok and not draft and "--nocubemaps" not in sys.argv:
+    # Reflections. The compiler bakes light but no reflection pictures: the GAME takes them (-buildcubemaps), one per probe, and puts them into the map file itself
+    # (maps/the_school/cubemaps/env_cubemap_array.vtex_c). Without this step glass and shiny floors mirror nothing. Found 2026-12-19. CS2 pops up for under a minute and closes itself.
+    import glob; VID=[(f,open(f,"rb").read()) for f in glob.glob("C:/Program Files (x86)/Steam/userdata/*/730/local/cfg/cs2_video*.txt")]; cl=f"{CS}/game/csgo/console.log"; open(cl,"w").close()
+    g=subprocess.Popen([f"{CS}/game/bin/win64/cs2.exe","-tools","-addon",ADDON,"-insecure","-novid","-windowed","-noborder","-w","1280","-h","720","-condebug","-buildcubemaps","+map_workshop",ADDON,"the_school"],cwd=f"{CS}/game/bin/win64")
+    try: g.wait(480)
+    except subprocess.TimeoutExpired: g.terminate(); g.wait(30)
+    time.sleep(3); [open(f,"wb").write(d) for f,d in VID]; C=open(cl,encoding="utf8",errors="replace").read(); n=re.search(r"Building (\d+) cubemaps",C)
+    print("reflections:",n[1]+" probes photographed" if n and "Zipping" in C else "*** NOT BAKED, see game/csgo/console.log")
 if ok and not draft and os.path.exists(f"{ROOT}/notes_site/private/online.json"): print("public notes site:",flush=True); subprocess.run([sys.executable,"publish_notes.py","--views"])   # new top views, doors and date; in-game pictures only after someone looked at them (--pictures)

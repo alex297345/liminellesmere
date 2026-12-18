@@ -101,7 +101,7 @@ def build(M):
     # ---- street ----
     K=-7170; M.box((-10768,K+8,-4),(-2600,-7000,1.2),A,256)
     for a,b in((-10768,-2860),(-2380,1790),(2400,4880),(5440,5796)): M.box((a,K-5,-4),(b,K+5,5),c,128); M.box((a,-7010,-4),(b,-6985,1),G,256)
-    for k in range(34): x=-7600+400*k; M.box((x,-7494,-3),(x+170,-7486,.6),w)
+    for k in range(34): x=-7600+400*k; M.box((x,-7494,-3),(x+170,-7486,.6),"paint_worn",48)
     [M.box((x,-7276,-3),(x+70,-7270,.6),"plastic_yellow") for x in range(2440,5700,150)]                 # no-stopping dashes west of the west driveway; the far side of the street is in school_20_street.py
     M.prop("bus_stop",(-1690,K+22,0),0); M.prop("sign_parking",(1530,K+22,0),0); [M.prop("sign_small",(x,F-16,0),270) for x in(610,900,1190,1420)]
     # ---- east boundary hedge, neighbours west of the car park ----

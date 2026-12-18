@@ -16,6 +16,7 @@ save("grass_rough",c,.6*mid+.4*fine,.95,4,tf2_surfaceprop="Grass",cs2_surfacepro
 save("water_still",mix(rgb(112,130,146),rgb(160,174,186),big)*(.96+.06*mid)[...,None],.05*big,.12,1,tf2_surfaceprop="Water",cs2_surfaceprop="water")
 save("dirt",mix(rgb(82,74,62),rgb(112,102,88),mid)*(.75+.45*fine)[...,None],.7*fine+.3*mid,.93,5,tf2_surfaceprop="Dirt",cs2_surfaceprop="dirt")
 save("asphalt_patch",(rgb(64,63,63)[None,None]*(.8+.3*fine+.12*mid)[...,None]),.3*fine,.86,3,tf2_surfaceprop="Concrete",cs2_surfaceprop="concrete")
+wn=np.clip((noise(.9)-.42)*5,0,1); save("paint_worn",mix(rgb(84,82,79),rgb(214,214,206),wn)*(.92+.12*fine)[...,None],.2*wn,.8,2,tf2_surfaceprop="Concrete",cs2_surfaceprop="concrete")       # road paint with the seal showing through
 y,x=np.mgrid[0:N,0:N]/N; w=np.sin(y*2*np.pi*16); save("corrugated_dark",rgb(84,88,92)[None,None]*(.78+.2*w+.1*mid)[...,None],.5+.5*w,.6,5,tf2_surfaceprop="Metal",cs2_surfaceprop="metal")
 # the front fence as Street View shows it: the same boards, faded to terracotta
 os.makedirs(R+"boards_weathered",exist_ok=True); b=np.asarray(Image.open(R+"boards_diagonal/color.png").convert("RGB"))/255; g=b.mean(2,keepdims=True); b=np.clip((b*.72+g*.28)*np.array([1.55,1.6,1.62])+.02,0,1)
