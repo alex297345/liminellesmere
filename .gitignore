@@ -36,3 +36,4 @@ __pycache__/
 *.bak
 *.tmp
 tools/dist.npz
+reference/tf2_*/

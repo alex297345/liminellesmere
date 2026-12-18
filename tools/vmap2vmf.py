@@ -248,7 +248,7 @@ for n in props:
         h=hull(np.array(pts,float)@rot(n["angles"]).T+o)
         if h: h["mat"]="shared/"+mat; S.append(h); rep["stand-in pieces"]+=1
 # ---------- shell ----------
-mn=np.array([*SKY[0][:2],-8.]); mx=np.array([*SKY[1][:2],1536.]); print("sky shell",mn,mx); T=16; shell=[]
+LOW=float(min(-8.,SKY[0][2])); mn=np.array([*SKY[0][:2],LOW]); mx=np.array([*SKY[1][:2],1536.]); print("sky shell",mn,mx); T=16; shell=[]
 for ax in range(3):
     for s in(0,1):
         a,b=mn-T,mx+T
@@ -256,6 +256,8 @@ for ax in range(3):
         else: b[ax]=mn[ax]
         h=hull([[x,y,z] for x in(a[0],b[0]) for y in(a[1],b[1]) for z in(a[2],b[2])]); floor=ax==2 and not s
         h["mat"]="NATURE/DIRTGROUND001" if floor else "TOOLS/TOOLSSKYBOX"; shell.append(h)
+if LOW<-8:      # the paddock across the street lies below the old floor (school_20_street.py): the floor goes down for it, and the rest of the map keeps its floor at -8 as a solid block
+    h=hull([[x,y,z] for x in(mn[0],mx[0]) for y in(-7850.,mx[1]) for z in(LOW,-8.)]); h["mat"]="NATURE/DIRTGROUND001"; shell.append(h)
 # ---------- surfaces nobody can see ----------
 def hide():
     """faces pressed against another solid piece, or under the ground, are not drawn: saves TF2's limited corner points"""

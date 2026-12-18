@@ -37,6 +37,7 @@ def build(M):
     M.box((-5500,3920,-4),(-5440,4960,1.2),"concrete_agg",128)                                                # pale strip on the aerial, taken for a cricket pitch
     for x,y in((520,5380),(300,5800),(620,6150),(250,6500),(560,6850),(180,7150)): T("tree_big",x,y)
     # ---- across the street (Street View, July 2023): rough paddock, trees and scrub on the verge, new paling fence with roofs behind ----
+    return        # the far side of the street is now built in school_20_street.py; the lines below are the first version
     G="grass_lawn"; M.box((-10760,-10150,-4),(5790,-10144,94),"ply_honey",128); [M.box((x,-10144,-4),(x+7,-10140,96),"planks",64) for x in range(-10700,5790,260)]; M.box((-10760,-10144,70),(5790,-10141,75),"planks",64); M.box((-10760,-10144,18),(5790,-10141,23),"planks",64)
     for k in range(17):
         x=-10300+k*960+r.uniform(-120,120); w=r.uniform(420,620); M.box((x,-10380,-4),(x+w,-10230,100),r.choice(("siding","cream_panel","concrete_agg")),128); v=[(q,y,z) for q in(x-14,x+w+14) for y,z in((-10394,98),(-10216,98),(-10305,158))]; f=[[0,2,1],[3,4,5],[0,1,4,3],[1,2,5,4],[2,0,3,5]]; c=r.choice(("roof_slate","corrugated_grey","roof_slate"))

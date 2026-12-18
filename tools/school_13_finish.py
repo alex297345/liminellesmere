@@ -28,7 +28,7 @@ def build(M):
         while x<b:
             n=min(b,x+r.uniform(420,900)); z=r.uniform(120,230); f0,f1=fixed+r.uniform(0,30),fixed+depth
             M.box(*(((x,f0,-4),(n,f1,z)) if axis==0 else ((f0,x,-4),(f1,n,z))),r.choice(("leaf_hedge","leaf_fern","leaf_dark")),96); x=n
-    belt(-10760,5790,12250,0,104); belt(-4300,12250,-10762,1,90); belt(3050,12250,5698,1,92); belt(-10390,-7000,5698,1,92); belt(-10390,-6900,-10762,1,90)
+    belt(-10760,5790,12250,0,104); belt(-4300,12250,-10762,1,90); belt(3050,12250,5698,1,92); belt(-7160,-6900,-10762,1,90)      # the ends of the road and the far side: school_20_street.py
     for k in range(34): M.prop(r.choice(("tree_big","tree_conifer","tree_conifer","tree_light")),(-10300+k*480+r.uniform(-130,130),12130+r.uniform(-70,30),0),r.uniform(0,360),bakelighting=0)
     for k in range(30): M.prop(r.choice(("tree_big","tree_conifer","tree_light")),(-10580+r.uniform(-20,90),-3900+k*520+r.uniform(-130,130),0),r.uniform(0,360),bakelighting=0)
     # ---- visibility: CS2 spent 17 of 21 minutes here. Coarser hints (8: 64 unit grid with fewer starting clusters, 9: 256 unit grid above the roofs) take 3 minutes and end with the same 4096 clusters ----

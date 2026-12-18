@@ -3,9 +3,9 @@ import math; from school_03_north import wall, rail
 def build(M):
     E=M.ids; c,pv,w,red,cr,G,A="concrete_agg","paving_dark","white_paint","painted_red","cream_panel","grass_lawn","asphalt"
     S,NR=-10400,-5996                                                            # new south edge of the map; old one
-    M.resize(2,(-10768,S,-8),(5796,12364,1536))                                 # sky box: further south for the street, higher for the trees and the flue
+    M.resize(2,(-10768,S,-80),(5796,12364,1536))                                 # sky box: further south for the street, higher for the trees and the flue
     # ---- ground ----
-    M.box((-10768,S,-8),(5796,NR,0),A,256); M.box((1435,NR,-8),(5796,-5800,0),A,256); M.box((5380,-5800,-8),(5796,-1848,0),A,256)
+    M.box((-10768,-7840,-8),(5796,NR,0),A,256); M.box((1435,NR,-8),(5796,-5800,0),A,256); M.box((5380,-5800,-8),(5796,-1848,0),A,256)
     M.box((-10768,-7000,-4),(-2912,-4496,.6),G,256)
     P=[(1560,-6960),(1664,-6960),(1800,-5640),(1700,-5640)]                     # path from the street to the front path
     M.slab(P,-4,.9,pv,256); M.slab([(1700,-5640),(2470,-5640),(2470,-5552),(1560,-5552),(1560,-5640)],-4,.9,pv,256)
@@ -68,9 +68,9 @@ def build(M):
     # ---- diagonal-board fence along the front of the building, with the gap beside the ivy hedge (Street View, 48:50, 49:24) ----
     FY=-5880; M.box((480,FY-30,-4),(1690,-5862,2.2),"woodchip",80); M.box((1440,-5862,-4),(1692,-5640,2),"woodchip",80); M.box((1440,-5640,-4),(1560,-5230,2),"woodchip",80)
     def boards(a,b):
-        n=max(1,round((b-a)/112)); M.beam((a,FY,112),(b,FY,112),7,4,"timber_brown")
-        for k in range(n): x,q=a+(b-a)*k/n,a+(b-a)*(k+1)/n; M.box((x+3,FY-2,4),(q-3,FY+2,110),"boards_diagonal",64)
-        for k in range(n+1): x=a+(b-a)*k/n; M.box((x-4,FY-4,-2),(x+4,FY+4,115),"timber_brown")
+        n=max(1,round((b-a)/112)); M.beam((a,FY,68),(b,FY,68),7,4,"timber_brown")          # sill height and faded, as Street View shows it from the road (2026-12-18); it was 112 high
+        for k in range(n): x,q=a+(b-a)*k/n,a+(b-a)*(k+1)/n; M.box((x+3,FY-2,4),(q-3,FY+2,66),"boards_weathered",64)
+        for k in range(n+1): x=a+(b-a)*k/n; M.box((x-4,FY-4,-2),(x+4,FY+4,71),"timber_brown")
     boards(494,668); boards(770,1478)
     for k in range(3): M.prop("hedge_ivy",(420-126*k,FY+4,0),90)
     M.prop("hedge_ivy",(560,FY+36,0),90)
@@ -78,8 +78,8 @@ def build(M):
     for k in range(7): M.box((716+(k%2)*8,FY-40+k*20 if k<3 else -5820,0),(768+(k%2)*8,FY-24+k*20 if k<3 else -5800,3.2),c,96) if k<3 else M.box((790+110*(k-3),-5826+(k%2)*12,0),(862+110*(k-3),-5792+(k%2)*12,6.2),c,96)
     M.box((1330,-6200,-4),(1650,-6016,4),"woodchip",80); [M.beam((*a,6),(*b,6),13,13,"timber_grey") for a,b in(((1330,-6206),(1656,-6206)),((1656,-6200),(1672,-6016)))]; [M.prop("plant_tussock",(x,y,3),r) for x,y,r in((1400,-6120,0),(1520,-6070,90))]
     # ---- trees, traced from the photo ----
-    for n,x,y,r in(("tree_big",-1620,-6250,0),("tree_big",-1050,-6560,70),("tree_big",-430,-6230,140),("tree_big",-560,-6800,200),("tree_big",350,-6620,30),("tree_big",880,-6240,100),("tree_big",1590,-6150,260),("tree_light",1240,-6640,60),("tree_birch",1705,-5905,0),("tree_birch",1835,-5850,80),("tree_birch",1985,-5900,170),("tree_birch",2120,-5830,250),("tree_birch",2300,-5790,40),("tree_conifer",330,-6010,0),
-        ("tree_big",2700,-6740,10),("tree_light",3010,-6690,80),("tree_redwood",3260,-6830,0),("tree_big",3610,-6800,200),("tree_sapling",4080,-6860,0),("tree_sapling",4330,-6850,90),("tree_sapling",4600,-6860,180),("tree_maple",4660,-3560,40),("tree_maple",-1280,-3880,0),("tree_maple",-1640,-3960,120),("tree_conifer",4120,-3300,50)): M.prop(n,(x,y,0),r)
+    for n,x,y,r,*k in(("tree_big",-1620,-6250,0,1.25),("tree_big",-1050,-6560,70,1.3),("tree_big",-430,-6230,140,1.3),("tree_big",-560,-6800,200,1.2),("tree_big",-810,-6300,300,1.2),("tree_big",-150,-6590,250,1.25),("tree_big",350,-6620,30,1.25),("tree_big",880,-6240,100,1.25),("tree_big",1590,-6150,260,1.2),("tree_light",1240,-6640,60,1.6),("tree_birch",1705,-5905,0),("tree_birch",1835,-5850,80),("tree_birch",1985,-5900,170),("tree_birch",2120,-5830,250),("tree_birch",2300,-5790,40),("tree_conifer",330,-6010,0),
+        ("tree_big",2700,-6740,10,1.25),("tree_light",3010,-6690,80,1.6),("tree_redwood",3260,-6830,0,1.45),("tree_big",3610,-6800,200,1.25),("tree_sapling",4080,-6860,0),("tree_sapling",4330,-6850,90),("tree_sapling",4600,-6860,180),("tree_maple",4660,-3560,40),("tree_maple",-1280,-3880,0),("tree_maple",-1640,-3960,120),("tree_conifer",4120,-3300,50)): M.prop(n,(x,y,0),r)["scales"]=(k[0] if k else 1.,)*3      # sizes from Street View (2026-12-18): three to four times the buildings, the redwood tallest; two more in the eastern clump
     # ---- gardens in front of the office and classrooms ----
     for a,b,d,e in((1960,2780,-5190,-5030),(3200,4440,-5010,-4868)):
         M.box((a,d,-4),(b,e,5),"woodchip",80); [M.beam((*p,5),(*q,5),6,12,"timber_grey") for p,q in(((a,d),(b,d)),((a,d),(a,e)),((b,d),(b,e)))]
@@ -96,26 +96,22 @@ def build(M):
         for k in range(n+1): x=a+(b-a)*k/n; M.box((x-4,F-4,-2),(x+4,F+4,46),red)
         M.beam((a-6,F,44),(b+6,F,44),5,6,w)
     fence(-1850,1480); fence(2420,4780)
-    for y,a,b in((F+4,1488,1560),(F-40,1600,1700)):
-        for x in(a,b): M.box((x-3,y-3,-2),(x+3,y+3,44),w if x==a else red)
-        for z in(22,42): M.beam((a,y,z),(b,y,z),4,5,w)
+    # two overlapping white tube gates across the path (Street View): one from the end of the fence, one from a post nearer the street; you walk round both
+    M.prop("gate_white",(1480,F,0),-90)["scales"]=(.7,.7,.8); M.prop("gate_white",(1700,F-64,0),90)["scales"]=(.7,.7,.8); M.box((1696,F-4,-2),(1704,F+4,46),red)
     # ---- street ----
     K=-7170; M.box((-10768,K+8,-4),(-2600,-7000,1.2),A,256)
     for a,b in((-10768,-2860),(-2380,1790),(2400,4880),(5440,5796)): M.box((a,K-5,-4),(b,K+5,5),c,128); M.box((a,-7010,-4),(b,-6985,1),G,256)
     for k in range(34): x=-7600+400*k; M.box((x,-7494,-3),(x+170,-7486,.6),w)
-    M.box((-7800,-7778,-3),(5796,-7773,.6),w); [M.box((x,-7206,-3),(x+70,-7200,.6),"plastic_yellow") for x in range(300,1500,150)]
-    M.prop("bus_stop",(700,K+22,0),0)
-    M.box((-10768,S,-6),(5796,-7815,1),G,256)
-    for k in range(9): M.prop("power_pole",(-7000+1500*k,-7870,0),0)
-    for k in range(13): M.prop(("tree_conifer","tree_light","tree_conifer","tree_big")[k%4],(-6600+930*k,-8110+70*(k%3),0),k*63)
+    [M.box((x,-7276,-3),(x+70,-7270,.6),"plastic_yellow") for x in range(2440,5700,150)]                 # no-stopping dashes west of the west driveway; the far side of the street is in school_20_street.py
+    M.prop("bus_stop",(-1690,K+22,0),0); M.prop("sign_parking",(1530,K+22,0),0); [M.prop("sign_small",(x,F-16,0),270) for x in(610,900,1190,1420)]
     # ---- east boundary hedge, neighbours west of the car park ----
     [M.prop("hedge_long",(5738,-6810+k*378,0),0 if k%2 else 180) for k in range(26)]      # boundary hedge along the driveway (aerial)
     for k in range(6): M.prop("tree_conifer",(5560,-6500+820*k,0),k*70)
-    def house(x0,x1,y0,y1,wm,rm):
-        M.box((x0,y0,-4),(x1,y1,130),wm,64); m=(y0+y1)/2; v=[(x,y,z) for x in(x0-20,x1+20) for y,z in((y0-24,128),(y1+24,128),(m,250))]; f=[[2,1,0],[3,4,5],[0,1,4,3],[1,2,5,4],[2,0,3,5]]
+    def house(x0,x1,y0,y1,wm,rm,pk=250):
+        M.box((x0,y0,-4),(x1,y1,130),wm,64); m=(y0+y1)/2; v=[(x,y,z) for x in(x0-20,x1+20) for y,z in((y0-24,128),(y1+24,128),(m,pk))]; f=[[2,1,0],[3,4,5],[0,1,4,3],[1,2,5,4],[2,0,3,5]]
         try: M.poly(v,f,[wm,wm,w,rm,rm],64)
         except AssertionError: M.poly(v,[q[::-1] for q in f],[wm,wm,w,rm,rm],64)
         for x in(x0+90,x1-170): M.box((x,y0-2,50),(x+90,y0+1,108),"window_glass",96)
         for y in(y0+60,y1-150): M.box((x1-1,y,50),(x1+2,y+90,108),"window_glass",96)
-    house(-4350,-3720,-6150,-5500,"siding","corrugated_grey"); house(-6150,-5650,-6500,-5500,"cream_panel","corrugated_grey")
+    house(-4350,-3720,-6150,-5500,"timber_brown","roof_slate",340); house(-6150,-5650,-6500,-5500,"cream_panel","corrugated_grey")
     for k,(x,y) in enumerate(((-3250,-4760),(-3300,-5300),(-3240,-5900),(-3300,-6450),(-4900,-5000),(-5000,-6300),(-4300,-4800),(-6700,-5200),(-6800,-6400),(-5700,-4800))): M.prop(("tree_conifer","tree_big","tree_light")[k%3],(x,y,0),k*47)

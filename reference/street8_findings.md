@@ -6,7 +6,10 @@ Spots (map x, y -7630, z 128; east is -x): A -3220 (east of the entrance), B -74
 Panoramas: A `0l_TXTWpOTOdv5l_9ghCPw` (-43.7570555, 172.2933472), B `RKIrgmehARjFtTVsqaLmKQ` (-43.7570369, 172.2928422), C `VT7uza5rR9LaxzWsOQeE0w` (-43.757024, 172.2924617), D `dR99er8STt0f7Q3VtdoWVA` (-43.7570105, 172.2920816). Open one: `https://www.google.com/maps/@LAT,LNG,3a,75y,180h,90t/data=!3m4!1e1!3m2!1sID!2e0`.
 A was placed from the sign wall, C from the front path; 61 units a metre along the road fits both. The older `reference/views/street_view.json` positions are other panoramas.
 
-## Nothing here is built yet. What differs, biggest first
+## Built on 2026-12-18 (the user: "Build all of them"). The list below is what differed before
+
+Built: 1-12, 14-20, 22, 23 (see `tools/school_20_street.py` and HANDOFF). The sheets in `street8_pairs` show the map after the work; `tf2_a39.jpg` is TF2.
+Kept as they were, with the reason: 13 roofs (the aerial shows them pale cream; bigger trees with higher crowns now show more of the buildings), 21 pink shrubs (in the user's own January 2026 picture), 24 summer leaves. Half done: 9 (a flat cut-out of the road running on stands at each end; the far edge of the paddock is a tall tree line because the sky has a black band at its foot), 23 (patches yes, worn centre line no).
 
 Across the street (north side), all four spots
 1. Paling fence and house roofs run the whole length (y -10150). Real: only north-east of the entrance (from about x -3200 eastwards). West of that it is open paddock to a far dark tree line; a few dark sheds far to the north-west.

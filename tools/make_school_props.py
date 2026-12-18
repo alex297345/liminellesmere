@@ -371,9 +371,6 @@ for v in o.data.vertices: v.co*=1+.28*_n.noise(v.co*.06)+.1*_n.noise(v.co*.16); 
 o.data.materials.append(mat("stone")); L=o.data.uv_layers.active.data
 for l in o.data.loops: c=o.data.vertices[l.vertex_index].co; L[l.index].uv=(c.x/50+c.z/90,c.y/50+c.z/60)
 box("col",(0,0,16),(40,46,32)); done("boulder_big")
-start(); beam("pole",(0,0,0),(0,0,440),13,"timber_grey",8); box("arm",(0,0,405),(6,96,6),"timber_grey",along=1); box("arm2",(0,0,360),(5,70,5),"timber_grey",along=1)
-for y in(-42,-20,20,42): beam("ins",(0,y,408),(0,y,418),4,"white_paint",6)
-box("col",(0,0,100),(12,12,200)); done("power_pole")
 start(); beam("pole",(0,0,0),(0,0,128),3.4,"white_paint",8); box("sign",(2,0,118),(1.4,20,26),"white_paint"); box("band",(2.9,0,124),(.4,17,9),"paint_darkgreen"); box("col",(0,0,64),(4,4,128)); done("bus_stop")
 start(); box("panel",(0,0,30),(26,64,60),"cream_panel"); box("glass",(13.4,0,32),(.6,54,46),"glass_pale"); box("lid",(0,0,61.5),(31,70,3),"galvanised"); box("leg",(0,0,1),(22,60,2),"dark_metal"); box("col",(0,0,31),(28,66,62)); done("hose_cabinet")
 start(); random.seed(64); blades("leaves",92,84,6.4,1.05,"leaf_flax",9); done("plant_flax_big",SCALE)
@@ -778,3 +775,33 @@ start()                                                                         
 box("board",(0,0,80),(3,128,86),"plastic_dark"); mesh("face",[(1.7,-64,37),(1.7,64,37),(1.7,64,123),(1.7,-64,123)],[(0,1,2,3)],"sign_map",[[(0,0),(1,0),(1,1),(0,1)]]); mesh("back",[(-1.7,-64,37),(-1.7,64,37),(-1.7,64,123),(-1.7,-64,123)],[(3,2,1,0)],"sign_map",[[(0,1),(1,1),(1,0),(0,0)]])
 for s in(-1,1): box("post",(0,s*67.5,62),(6,6,126),"white_paint",bev=.4); box("col_post",(0,s*67.5,62),(6,6,126))
 box("col",(0,0,80),(3,128.6,86)); done("sign_map")
+
+# ==== the street, from the Street View comparison of 2026-12-18 ====
+start()                                                                                                         # the road running on, a cut-out picture that faces +X; stands at each end of the road. 1280 wide, 320 high, its ground line 24 up
+mesh("face",[(0,-640,0),(0,640,0),(0,640,320),(0,-640,320)],[(0,1,2,3)],"street_end",[[(0,0),(1,0),(1,1),(0,1)]]); box("col",(-4,0,160),(4,1280,320)); done("street_end")
+def car(n,paint,L,W,H,hood,tail,roof0,roof1):
+    """parked car, length along Y (front at +Y), inches. hood/tail: where the cabin starts and ends; roof0/roof1: ends of the roof"""
+    start(); zb,zs=9,H*.56                                                                                       # sill and shoulder heights
+    box("body",(0,0,(zb+zs)/2),(W,L,zs-zb),paint,bev=3)
+    y0,y1=-L/2+tail,L/2-hood; w2=W/2-3.5; vs=[(-W/2+1,y0,zs),(W/2-1,y0,zs),(W/2-1,y1,zs),(-W/2+1,y1,zs),(-w2,roof0,H),(w2,roof0,H),(w2,roof1,H),(-w2,roof1,H)]
+    mesh("cabin",vs,[(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)],paint)
+    def quad(a,b,c_,d_,inset=3.2):                                                                               # a window: the cabin face a,b,c,d shrunk and pushed out a little
+        P=[V(q) for q in(a,b,c_,d_)]; m=sum(P,V((0,0,0)))/4; nrm=(P[1]-P[0]).cross(P[3]-P[0]).normalized(); Q=[p+(m-p).normalized()*inset+nrm*.35 for p in P]; mesh("win",Q,[(0,1,2,3)],"window_blue")
+    quad(vs[0],vs[1],vs[5],vs[4]); quad(vs[2],vs[3],vs[7],vs[6]); quad(vs[1],vs[2],vs[6],vs[5]); quad(vs[3],vs[0],vs[4],vs[7])
+    for sx in(-1,1):
+        for y in(-L/2+L*.19,L/2-L*.2): beam("wheel",(sx*(W/2-7.5),y,12.5),(sx*(W/2+.4),y,12.5),25,"plastic_dark",12); beam("hub",(sx*(W/2+.3),y,12.5),(sx*(W/2+.9),y,12.5),14,"galvanised",10)
+        box("lamp",(sx*(W/2-9),L/2-.4,zs-7),(12,1.6,5),"laminate_white"); box("tail",(sx*(W/2-8),-L/2+.4,zs-6),(11,1.6,6),"painted_red")
+    box("bumper_f",(0,L/2+.6,zb+5),(W-4,2.4,8),"plastic_dark"); box("bumper_b",(0,-L/2-.6,zb+5),(W-4,2.4,8),"plastic_dark"); box("plate",(0,-L/2-1.9,zb+12),(12,.4,4.5),"laminate_white")
+    box("under",(0,0,zb-2),(W-14,L-30,6),"plastic_dark"); box("col",(0,0,H/2),(W,L,H)); box("col_roof",(0,(roof0+roof1)/2,H-2),(W-8,roof1-roof0,4)); done(n,SCALE)
+car("car_white",  "white_paint",182,73,66,52,6,-80,18)                                                           # the white wagon nearest the street in Street View
+car("car_red",    "painted_red",166,68,57,46,14,-52,10)
+car("car_silver", "galvanised", 172,69,58,48,30,-40,12)
+start(); beam("pole",(0,0,0),(0,0,150),3.6,"white_paint",8)                                                     # tall white post with two parking signs, faces +X (map units)
+for z,h_ in((132,30),(98,24)): box("sign",(2.2,0,z),(1.2,20,h_),"laminate_white"); box("edge",(2.9,0,z+h_/2-3),(.4,20,4),"painted_red"); box("p",(2.95,0,z-2),(.4,9,11),"painted_red")
+box("col",(0,0,64),(4,4,128)); done("sign_parking")
+start(); beam("post",(0,0,0),(0,0,34),3,"painted_red",6); box("sign",(1.8,0,40),(1,15,17),"laminate_white"); box("mark",(2.4,0,41),(.3,9,9),"painted_red"); box("col",(0,0,24),(4,15,48)); done("sign_small")   # small notice on a short red post, faces +X
+start(); beam("pole",(0,0,0),(0,0,440),13,"timber_grey",8); box("arm",(0,0,405),(6,96,6),"timber_grey",along=1); box("arm2",(0,0,360),(5,70,5),"timber_grey",along=1)      # power pole as on the street: two crossarms each side of the pole, a street light on a steel arm towards +Y
+box("armb",(7,0,405),(6,96,6),"timber_grey",along=1)
+for y in(-42,-20,20,42): beam("ins",(0,y,408),(0,y,418),4,"white_paint",6)
+for y in(-30,30): beam("ins2",(0,y,362),(0,y,371),3.4,"white_paint",6)
+P_=[(0,6,300),(0,40,330),(0,86,338)]; [beam("lightarm",a_,b_,3,"galvanised",6) for a_,b_ in zip(P_,P_[1:])]; box("lamp",(0,98,337),(10,26,5),"galvanised"); box("col",(0,0,100),(12,12,200)); done("power_pole")

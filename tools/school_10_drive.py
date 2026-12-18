@@ -55,14 +55,14 @@ def build(M):
     for x,y,a in((1800,-6950,-18),(2396,-6950,-30),(4880,-6950,52)): M.prop("gate_white",(x,y,0),a)
     # ======== car park entrance: blue block walls, low hedge, kerb gardens, bike racks (Street View) ========
     bl="paint_schoolblue"; M.box((-2400,-6836,-4),(-1890,-6822,50),bl,128); M.box((-2404,-6840,48),(-1886,-6818,53),bl,128); M.box((-1890,-6900,-4),(-1872,-6818,56),bl,128)
-    for a,b in(((-3260,-6850),(-2880,-6836)),((-3000,-6960),(-2990,-6850))): M.box((*a,-4),(*b,54),bl,128)
-    for a,b in(((-3010,-6960),(-2800,-6948)),((-3010,-6880),(-2800,-6868)),((-2812,-6948),(-2800,-6880)),((-3010,-6948),(-2998,-6880))): M.box((*a,-4),(*b,34),bl,128)
-    M.box((-2998,-6948,-4),(-2812,-6880,27),"woodchip",80); M.prop("gate_white",(-2796,-6900,0),-40)
+    for x0,x1,h in((-3010,-2800,40),(-3262,-3052,54)):                                    # two separate three-sided blue block bays east of the drive, notice boards on their street faces (Street View 2026-12-18; it was one long wall and one bay)
+        for a,b in(((x0,-6960),(x1,-6948)),((x0,-6880),(x1,-6868)),((x1-12,-6948),(x1,-6880)),((x0,-6948),(x0+12,-6880))): M.box((*a,-4),(*b,h),bl,128)
+        M.box((x0+12,-6948,-4),(x1-12,-6880,h-8),"woodchip",80); M.prop("hedge_block",((x0+x1)/2,-6914,h-10),90)
+        for x in((x0+50,x0+130) if h<50 else (x0+105,)): M.box((x-22,-6962,h-30),(x+22,-6960,h-5),"laminate_white",64)
+    M.prop("gate_white",(-2796,-6900,0),-40)
     for k in range(4): M.prop("hedge_block",(-2330+k*112,-6768,0),90)
     for k in range(3): M.prop("bike_rack",(-2850,-6560+k*196,0),0)
     for k in range(9): M.prop(("shrub_green","bush_clipped","shrub_green")[k%3],(-2838,-5940+k*74,0),k*50)
-    for k in range(26): x=-3900+k*24; M.box((x,-6956,4),(x+15,-6953,58+(k%2)*0),w); 
-    for z in(14,44): M.box((-3900,-6953,z),(-3280,-6950,z+5),w)
     for cx in(-2180,2680):                                                        # planted kerb build-outs in the street
         P=[(cx-230,-7170),(cx-176,-7226),(cx-90,-7250),(cx+90,-7250),(cx+176,-7226),(cx+230,-7170)]; M.slab(P,-4,3,"woodchip",80); [M.beam((*a,1),(*b,1),10,10,c) for a,b in zip(P,P[1:])]; [M.slab([(x+5.4*math.cos(t*math.pi/4+.39),y+5.4*math.sin(t*math.pi/4+.39)) for t in range(8)],-4,5.9,c,64) for x,y in P]      # round joints close the gaps between kerb pieces
         for n,x,y,r in(("shrub_viburnum" if cx<0 else "shrub_green",-112,-7204,0),("shrub_viburnum" if cx<0 else "shrub_green",118,-7204,90),("plant_grass_gold",-30,-7208,0),("plant_grass_gold",14,-7216,60),("plant_tussock",56,-7204,130),("plant_tussock",-176,-7192,0)): M.prop(n,(cx+x,y,2),r)
