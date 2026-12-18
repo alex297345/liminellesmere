@@ -56,6 +56,5 @@ if a.what in("map","all"):
     import glob
     for f in glob.glob(f"{TF_CUSTOM}/models/shared/c_{a.koth}_*"): os.remove(f)          # the merged models belong to this one map and are packed inside it
     for f in glob.glob(f"{BUILD}/c_{a.koth}_*"): shutil.rmtree(f,ignore_errors=True)
-    if a.koth.startswith(tuple(m+"_school" for m in TF2_MODES)):                           # the notes site shows the spawns and pickups of the newest maps
-        r=subprocess.run([sys.executable,"publish_notes.py"]); print("! the map is fine, but the notes site was not updated") if r.returncode else None
+    # The notes site is NOT updated here (the user, 2026-12-19): it shows what is published and running on the game server, so only publish_release.py updates it
 print("done in %ds"%(time.time()-T0))

@@ -26,4 +26,4 @@ if ok and not draft and "--nocubemaps" not in sys.argv:
     except subprocess.TimeoutExpired: g.terminate(); g.wait(30)
     time.sleep(3); [open(f,"wb").write(d) for f,d in VID]; C=open(cl,encoding="utf8",errors="replace").read(); n=re.search(r"Building (\d+) cubemaps",C)
     print("reflections:",n[1]+" probes photographed" if n and "Zipping" in C else "*** NOT BAKED, see game/csgo/console.log")
-if ok and not draft and os.path.exists(f"{ROOT}/notes_site/private/online.json"): print("public notes site:",flush=True); subprocess.run([sys.executable,"publish_notes.py","--views"])   # new top views, doors and date; in-game pictures only after someone looked at them (--pictures)
+# The notes site is not updated by a build any more (2026-12-19): publish_release.py does it, so the site matches what is published

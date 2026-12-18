@@ -77,7 +77,11 @@ This is for looking round on your own PC. Playing together needs the Steam Works
 To join a friend's game, have the same version as the one hosting.
 """
 print(tag,[f"{os.path.basename(f)} {os.path.getsize(f)/1e6:.0f} MB" if os.path.exists(f) else os.path.basename(f)+" (made when publishing)" for f in F])
-if DRY: print(text); sys.exit()
+if DRY: print(text); print("then: TF2 server, then the notes site (top views, doors, spawns, pickups of these maps)"); sys.exit()
 git("push","origin","HEAD"); r=gh("release","create",tag,*F,"--target",git("rev-parse","HEAD"),"--title",f"Maps of {day.day} {day:%B %Y}","--notes",text); print(r.stdout,r.stderr)
 if r.returncode: sys.exit(1)
 to_server(tf)
+# the notes site shows what is published and on the game server, nothing newer (the user, 2026-12-19): new top views, doors, spawns and pickups of exactly these maps
+if os.path.exists(f"{ROOT}/notes_site/private/online.json"):
+    print("notes site:",flush=True); n=subprocess.run([sys.executable,"publish_notes.py","--views"],cwd=f"{ROOT}/tools").returncode; print("! the release and the server are done, but the notes site was NOT updated: run `python publish_notes.py --views`") if n else print("notes site updated")
+    if git("status","--porcelain"): git("add","-A"); git("commit","-q","-m","Notes site as published\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"); git("push","origin","HEAD")
