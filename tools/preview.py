@@ -4,7 +4,8 @@ src,vj,out=sys.argv[sys.argv.index("--")+1:][:3]; R="C:/Users/alex2/tf2-mapping/
 COL=[("sky",None),("trigger",None),("wild_grass|grass",(.12,.2,.05)),("carpet001",(.16,.17,.2)),("carpet03",(.2,.2,.24)),("siding",(.72,.66,.55)),("wood|plank",(.3,.2,.12)),("roof|corrug|yellow",(.5,.47,.42)),("concrete|sidewalk|cement|cobble",(.36,.35,.33)),("metal",(.4,.4,.4)),("plaster|shop_front|white|reflect",(.75,.72,.64)),("dirt",(.2,.15,.1)),(".",(.5,.5,.48))]
 def mat(n):
     if n not in mats:
-        m=bpy.data.materials.new(n); m.use_nodes=True; b=m.node_tree.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value=.85; k=re.match(r"materials/shared/(\w+)\.vmat",n)
+        m=bpy.data.materials.new(n); m.use_nodes=True; b=m.node_tree.nodes["Principled BSDF"]; b.inputs["Roughness"].default_value=.85; k=re.match(r"materials/shared/(\w+?)(?:_prop)?\.vmat",n)       # x_prop.vmat: the cut-out version of texture x
+        if k and k[1].startswith("decal_"): b.inputs["Alpha"].default_value=0; m.blend_method="BLEND" if hasattr(m,"blend_method") else None; mats[n]=m; return m       # dirt overlays (school_21_look.py) would be solid rectangles here: leave them invisible
         if k:
             for f,i in(("color","Base Color"),("rough","Roughness")):
                 t=m.node_tree.nodes.new("ShaderNodeTexImage"); t.image=bpy.data.images.load(R+f"textures/{k[1]}/{f}.png"); t.image.colorspace_settings.name="sRGB" if f=="color" else "Non-Color"; m.node_tree.links.new(t.outputs[0],b.inputs[i])
@@ -33,7 +34,7 @@ def prop(n):
     return lib[n]
 tree=None; PMAP=json.load(open(R+"prop_map.json"))
 for m,ps in walk(W):
-    if m.type=="CMapMesh" and not any("toolslightmapres" in x for x in m["meshData"]["materials"]) and not any(cls(q).startswith("func_") for q in ps):
+    if m.type=="CMapMesh" and not any("toolslightmapres" in x or "toolstrigger" in x or "/decal_" in x for x in m["meshData"]["materials"]) and not any(cls(q).startswith("func_") for q in ps):
         md=m["meshData"]; v,fs=mesh(m); fs2=[(l,x,k) for k,(l,x) in enumerate(fs) if next(c for r,c in COL if re.search(r,x)) is not None or "shared" in x]
         if not fs2: continue
         me=bpy.data.meshes.new("m"); me.from_pydata(v.tolist(),[],[l for l,_,_ in fs2]); u=sorted({x for _,x,_ in fs2}); [me.materials.append(mat(x)) for x in u]; T=next(s["data"] for s in md["faceVertexData"]["streams"] if s["semanticName"]=="texcoord"); L=me.uv_layers.new(name="UV").data; i=0
