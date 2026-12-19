@@ -37,7 +37,10 @@ num=lambda f:int(re.search(r"_a(\d+)\.bsp$",f)[1]); have=lambda p:sorted(glob.gl
 orig,school,vpk=f"{CS_CONTENT}/maps/the.vmap",f"{CS_CONTENT}/maps/the_school.vmap",f"{CS_GAME}/maps/the_school.vpk"
 todo=[]; regen=mt(orig)>mt(school) or T("school_build.py",*[os.path.basename(f) for f in glob.glob(f"{ROOT}/tools/school_[0-9]*.py")])>mt(school)
 if regen: todo.append(("the school from the original map and the area scripts","school_build.py",[]))
-if regen or mt(school)>mt(vpk): todo.append(("CS2 map, about 7 minutes","build_cs2.py",[f"{BUILD}/cs2_publish.log"]))
+# Published CS2 maps are baked at lighting quality 2 (user, 2026-12-20): at the everyday quality 0 big surfaces come out mottled. Quality 2 takes about 47 minutes instead of 7,
+# so everyday builds stay at 0 and build_cs2.py notes in build/cs2_quality.txt what the map file on disk was baked at.
+qf=f"{BUILD}/cs2_quality.txt"; q2=os.path.exists(qf) and open(qf).read().strip()=="2"
+if regen or mt(school)>mt(vpk) or not q2: todo.append(("CS2 map at publishing quality, about 50 minutes","build_cs2.py",[f"{BUILD}/cs2_publish.log","--q","2"]))
 for p in TF2_MODES:
     L=have(p); src=max(mt(school),T("vmap2vmf.py",f"add_{p}.py","tf2_pickups.py","tf2_fast.py","tf2_glass_sides.py","tf2_light.py"))
     if regen or not L or mt(L[-1])<src: n=f"{p}_school_a{num(L[-1])+1 if L else 1}"; todo.append((f"TF2 {TF2_MODES[p]} as {n}, about 8 minutes","build.py",["map","--map","the_school","--koth",n]))

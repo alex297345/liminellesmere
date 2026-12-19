@@ -17,6 +17,7 @@ while p.poll() is None:
 T=time.time()-t0; o=sorted(seen.items(),key=lambda q:q[1]); print("exit",p.returncode,"| total %.1f min"%(T/60),"| first seen at (min):",{n:round(v/60,1) for n,v in o})
 L=open(log,errors="replace").read(); print([l.strip() for l in L.splitlines() if " compiled, " in l][-1:]); print([l.strip() for l in L.splitlines() if re.search(r"(took|in) [\d.]+ ?s",l) and float(re.search(r"(?:took|in) ([\d.]+)",l)[1])>15])
 ok=os.path.exists(vpk) and os.path.getmtime(vpk)>t0; print("fresh map file" if ok else "*** NO NEW MAP FILE")
+if ok: open(f"{BUILD}/cs2_quality.txt","w").write("draft" if draft else opt("--q","0"))       # which lighting quality the map file on disk has: publish_release.py only ships quality 2
 if ok and not draft and "--nocubemaps" not in sys.argv:
     # Reflections. The compiler bakes light but no reflection pictures: the GAME takes them (-buildcubemaps), one per probe, and puts them into the map file itself
     # (maps/the_school/cubemaps/env_cubemap_array.vtex_c). Without this step glass and shiny floors mirror nothing. Found 2026-12-19. CS2 pops up for under a minute and closes itself.

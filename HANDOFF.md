@@ -4,6 +4,8 @@ Read this first, then `README.md` for the pipeline. The goal: finish the user's 
 
 ## RIGHT NOW (2026-12-14, 17:00)
 
+**2026-12-20: PUBLISHED CS2 MAPS ARE BAKED AT QUALITY 2** (user: "Yes, publish at 2", answering "quality 2 for published builds, fast for everyday ones?"; it was NOT a request to publish). `publish_release.py` builds CS2 with `--q 2` and also rebuilds when `build/cs2_quality.txt` (written by `build_cs2.py`) does not say 2. Everyday `build_cs2.py` stays at quality 0. A publish now takes about 50 minutes longer when the CS2 map has to be built. Dry run on 2026-12-20: it would rebuild the school, CS2, koth_school_a44 and cp_school_a7 (area scripts are newer than the map file), and **the TF2 server at 192.168.1.77 did not answer (ssh timed out)**.
+
 **2026-12-20 (later): lighting quality test (user: "Run the test"). `build_cs2.py log --q 2` REMOVES the mottling** (hall ceiling and walls, library and office ceilings, covered walk: sheets `reference/look_trial/light_1.jpg`, `light_2.jpg`; views `tools/shots_light.py`). Cost: the build took 47.1 min instead of 6.7 (lighting 1752 s instead of 9.8 s), map vpk 153 MB instead of 118. The default is still `--q 0`; **the local CS2 map is now the quality 2 build**. Waiting for the user: which quality for everyday builds and which for publishing. Quality 1 was not tried. The computer room's lilac furniture is unchanged by it.
 
 **2026-12-20: leaf sway OFF; mottled lighting explained, nothing changed yet.**
