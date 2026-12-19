@@ -65,3 +65,77 @@ def build(M):
     ent(M,"env_gradient_fog",(700,-6500,300),targetname="",fogcolor="196 206 216",fogstrength="1.0",fogmaxopacity="0.36",fogstart="700.0",fogend="15000.0",fogfalloffexponent="1.4",heightfog="1",fogstartheight="250.0",fogendheight="2600.0",fogverticalexponent="1.5",fadetime="1.0",farz="-1.0",StartDisabled="0")
     b=M.box((560,-6600,200),(660,-6500,300),"asphalt"); b["meshData"]["materials"]=["materials/tools/toolstrigger.vmat"]
     M.brush_entity([b["nodeID"]],"post_processing_volume",postprocessing="",master="1",minexposure="0.8",maxexposure="1.5",enableexposure="1",exposurespeedup="1.5",exposurespeeddown="1.5",fadetime="1.0")
+    more(M)
+
+# ======== second round (user, 2026-12-19: "do the rest of the ideas from photoreal_todo") ========
+SOUND=True      # ambient sounds are Valve's own sound events; they were NOT checked by ear (only that the game loads them)
+def quad(M,P,mat,uv,prop=False):
+    """one flat face with its own texture coordinates; P anticlockwise seen from the side it faces"""
+    m=M.sheet(P,mat,128); d=m["meshData"]; T=M.st(m,"faceVertexData","texcoord")["data"]
+    for k,v in enumerate(d["edgeVertexIndices"]): T[d["edgeVertexDataIndices"][k]]=tuple(map(float,uv[v]))
+    if prop: d["materials"]=["materials/shared/%s_prop.vmat"%mat]       # the cut-out version of the texture
+    return m
+def more(M):
+    from look import LOOK
+    if not LOOK: return
+    r=random.Random(22); E=[e for e in M.ids.values() if e.type=="CMapEntity"]; mdl=lambda e:e["entity_properties"].get("model","")
+    # ---- 12. water: Valve's own water (materials/liquids/overpasswater.vmat) was tried on the ponds and came out BLACK (thin slabs, no depth below); the ponds stay on water_still, which mirrors the sky at a low angle ----
+    # ---- 3. less repetition: dry and worn patches on every big lawn and field ----
+    n=0
+    for e in list(M.ids.values()):
+        if e.type!="CMapMesh" or "materials/shared/grass_lawn.vmat" not in e["meshData"]["materials"]: continue
+        v=M.verts(e); lo,hi=v.min(0),v.max(0); A=(hi[0]-lo[0])*(hi[1]-lo[1])
+        if A<4e5 or not -1<hi[2]<2.5: continue
+        for k in range(min(70,int(A/900**2)+2)):
+            x,y=r.uniform(lo[0]+200,hi[0]-200),r.uniform(lo[1]+200,hi[1]-200); n+=1
+            if r.random()<.72: w=r.uniform(420,1300); decal(M,"decal_dry_"+r.choice("ab"),x,y,w,w*r.uniform(.6,1),r.uniform(0,360),z=hi[2]+.5)
+            else: w=r.uniform(180,460); decal(M,"decal_worn",x,y,w,w*r.uniform(.6,1),r.uniform(0,360),z=hi[2]+.6)
+    M.count("lawn patches",n)
+    # ---- 5. nothing stands perfectly straight: poles, signs, lamp posts lean a degree or so; bins and tables are turned a little ----
+    n=0
+    for e in E:
+        m=mdl(e).split("/")[-1][:-5]; a=e["angles"]
+        if m in("lamp_post","power_pole","sign_small","sign_parking","bus_stop","tree_young"): e["angles"]=(a[0]+r.uniform(-1.3,1.3),a[1],a[2]+r.uniform(-1.3,1.3)); n+=1
+        elif m.startswith(("bin_","wheelie_bin","picnic_table","bench_","rail_bench")): e["angles"]=(a[0],a[1]+r.uniform(-3.5,3.5),a[2]); n+=1
+    M.count("things set slightly crooked",n)
+    # ---- 10. gutters and downpipes on every pitched-roof wing; 4. a splashed, dirty strip of ground along its walls and moss on the shaded (south, +y) side ----
+    ng=0
+    for w,s0,s1 in getattr(M,"rooms",[]):
+        if type(w).__name__!="Wing" or s1-s0<150: continue
+        o=w.over; P=lambda s,t,z:(*w.f(s,t),z)
+        for t,tw,sg in((-o-3,-3,1),(w.W+o+3,w.W+3,-1)):
+            M.beam(P(s0-10,t,w.eave+5),P(s1+10,t,w.eave+5),6,5,"galvanised"); ng+=1
+            for s in(s0+16,s1-16): M.beam(P(s,t,w.eave+2),P(s,tw,w.eave-32),3.5,3.5,"white_paint"); M.beam(P(s,tw,w.eave-32),P(s,tw,2),3.5,3.5,"white_paint")
+            a,b=w.f(s0,t-sg*14),w.f(s1,t-sg*14); L=math.hypot(b[0]-a[0],b[1]-a[1]); yaw=math.degrees(math.atan2(b[1]-a[1],b[0]-a[0])); q=w.f((s0+s1)/2,t+sg*40); c=((a[0]+b[0])/2,(a[1]+b[1])/2)
+            up=(-math.sin(math.radians(yaw)),math.cos(math.radians(yaw)))
+            if up[0]*(q[0]-c[0])+up[1]*(q[1]-c[1])<0: yaw+=180                                  # the dark edge of the strip goes against the wall
+            decal(M,"decal_gutter",c[0],c[1],L,70,yaw,z=.8,ur=L/512)
+            out=(c[0]-q[0],c[1]-q[1])
+            if out[1]>abs(out[0]):                                                               # this wall faces south: damp, mossy ground
+                for k in range(int(L/260)): p=w.f(s0+r.uniform(0,s1-s0),t-sg*r.uniform(10,60)); z_=r.uniform(110,230); decal(M,"decal_moss",p[0],p[1],z_,z_*r.uniform(.6,1),r.uniform(0,360),z=.9)
+    M.count("gutters",ng); import json,paths; json.dump([[*w.f((s0+s1)/2,-w.over-3),w.eave,*w.f((s0+s1)/2,-260)] for w,s0,s1 in getattr(M,"rooms",[]) if type(w).__name__=="Wing" and s1-s0>=150],open(paths.BUILD+"/gutters.json","w"))      # where they are, for pictures
+    # ---- 13. the edges of the map: a ragged line of shelter-belt trees in front of each plain dark box ----
+    n=0; C=(-2500.,900.)
+    for e in list(M.ids.values()):
+        if e.type!="CMapMesh" or not all(m.split("/")[-1][:-5] in("leaf_dark","leaf_hedge","leaf_fern") for m in e["meshData"]["materials"]): continue
+        v=M.verts(e); lo,hi=v.min(0),v.max(0); dx,dy=hi[0]-lo[0],hi[1]-lo[1]; cx,cy=(lo[0]+hi[0])/2,(lo[1]+hi[1])/2
+        if len(v)!=8 or hi[2]-lo[2]<100 or min(dx,dy)>130 or max(dx,dy)<300 or not(cx<-9500 or cx>5600 or cy<-9100 or cy>11500): continue
+        z0,z1=lo[2],hi[2]+r.uniform(50,80); u=max(dx,dy)/760; u0=r.random()
+        if dx>dy: y=hi[1]+5 if C[1]>cy else lo[1]-5; P=[(lo[0],y,z0),(hi[0],y,z0),(hi[0],y,z1),(lo[0],y,z1)]; P=P if C[1]<cy else [P[1],P[0],P[3],P[2]]
+        else: x=hi[0]+5 if C[0]>cx else lo[0]-5; P=[(x,lo[1],z0),(x,hi[1],z0),(x,hi[1],z1),(x,lo[1],z1)]; P=P if C[0]>cx else [P[1],P[0],P[3],P[2]]
+        quad(M,P,"treeline",[(u0,1),(u0+u,1),(u0+u,0),(u0,0)],prop=True); n+=1
+    M.count("tree lines at the map edge",n)
+    # ---- 7. camera effects: Valve's own grade for an overcast park (Overpass) on our master volume ----
+    for e in E:
+        if e["entity_properties"].get("classname")=="post_processing_volume": e["entity_properties"]["postprocessing"]="lighting/postprocessing/de_overpass_prefab/de_overpass_prefab.vpost"
+    # ---- 14. motion and sound ----
+    big=[e["origin"] for e in E if "/tree_big" in mdl(e) or "/tree_maple" in mdl(e)]; big=[t for t in big if -3400<t[0]<5600 and -7100<t[1]<5300]; r.shuffle(big)
+    for t in big[:10]: ent(M,"info_particle_system",(t[0],t[1],t[2]+190),effect_name="particles/ambient_fx/ambient_leaf_blow_"+r.choice("ensw")+".vpcf",start_active="1",targetname="")
+    rooms=[(w,s0,s1) for w,s0,s1 in getattr(M,"rooms",[])]; r.shuffle(rooms)
+    for w,s0,s1 in rooms[:10]: ent(M,"info_particle_system",(*w.f((s0+s1)/2,w.W*.3),w.floor+70),effect_name="particles/ambient_fx/dustmotes_64.vpcf",start_active="1",targetname="")
+    if SOUND:
+        snd=lambda name,p,local=0:ent(M,"snd_event_point",p,targetname="",soundName=name,sourceEntityName="",startOnSpawn="1",toLocalPlayer=str(local),stopOnNew="1",saveAndRestore="0",sourceEntityAttachment="",entityIndexSelection="0")
+        snd("militia.Outside.WindAmb",(700,-1500,200),1)
+        for t in big[:8]: snd(r.choice(("militia.Birds","overpass.Birds_Distant","militia.CTSpawn.Birds")),(t[0],t[1],t[2]+220))
+        for t in big[8:14]: snd("overpass.Park.Tree",(t[0],t[1],t[2]+200))
+        for w,s0,s1 in rooms[10:18]: snd("militia.FluorescentLightHum",(*w.f((s0+s1)/2,w.W/2),w.eave-10))

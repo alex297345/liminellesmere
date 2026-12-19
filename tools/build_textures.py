@@ -1,5 +1,5 @@
 """shared/textures/<name>/{color,normal,rough,ao}.png -> CS2 .vmat (compiled) and TF2 .vtf/.vmt"""
-import json, os, shutil, subprocess; from PIL import Image, ImageOps; from srctools.vtf import VTF, ImageFormats, VTFFlags; from paths import *; import look
+import json, os, re, shutil, subprocess; from PIL import Image, ImageOps; from srctools.vtf import VTF, ImageFormats, VTFFlags; from paths import *; import look
 def pot(im,cap=1024):
     f=lambda v:min(cap,2**round(__import__("math").log2(v))); return im.resize((f(im.width),f(im.height)),Image.LANCZOS)
 def vtf(im,out,normal=False,alpha=None):
@@ -60,7 +60,27 @@ Layer0
 	}}
 }}
 '''; w(f"{c}/{n}.vmat",clear)
-        w(f"{c}/{n}_prop.vmat",clear if m.get("opacity") else f'''// built by tools/build.py from shared/textures/{n}
+        if look.LOOK and has("alpha") and re.match(r"(sprig_|leaf_|flower_)",n):
+            # leaves that move: Valve's foliage shader with its simple vertex animation (docs/photoreal_todo.md item 11). CS2 only
+            w(f"{c}/{n}_prop.vmat",f'''// built by tools/build.py from shared/textures/{n}
+Layer0
+{{
+	shader "csgo_foliage.vfx"
+	F_ALPHA_TEST 1
+	F_RENDER_BACKFACES 1
+	F_VERTEX_ANIMATION 1
+	TextureAmbientOcclusion "{t('ao','ao')}"
+	TextureColor "{t('color','color')}"
+	TextureTranslucency "{t('alpha','trans')}"
+	TextureNormal "{t('normal','normal')}"
+	TextureRoughness "{t('rough','rough')}"
+	SystemAttributes
+	{{
+		PhysicsSurfaceProperties "{sp}"
+	}}
+}}
+''')
+        else: w(f"{c}/{n}_prop.vmat",clear if m.get("opacity") else f'''// built by tools/build.py from shared/textures/{n}
 Layer0
 {{
 	shader "csgo_complex.vfx"
@@ -119,6 +139,14 @@ Layer0
 	g_flRenderOnlyExposureBias "-0.600"
 }
 '''); vm.append(f"{c}/sky_trial.vmat")
+    sk=f"{BUILD}/ph/tf2sky"                   # the same sky for TF2: six faces cut by scratch_saved/sky_tf2.py -> materials/skybox/school_sky??; vmap2vmf.py names it, build.py packs it
+    if look.LOOK and os.path.exists(sk+"/up.png"):
+        for f in("rt","bk","lf","ft","up","dn"):
+            im=Image.open(f"{sk}/{f}.png").convert("RGBA"); v=VTF(im.width,im.height,version=(7,4),fmt=ImageFormats.DXT1,thumb_fmt=ImageFormats.DXT1,flags=VTFFlags.CLAMP_S|VTFFlags.CLAMP_T); v.get().copy_from(im.tobytes()); v.compute_mipmaps()
+            o=f"{TF_CUSTOM}/materials/skybox/school_sky{f}"; os.makedirs(os.path.dirname(o),exist_ok=True)
+            with open(o+".vtf","wb") as fh: v.save(fh)
+            w(o+".vmt",f'"UnlitGeneric"\n{{\n\t"$basetexture" "skybox/school_sky{f}"\n\t"$nofog" "1"\n\t"$ignorez" "1"\n}}\n')
+        print("TF2 sky school_sky written")
     rc,log=compile_cs2(vm); bad=[l for l in log.splitlines() if any(k in l.lower() for k in("error","fail","warn"))]; print("CS2 compile exit",rc); print("\n".join(bad[-25:] if rc or bad else log.splitlines()[-4:]))
     for f in vm:
         g=f.replace("/content/","/game/")+"_c"; print("  ","ok " if os.path.exists(g) and os.path.getmtime(g)>=os.path.getmtime(f)-2 else "MISSING",g[-40:])

@@ -34,6 +34,7 @@ def compile_tf2(vmf):
         use.add(v); t=open(f"{TF_CUSTOM}/{v}").read()
         for x in re.findall(r'"((?:models/)?shared/[^"]+)"',t): use.add(f"materials/{x}.vtf")
     for m in {m.lower() for m in re.findall(r'"material" "(shared/[^"]+)"',s,re.I)}: mat(f"materials/{m}.vmt")
+    if '"skyname" "school_sky"' in s: use|={f"materials/skybox/school_sky{f}.{e}" for f in("rt","bk","lf","ft","up","dn") for e in("vmt","vtf")}       # the photographed sky (look.py)
     for m in set(re.findall(r'"model" "(models/shared/[^"]+)\.mdl"',s)):
         use|={m+e for e in(".mdl",".vvd",".phy",".dx90.vtx",".dx80.vtx",".sw.vtx") if os.path.exists(f"{TF_CUSTOM}/{m}{e}")}; i=json.load(open(f"{BUILD}/{os.path.basename(m)}/{os.path.basename(m)}.json")); [mat(f"materials/models/shared/{x}.vmt") for x in i["materials"]]
     if use:

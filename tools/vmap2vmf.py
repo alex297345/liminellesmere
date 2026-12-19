@@ -7,7 +7,7 @@ from paths import ROOT
 SRC,OUT=sys.argv[1:3]
 TF="F:/SteamLibrary/steamapps/common/Team Fortress 2/"
 # ---------- materials: first regex that matches the CS2 material wins ----------
-MATS=[(r"toolsskybox","TOOLS/TOOLSSKYBOX"),(r"wild_grass|woodchip","NATURE/GRASS_01"),(r"dirt_ground|portgravel","NATURE/DIRTGROUND001"),
+MATS=[(r"liquids/overpasswater","shared/water_still"),(r"toolsskybox","TOOLS/TOOLSSKYBOX"),(r"wild_grass|woodchip","NATURE/GRASS_01"),(r"dirt_ground|portgravel","NATURE/DIRTGROUND001"),
 (r"pipe_metal01a","NATURE/DIRTGROUND001"),(r"baggage_concrete|concrete|conc_d2|sidewalk|cement","CONCRETE/CONCRETEFLOOR003"),(r"cobblestone","CONCRETE/CONCRETEFLOOR008A"),
 (r"siding","shared/siding"),(r"italy_roof","METAL/METALROOF005A"),(r"train_s2/roof|corrugated|ground_plate|metal","METAL/METALROOF002A"),
 (r"carpet","CONCRETE/FLOOR_CARPET001"),(r"ceiling","PLASTER/PLASTERCEILING003A"),(r"shop_front|plaster|wall\.vmat|reflectivity_90|white","PLASTER/PLASTERWALL003A"),
@@ -17,7 +17,7 @@ jl=lambda p:json.load(open(p)) if os.path.exists(p) else {}
 MM,PM=jl(MMP),jl(PMP); conflicts=0
 def tfmat(m):
     """materials/shared/x.vmat maps itself; everything else goes through shared/material_map.json (edit it freely)"""
-    if m.startswith("materials/shared/"): return "shared/"+m[17:-5]
+    if m.startswith("materials/shared/"): return "shared/"+re.sub(r"_prop$","",m[17:-5])       # x_prop.vmat: CS2's cut-out version of texture x (the edge tree lines); TF2 has one material for both
     if m not in MM: MM[m]=next(t for r,t in MATS if re.search(r,m))
     return MM[m]
 def uvfit(p,t):
@@ -296,6 +296,8 @@ def solid(b,vg,col):
 def ent(vg,kv,body=""): return 'entity\n{\n\t"id" "%d"\n%s%s\teditor\n\t{\n\t\t"color" "220 30 220"\n\t\t"visgroupid" "%d"\n\t\t"visgroupshown" "1"\n\t\t"visgroupautoshown" "1"\n\t}\n}\n'%(I(),"".join('\t"%s" "%s"\n'%x for x in kv.items()),body,vg)
 VG=[(1,"Structure"),(2,"Detail geometry"),(3,"CS2 prop stand-ins"),(4,"Lights"),(5,"Spawns and markers"),(6,"Sky shell"),(7,"Props")]
 out=['versioninfo\n{\n\t"editorversion" "400"\n\t"mapversion" "1"\n\t"formatversion" "100"\n\t"prefab" "0"\n}\nvisgroups\n{\n'+"".join('\tvisgroup\n\t{\n\t\t"name" "%s"\n\t\t"visgroupid" "%d"\n\t\t"color" "120 180 90"\n\t}\n'%(b,a) for a,b in VG)+'}\nworld\n{\n\t"id" "1"\n\t"mapversion" "1"\n\t"classname" "worldspawn"\n\t"skyname" "sky_tf2_04"\n\t"maxpropscreenwidth" "-1"\n']
+import look; from paths import TF_CUSTOM
+if look.LOOK and os.path.exists(f"{TF_CUSTOM}/materials/skybox/school_skyup.vtf"): out[0]=out[0].replace("sky_tf2_04","school_sky")       # the photographed sky, as in CS2 (build_textures.py writes it, build.py packs it)
 out+=[solid(b,6,"90 90 200") for b in shell]+[solid(b,1,"0 180 220") for b in W]; out.append("}\n")
 # ---------- pieces scaled in Hammer: TF2 cannot scale a static prop, so compile a copy at that size ----------
 def rescale(new,old,s):

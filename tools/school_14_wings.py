@@ -92,7 +92,7 @@ class Flat(Wing):
         q.box(x,b,t-4,t+4,30,168,m,128)
     def room(q,a,b,floor,style=None,seed=1,near=1,doors=(),t0=6,t1=None,rep=96,lights=True):
         """floor, lamps and furniture between a and b"""
-        t1=t1 or q.W-6; q.box(a,b,t0,t1,30,32.6,floor,rep)
+        t1=t1 or q.W-6; q.box(a,b,t0,t1,30,32.6,floor,rep); q.M.__dict__.setdefault("roomboxes",[]).append((q,a,b,t0,t1))      # school_13_finish.py: one reflection probe per room
         n=max(1,round((b-a)/300)); m=max(1,round((t1-t0)/230))
         if lights:
             for k in range(n):

@@ -38,3 +38,25 @@ for k in range(4200):
 im=im.resize((N,N),Image.LANCZOS); a=np.asarray(al.resize((N,N),Image.LANCZOS))/255*edge(N,N,.08); save("decal_leaves",np.asarray(im).astype(float),a*.92)
 # grit and dust washed to the edge of a road: pale, repeats along its length
 n=noise(.7,128,1024); y=np.mgrid[0:128,0:1024][0]/127; a=np.clip((n-.45)*3,0,1)*np.clip(1-y,0,1)**1.2*(.4+.6*noise(1.8,128,1024)); a[-6:]=0; save("decal_grit",(150,144,130),a*.5)
+# ---- second round (user, 2026-12-19: "do the rest of the ideas") ----
+# big soft patches that break up lawns and fields: dry straw-coloured grass, and ground worn to dirt
+for k in range(2):
+    n=.55*noise(2.4,N)+.45*noise(1.3,N); y,x=np.mgrid[0:N,0:N]/N-.5; r=np.hypot(x,y)*2; a=np.clip((n-.3-.5*r**2)*3,0,1)*edge(N,N,.2)*(.6+.4*noise(.7,N)); save(f"decal_dry_{'ab'[k]}",np.array((132,128,70.))[None,None]*(.85+.3*noise(.6,N))[...,None],a*.42)
+n=.5*noise(2.2,N)+.5*noise(1.1,N); y,x=np.mgrid[0:N,0:N]/N-.5; r=np.hypot(x,y)*2; a=np.clip((n-.34-.55*r**2)*4,0,1)*edge(N,N,.2)*(.5+.5*noise(.5,N)); save("decal_worn",np.array((104,90,70.))[None,None]*(.8+.4*noise(.6,N))[...,None],a*.8)
+n=.5*noise(2.0,N)+.5*noise(.9,N); y,x=np.mgrid[0:N,0:N]/N-.5; r=np.hypot(x,y)*2; a=np.clip((n-.42-.5*r**2)*5,0,1)*edge(N,N,.15)*(.4+.6*noise(.4,N)); save("decal_moss",np.array((62,84,40.))[None,None]*(.75+.5*noise(.5,N))[...,None],a*.6)
+# a far line of shelter-belt trees, cut out against the sky; repeats along its length. Stands in front of the plain dark boxes at the edges of the map
+W_,H_=2048,512; S=2; im=Image.new("RGB",(W_*S,H_*S),(30,44,26)); al=Image.new("L",(W_*S,H_*S),0); d=ImageDraw.Draw(im); da=ImageDraw.Draw(al); rs=np.random.default_rng(13); base=H_*S
+da.rectangle([0,int(base*.42),W_*S,base],fill=255)
+for layer,(col,hmin,hmax,cnt) in enumerate((((26,38,24),.55,.98,70),((34,50,28),.45,.86,90),((44,62,34),.35,.7,90))):
+    for k in range(cnt):
+        cx=rs.uniform(0,W_*S); h=base*rs.uniform(hmin,hmax); w=h*rs.uniform(.16,.34); kind=rs.random(); cc=tuple(int(q*rs.uniform(.8,1.2)) for q in col)
+        for dx in(-W_*S,0,W_*S):                                                      # drawn three times so the picture repeats without a seam
+            x=cx+dx
+            if kind<.55: p=[(x-w/2,base),(x-w*.42,base-h*.55),(x-w*.2,base-h*.86),(x,base-h),(x+w*.2,base-h*.86),(x+w*.42,base-h*.55),(x+w/2,base)]; d.polygon(p,fill=cc); da.polygon(p,fill=255)        # conifer / macrocarpa
+            else: e=[x-w*.7,base-h,x+w*.7,base-h*.35]; d.ellipse(e,fill=cc); da.ellipse(e,fill=255); d.rectangle([x-w*.5,base-h*.5,x+w*.5,base],fill=cc)                                           # round crown
+im=im.filter(ImageFilter.GaussianBlur(5)).resize((W_,H_),Image.LANCZOS); a=np.asarray(al.filter(ImageFilter.GaussianBlur(7)).resize((W_,H_),Image.LANCZOS))/255
+clump=noise(1.5,H_,W_); fine_=noise(.6,H_,W_); a=a+(clump-.5)*.5+(fine_-.5)*.25                       # ragged, leafy outline instead of clean shapes
+g=np.asarray(im).astype(float); g=g*.45+g.mean(2,keepdims=True)*.55*np.array((.8,1.,.72))             # pull the colours together: one dark belt, not a row of different trees
+c=g*1.75*(.45+1.1*clump)[...,None]*(.8+.4*fine_)[...,None]*(.7+.45*np.linspace(1,0,H_)[:,None,None])
+os.makedirs(R+"treeline",exist_ok=True); Image.fromarray(np.clip(c,0,255).astype(np.uint8)).save(R+"treeline/color.png"); Image.fromarray(((a>.5)*255).astype(np.uint8)).save(R+"treeline/alpha.png")
+Image.new("RGB",(W_,H_),(128,128,255)).save(R+"treeline/normal.png"); Image.new("L",(W_,H_),235).save(R+"treeline/rough.png"); json.dump(dict(alphatest=True,onesided=True,tf2_surfaceprop="Grass",cs2_surfaceprop="grass"),open(R+"treeline/texture.json","w"),indent=1); print("made treeline")

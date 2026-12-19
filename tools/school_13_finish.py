@@ -44,3 +44,6 @@ def build(M):
     for lo,hi in(((-560,-1325,32),(1415,-800,176)),((-2464,-1184,0),(-1290,670,400)),((1955,-5004,32),(2766,-4316,176))): probe(M,lo,hi,((lo[0]+hi[0])/2+20,(lo[1]+hi[1])/2+20,lo[2]+70),48,2,4096)
     for w,s0,s1 in getattr(M,"rooms",[]):      # includes the hollowed wings
         a,b=w.f(s0+9,7),w.f(s1-9,w.W-7); lo=(min(a[0],b[0]),min(a[1],b[1]),w.floor); hi=(max(a[0],b[0]),max(a[1],b[1]),w.ridge-8); probe(M,lo,hi,((lo[0]+hi[0])/2+12,(lo[1]+hi[1])/2+12,w.floor+66),48,2,4096)
+    for w,a,b,t0,t1 in getattr(M,"roomboxes",[]):      # every room inside the flat-roofed buildings gets its own (docs/photoreal_todo.md item 9): before, a whole building shared one
+        dz=-30 if type(w).__name__=="Low" else 0; p,q_=w.f(a+6,t0+3),w.f(b-6,t1-3); lo=(min(p[0],q_[0]),min(p[1],q_[1]),33+dz); hi=(max(p[0],q_[0]),max(p[1],q_[1]),166+dz)
+        if min(hi[0]-lo[0],hi[1]-lo[1])>90: probe(M,lo,hi,((lo[0]+hi[0])/2+10,(lo[1]+hi[1])/2+10,lo[2]+66),48,3,4096)
