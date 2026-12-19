@@ -146,6 +146,7 @@ for n,ps in walk(world):
         v,fs=mesh(n); UV=face_uvs(n)
         if any("toolsskybox" in m for _,m in fs): rep["sky enclosure replaced"]+=1; SKY=(np.array(v).min(0),np.array(v).max(0)); continue
         if all("tools/toolstrigger" in m or "toolslightmapres" in m for _,m in fs): continue
+        if all("/decal_" in m for _,m in fs): rep["dirt overlays left out (CS2 only so far)"]+=1; continue      # school_21_look.py: flat see-through faces; as brushes they would be solid 2-unit slabs
         fs=[(l,(m,UV[k])) for k,(l,m) in enumerate(fs)]
         for c in components(fs):
             kind,vol=classify(v,c); F=[]

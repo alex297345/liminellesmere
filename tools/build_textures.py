@@ -1,5 +1,5 @@
 """shared/textures/<name>/{color,normal,rough,ao}.png -> CS2 .vmat (compiled) and TF2 .vtf/.vmt"""
-import json, os, shutil, subprocess; from PIL import Image, ImageOps; from srctools.vtf import VTF, ImageFormats, VTFFlags; from paths import *
+import json, os, shutil, subprocess; from PIL import Image, ImageOps; from srctools.vtf import VTF, ImageFormats, VTFFlags; from paths import *; import look
 def pot(im,cap=1024):
     f=lambda v:min(cap,2**round(__import__("math").log2(v))); return im.resize((f(im.width),f(im.height)),Image.LANCZOS)
 def vtf(im,out,normal=False,alpha=None):
@@ -9,12 +9,15 @@ def vtf(im,out,normal=False,alpha=None):
 def w(p,s):
     os.makedirs(os.path.dirname(p),exist_ok=True); open(p,"w",newline="\n").write(s)
 def compile_cs2(files):
-    r=subprocess.run([RC,"-nop4","-fshallow",*sum((["-i",f.replace("/","\\")] for f in files),[])],capture_output=True,text=True,errors="replace",cwd=os.path.dirname(RC)); return r.returncode,r.stdout+r.stderr
+    rc,out=0,""                                # in batches: with 120 textures one command line became too long for Windows (2026-12-19)
+    for k in range(0,len(files),60): r=subprocess.run([RC,"-nop4","-fshallow",*sum((["-i",f.replace("/","\\")] for f in files[k:k+60]),[])],capture_output=True,text=True,errors="replace",cwd=os.path.dirname(RC)); rc=rc or r.returncode; out+=r.stdout+r.stderr
+    return rc,out
 def build():
     vm=[]
     for n in sorted(os.listdir(TEX)):
         d=f"{TEX}/{n}"
-        if not os.path.exists(d+"/color.png"): continue
+        if not os.path.exists(d+"/color.png") or look.LOOK and n.startswith("scan_"): continue      # scan_*: sources for look.py, not materials
+        d=look.resolve(n,d)
         m=json.load(open(d+"/texture.json")) if os.path.exists(d+"/texture.json") else {}; has=lambda k:os.path.exists(f"{d}/{k}.png")
         # ---- CS2 ----
         c=f"{CS_CONTENT}/materials/shared"; os.makedirs(c,exist_ok=True)
@@ -74,7 +77,26 @@ Layer0
 		PhysicsSurfaceProperties "{sp}"
 	}}
 }}
-'''); vm+=[f"{c}/{n}.vmat",f"{c}/{n}_prop.vmat"]
+''')
+        if m.get("overlay"):
+            # dirt and wear that lies on another surface (make_decal_textures.py): texture.json "overlay": true, or a number = another blend mode
+            # csgo_static_overlay.vfx, F_BLEND_MODE: 0 opaque, 1 translucent, 2 alpha test, 3 mod2x, 4 additive, 5 multiply (read from the game's shader files). The see-through part must be its own picture
+            # (TextureTranslucency): an alpha channel inside the colour picture is ignored and the overlay comes out as a solid rectangle (first trial build, 2026-12-19)
+            ov=m["overlay"]
+            w(f"{c}/{n}.vmat",f'''// built by tools/build.py from shared/textures/{n}
+Layer0
+{{
+	shader "csgo_static_overlay.vfx"
+	F_BLEND_MODE {1 if ov is True else int(ov)}
+	TextureColor "materials/shared/{n}_color.png"
+	TextureTranslucency "materials/shared/{n}_alpha.png"
+	TextureNormal "materials/default/default_normal.tga"
+	TextureRoughness "materials/shared/{n}_rough.png"
+	g_flModelTintAmount "1.000"
+	g_bFogEnabled "1"
+}}
+''')
+        vm+=[f"{c}/{n}.vmat",f"{c}/{n}_prop.vmat"]
         # ---- TF2 ----
         o=f"{TF_CUSTOM}/materials/shared/{n}"; vtf(Image.open(d+"/color.png"),o+".vtf",alpha=Image.open(d+"/alpha.png") if has("alpha") else Image.new("L",Image.open(d+"/color.png").size,int(255*m["opacity"])) if m.get("opacity") else None); bump="\t\"$alphatest\" \"1\"\n\t\"$alphatestreference\" \".5\"\n"+("" if m.get("onesided") else "\t\"$nocull\" \"1\"\n") if has("alpha") else ""
         if m.get("opacity"): bump='\t"$translucent" "1"\n\t"$nocull" "1"\n'
@@ -86,6 +108,17 @@ Layer0
         import re
         if not re.match(r"(sprig_|leaf_|flower_)",n): bump=re.sub(r'\t"\$bumpmap"[^\n]*\n',"",bump)      # with a bump map TF2 ignores the light baked into a model and lights all of it from ONE point: dull or black walls (found 2026-12-17). Leaves are lit that way on purpose
         w(f"{TF_CUSTOM}/materials/models/shared/{n}.vmt",f'"VertexLitGeneric"\n{{\n\t"$basetexture" "{"models/shared/"+n+"_glow" if glow else "shared/"+n}"\n{bump}{gl}\t"$surfaceprop" "{s}"\n}}\n'); print("texture",n)
+    sky=f"{BUILD}/ph/raw/sky_trial.exr"       # the photographed sky of the look trial (fetch_scanned.py downloads it, scratch_saved/skyprep.py dims the sun's disc); CS2 only
+    if os.path.exists(sky):
+        shutil.copy2(sky,f"{c}/sky_trial.exr"); w(f"{c}/sky_trial.vmat",'''// built by tools/build_textures.py: Poly Haven kloofendal_38d_partly_cloudy_puresky (CC0), sun disc clamped
+Layer0
+{
+	shader "sky.vfx"
+	SkyTexture "materials/shared/sky_trial.exr"
+	g_flBrightnessExposureBias "0.000"
+	g_flRenderOnlyExposureBias "-0.600"
+}
+'''); vm.append(f"{c}/sky_trial.vmat")
     rc,log=compile_cs2(vm); bad=[l for l in log.splitlines() if any(k in l.lower() for k in("error","fail","warn"))]; print("CS2 compile exit",rc); print("\n".join(bad[-25:] if rc or bad else log.splitlines()[-4:]))
     for f in vm:
         g=f.replace("/content/","/game/")+"_c"; print("  ","ok " if os.path.exists(g) and os.path.getmtime(g)>=os.path.getmtime(f)-2 else "MISSING",g[-40:])

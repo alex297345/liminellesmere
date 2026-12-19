@@ -39,3 +39,8 @@ tools/dist.npz
 reference/tf2_*/
 reference/streetview_old/
 reference/tf2_street_a*/
+
+# look: big picture sets stay local; street_2 has a Steam friend popup in it
+reference/cs2_street8_look/
+reference/cs2_look_all/
+reference/look_trial/street_2.jpg

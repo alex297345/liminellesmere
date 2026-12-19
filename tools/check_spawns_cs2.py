@@ -2,7 +2,7 @@
 import sys; from vmapedit import *; from paths import *
 M=Map(sys.argv[1] if len(sys.argv)>1 else f"{CS_CONTENT}/maps/the_school.vmap"); S=[(i,e) for i,e in M.ids.items() if e.type=="CMapEntity" and e["entity_properties"].get("classname","").startswith(("info_player_","info_deathmatch","info_armsrace"))]; B=[]
 for i,e in M.ids.items():
-    if e.type!="CMapMesh" or (M.par[i].type=="CMapEntity" and not M.par[i]["entity_properties"].get("classname","").startswith(("func_detail","func_brush"))) or any("tools" in m for m in e["meshData"]["materials"]): continue
+    if e.type!="CMapMesh" or (M.par[i].type=="CMapEntity" and not M.par[i]["entity_properties"].get("classname","").startswith(("func_detail","func_brush"))) or any("tools" in m or "/decal_" in m for m in e["meshData"]["materials"]): continue      # decal_: flat dirt overlays lying on the ground (school_21_look.py)
     F=[(P.mean(0),n/ (np.linalg.norm(n) or 1)) for _,_,P,n in M.faces(e)]; v=M.verts(e); B.append((i,v.min(0),v.max(0),F,len(v)))
 bad=0
 for i,e in S:
