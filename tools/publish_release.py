@@ -1,5 +1,5 @@
 """ONLY WHEN THE USER SAYS "PUBLISH" (their rule, 2026-12-18). Never after a build, never by itself, no other script may call this.
-python publish_release.py ["what is new"] [--dry] [--server-only]
+python publish_release.py ["what is new" | --notes-file docs/release_notes_draft.md] [--name "short title"] [--dry] [--server-only]
 First it BUILDS whatever is out of date, so that all maps show the same school: the CS2 map (about 7 minutes, CS2 must be closed) and every TF2 mode in paths.TF2_MODES (about 8 minutes each, each gets the next version number). That is why it runs only on request.
 Then the maps go on GitHub under Releases: the CS2 map as one file (release_cs2.py) and the newest TF2 map of every mode, compressed (release_tf2.py).
 Commit your own changes first; what the builds change is committed here. Props and textures are not checked: run build_assets_only.bat yourself if those changed.
@@ -29,7 +29,7 @@ def to_server(names):
     if not set(names)<=set(cyc): sys.exit(f"SERVER ROTATION IS WRONG: {cyc}")
     if m not in names and not p: ssh(f"sudo tf2-rcon changelevel {names[0]}"); import time; time.sleep(25); m,p,cyc=server()
     print(f"server: rotation {cyc}, playing {m}, {p} players"+("" if m in names else " (people are on it: it goes to the new maps at the next map change)"))
-say=[a for a in sys.argv[1:] if not a.startswith("--")]; git=lambda *a:subprocess.run(["git","-C",ROOT,*a],capture_output=True,text=True,check=True).stdout.strip(); gh=lambda *a:subprocess.run(["gh",*a],cwd=ROOT,capture_output=True,text=True,encoding="utf8")
+say=[a for i,a in enumerate(sys.argv[1:],1) if not a.startswith("--") and sys.argv[i-1] not in("--name","--notes-file")]; git=lambda *a:subprocess.run(["git","-C",ROOT,*a],capture_output=True,text=True,check=True).stdout.strip(); gh=lambda *a:subprocess.run(["gh",*a],cwd=ROOT,capture_output=True,text=True,encoding="utf8")
 if git("status","--porcelain") and not DRY: sys.exit("There are uncommitted changes: commit them first")
 # ---- what is out of date ----
 mt=lambda f:os.path.getmtime(f) if os.path.exists(f) else 0; T=lambda *n:max(mt(f"{ROOT}/tools/{x}") for x in n)
@@ -61,8 +61,11 @@ if "--server-only" in sys.argv:
     if not DRY: to_server(tf)
     sys.exit()
 if not DRY and not fresh(cs,f"{CS_GAME}/maps/the_school.vpk"): run("release_cs2.py")
-F=[cs]+[f"{ROOT}/release/tf2/{n}.bsp" for n in tf]; day=datetime.date.today(); tags=git("ls-remote","--tags","origin").split("refs/tags/"); base=f"maps-{day}"; tag=base; k=1
-while any(t.split()[0]==tag for t in tags[1:]): k+=1; tag=f"{base}-{k}"
+F=[cs]+[f"{ROOT}/release/tf2/{n}.bsp" for n in tf]; day=datetime.date.today(); tags=git("ls-remote","--tags","origin").split("refs/tags/")
+# Version numbers instead of dates (user, 2026-12-20): v0.N while the school is unfinished. The three dated releases of December 2026 count as v0.1 to v0.3, so the first numbered one is v0.4.
+# --name "A real sky and real ground" becomes the title "v0.4: A real sky and real ground". --notes-file F: the text comes from F (everything after its first line that is just ---; {TF2} becomes the TF2 map names).
+vs=[int(m[1]) for t in tags[1:] if (m:=re.match(r"v0\.(\d+)$",t.split()[0]))]; tag=f"v0.{max(vs)+1 if vs else 4}"; opt=lambda k:sys.argv[sys.argv.index(k)+1] if k in sys.argv else None; name=opt("--name"); title=f"{tag}: {name}" if name else tag
+if opt("--notes-file"): nf=open(opt("--notes-file"),encoding="utf8").read(); say=[re.split(r"^---\s*$",nf,maxsplit=1,flags=re.M)[-1].strip().replace("{TF2}"," and ".join(f"`{n}`" for n in tf))]
 text=f"""{say[0] if say else "The newest maps for both games."}
 
 ## CS2: `the_school.vpk`
@@ -79,9 +82,9 @@ This is for looking round on your own PC. Playing together needs the Steam Works
 
 To join a friend's game, have the same version as the one hosting.
 """
-print(tag,[f"{os.path.basename(f)} {os.path.getsize(f)/1e6:.0f} MB" if os.path.exists(f) else os.path.basename(f)+" (made when publishing)" for f in F])
+print(title,"|",[f"{os.path.basename(f)} {os.path.getsize(f)/1e6:.0f} MB" if os.path.exists(f) else os.path.basename(f)+" (made when publishing)" for f in F])
 if DRY: print(text); print("then: TF2 server, then the notes site (top views, doors, spawns, pickups of these maps)"); sys.exit()
-git("push","origin","HEAD"); r=gh("release","create",tag,*F,"--target",git("rev-parse","HEAD"),"--title",f"Maps of {day.day} {day:%B %Y}","--notes",text); print(r.stdout,r.stderr)
+git("push","origin","HEAD"); r=gh("release","create",tag,*F,"--target",git("rev-parse","HEAD"),"--title",title,"--notes",text); print(r.stdout,r.stderr)
 if r.returncode: sys.exit(1)
 to_server(tf)
 # the notes site shows what is published and on the game server, nothing newer (the user, 2026-12-19): new top views, doors, spawns and pickups of exactly these maps

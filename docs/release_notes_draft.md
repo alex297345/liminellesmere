@@ -23,7 +23,7 @@ This release is about how the school looks. Nothing about the layout changed; th
 - **Ambient sound and movement:** wind, birds, rustling trees, humming lights, drifting leaves, dust in the classrooms.
 
 **TF2**
-- New versions: `koth_school_aNN` and `cp_school_aNN`.
+- New versions: {TF2}.
 
 **Known issues**
 - CS2: furniture in the computer room looks pale lilac.
