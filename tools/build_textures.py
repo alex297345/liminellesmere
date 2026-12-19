@@ -60,7 +60,7 @@ Layer0
 	}}
 }}
 '''; w(f"{c}/{n}.vmat",clear)
-        if look.LOOK and has("alpha") and re.match(r"(sprig_|leaf_|flower_)",n):
+        if 0 and look.LOOK and has("alpha") and re.match(r"(sprig_|leaf_|flower_)",n):       # SWITCHED OFF 2026-12-20: in the game every leaf flickers instead of swaying (user). The shader's animation needs per-vertex data our tree models do not have; two stills differing is NOT proof of a sway
             # leaves that move: Valve's foliage shader with its simple vertex animation (docs/photoreal_todo.md item 11). CS2 only
             w(f"{c}/{n}_prop.vmat",f'''// built by tools/build.py from shared/textures/{n}
 Layer0
